@@ -57,7 +57,7 @@ for ujung in ("start", "end"):  # garis bantu dari candi ke garis ukur yang dige
         f"with_variable('a', azimuth(start_point($geometry), end_point($geometry)), with_variable('q', {ujung}_point($geometry),"
         f" make_line(@q, project(@q, 9.8*20, @a + pi()/2))))".replace("$geometry", G).replace("make_line(", "transform(make_line(")[:-2]
         + ",'EPSG:32749','EPSG:4326')))", "SymbolType": "Line"})
-    f.setSubSymbol(garis("#8c1c13", 0.15)); f.setUnits(Qgis.RenderUnit.MapUnits)
+    f.setSubSymbol(garis("#8c1c13", 0.4)); f.setUnits(Qgis.RenderUnit.MapUnits)
     s.appendSymbolLayer(f)
 akar.appendChild(QgsRuleBasedRenderer.Rule(s, 0, 0, JAUH, "Borobudur-Mendut (garis digeser)"))
 jarak.setRenderer(QgsRuleBasedRenderer(akar))
@@ -111,14 +111,15 @@ c4 = QgsCoordinateReferenceSystem.fromEpsgId(4326)
 L.inset(x, y, w, 31, [nas, ne], QgsRectangle(94.5, -11.5, 141.5, 6.5), c4, m, "titik", "Diagram Indonesia")
 L.inset(x, y + 32.5, w, 32, [reg], QgsRectangle(110.0, -7.78, 110.5, -7.3), c4, m, "kotak", "Diagram kabupaten")
 
-x, y, w = L.blok(24, "JARAK GEODESIK (GARIS LURUS)")
+x, y, w = L.blok(29, "JARAK GEODESIK (GARIS LURUS)")
 km = {(b["dari"][6:], b["ke"][6:]): float(b["jarak_geodesik_km"]) for b in csv.DictReader(open(os.path.join(D, "Jarak-geodesik.csv")))}
 for f in jarak.getFeatures():  # angka peta harus sama dengan CSV
     assert abs(km[(f["from_name"][6:], f["to_name"][6:])] - f["distance_km"]) < 1e-5
 for i, ((a, b), v) in enumerate(km.items()):
     L.teks(f"Candi {a} – Candi {b}", x, y + i * 4.6, 62, 4.4, 8); L.teks(f"{angka(v, 2)} km", x + 62, y + i * 4.6, w - 62, 4.4, 8, True, "kanan")
+L.teks("Garis Borobudur–Mendut digeser ke selatan agar terbaca; garis bantu menunjuk ke kedua candi.", x, y + 14.4, w, 7, 7)
 
-x, y, w = L.blok(37, "SUMBER DATA")
+x, y, w = L.blok(32.5, "SUMBER DATA")
 L.teks("1. Titik candi: UNESCO World Heritage Centre, properti 592.\n"
        "2. Jalan, sungai, permukiman, toponim: Rupabumi Indonesia 1:25.000, Badan Informasi Geospasial (BIG).\n"
        "3. Batas wilayah: BIG, edisi Juni 2026 (batas desa sebagian indikatif). Data BIG diakses 22 Desember 2026.\n"

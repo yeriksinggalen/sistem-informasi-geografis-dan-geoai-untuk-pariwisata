@@ -19,6 +19,12 @@ LAYERS = {
     "area_desa": (BW + "/BATAS_DESAKEL_AR/MapServer", 0, "Area Desa/Kelurahan, edisi Juni 2026 (sebagian indikatif)"),
     "batas": (BW + "/BATAS_KABKOTA_LN/MapServer", 0, "Garis batas wilayah administrasi, edisi Juni 2026 (sebagian indikatif)"),
 }
+# lokasi yang belum memiliki RBI 1:25.000: gunakan --skala 50
+LAYERS_50 = {
+    "jalan": (RBI, 660, "Ruas Jalan 1:50.000"), "sungai_garis": (RBI, 673, "Sungai (garis) 1:50.000"),
+    "danau": (RBI, 702, "Danau 1:50.000"), "permukiman": (RBI, 688, "Permukiman (area) 1:50.000"),
+    "toponim": (RBI, 9, "Toponim 50K"), **{k: LAYERS[k] for k in ("area_kec", "area_desa", "batas")},
+}
 def get(url, **p):
     a = ["curl", "-sS", "-m", "120", "--retry", "4", "-G", url]
     for k, v in p.items(): a += ["--data-urlencode", f"{k}={v}"]
@@ -40,12 +46,12 @@ def fetch(service, lid, bbox, **extra):
     if len(feats) != n: raise RuntimeError(f"layer {lid}: {len(feats)} dari {n} fitur")
     return feats
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("bbox"); ap.add_argument("--ogr2ogr", default="ogr2ogr")
+    ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("bbox"); ap.add_argument("--ogr2ogr", default="ogr2ogr"); ap.add_argument("--skala", default="25", choices=("25", "50"))
     a = ap.parse_args()
     if os.path.exists(a.out): sys.exit(f"{a.out} sudah ada; tidak ditimpa")
     log = {"penyedia": "Badan Informasi Geospasial (BIG)", "tanggal_akses": datetime.date.today().isoformat(), "bbox_wgs84": a.bbox, "layer": []}
     with tempfile.TemporaryDirectory() as t:
-        for name, (svc, lid, ket) in LAYERS.items():
+        for name, (svc, lid, ket) in (LAYERS if a.skala == "25" else LAYERS_50).items():
             f = [x for x in fetch(svc, lid, a.bbox) if x.get("geometry")]
             log["layer"].append(dict(nama=name, keterangan=ket, url=f"{svc}/{lid}", fitur=len(f)))
             print(name, len(f), flush=True)

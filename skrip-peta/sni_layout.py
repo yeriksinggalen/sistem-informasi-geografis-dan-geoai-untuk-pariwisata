@@ -21,6 +21,11 @@ PENYUSUN = "Dr. Yerik Afrianto Singgalen, M.Si., M.Kom."
 MM = Qgis.RenderUnit.Millimeters
 LMM = Qgis.LayoutUnit.Millimeters
 
+TATA = "• Tata letak mengacu pada SNI 19-6727-2002 (disesuaikan untuk peta tematik)."
+BIG25 = "Rupabumi Indonesia 1:25.000, Badan Informasi Geospasial (BIG)"
+BATAS_BIG = "Batas dan nama wilayah: BIG, edisi Juni 2026 (sebagian indikatif)"
+AKSES = "Data BIG diakses 22 Desember 2026."
+
 # Satu palet ESA WorldCover untuk bab 5, 8, dan 12 (kelas asli ESA, bukan SNI 7645-1).
 WORLDCOVER = {
     10: ("Tutupan pohon", "#4f9160"), 20: ("Semak", "#b3a04c"), 30: ("Padang rumput", "#bcd98a"),
@@ -39,7 +44,7 @@ def b64(svg):
 
 def angka(v, d=0):
     """Format angka Indonesia: titik ribuan, koma desimal."""
-    return f"{v:,.{d}f}".replace(",", "\0").replace(".", ",").replace("\0", ".")
+    return f"{v:,.{d}f}".replace(",", "\0").replace(".", ",").replace("\0", ".").replace("-", "−")
 
 
 def mulai():
@@ -49,6 +54,18 @@ def mulai():
     p.clear()
     p.setFilePathStorage(Qgis.FilePathType.Relative)
     return app, p
+
+
+def siapkan(bab, sub, epsg, judul):
+    """Folder data, folder keluaran, dan proyek; argumen pertama skrip = folder draf."""
+    import sys
+    data = os.path.normpath(os.path.join(SINI, "..", bab, sub))
+    keluar = sys.argv[1] if len(sys.argv) > 1 else os.path.normpath(os.path.join(SINI, "..", "..", "Layout", bab, sub))
+    app, p = mulai()
+    crs = QgsCoordinateReferenceSystem.fromEpsgId(epsg)
+    p.setCrs(crs)
+    p.setTitle(judul)
+    return data, keluar, (sys.argv[1] if len(sys.argv) > 1 else data), app, p, crs
 
 
 def vektor(gpkg, layer, nama, saring=""):
@@ -173,16 +190,58 @@ KELAS_BATAS = {1: ("Batas provinsi", 0.6, "5;1.2;0.6;1.2;0.6;1.2"), 2: ("Batas k
                3: ("Batas kecamatan", 0.4, "2.4;1;0.5;1"), 4: ("Batas desa/kelurahan", 0.28, "0.5;0.9")}
 
 
-def layer_batas(gpkg, cakupan, crs, tingkat=(1, 2, 3, 4)):
+def layer_batas(gpkg, cakupan, crs, tingkat=(1, 2, 3, 4), halo=False):
     v = vektor(gpkg, "batas", "Batas administrasi")
     ada = nilai_tampil(v, "KLBADM", cakupan, crs)
     akar = QgsRuleBasedRenderer.Rule(None)
     for k in tingkat:
         if k in ada:
             nama, lebar, putus = KELAS_BATAS[k]
-            akar.appendChild(QgsRuleBasedRenderer.Rule(garis("#3a3a3a", lebar, putus), 0, 0, f'"KLBADM"={k}', nama))
+            s = garis("#3a3a3a", lebar, putus)
+            if halo:  # alas putih agar terbaca di atas citra
+                s.insertSymbolLayer(0, garis("255,255,255,190", lebar + 0.35, ujung="flat").takeSymbolLayer(0))
+            akar.appendChild(QgsRuleBasedRenderer.Rule(s, 0, 0, f'"KLBADM"={k}', nama))
     v.setRenderer(QgsRuleBasedRenderer(akar))
     return v
+
+
+def rel_simbol(faktor=1.0):
+    """Jalan kereta api: garis hitam dengan balok melintang."""
+    s = garis("#111111", 0.35 * faktor, ujung="flat")
+    h = QgsHashedLineSymbolLayer(True, 2.0 * faktor)
+    h.setHashLength(1.5 * faktor)
+    h.setSubSymbol(garis("#111111", 0.28 * faktor, ujung="flat"))
+    s.appendSymbolLayer(h)
+    return s
+
+
+def kelas_nilai(layer, kelas):
+    """Tampilan raster nilai kontinu dalam kelas; kelas: [(batas atas, warna, label)], batas terakhir None."""
+    f = QgsColorRampShader()
+    f.setColorRampType(Qgis.ShaderInterpolationMethod.Discrete)
+    f.setColorRampItemList([QgsColorRampShader.ColorRampItem(float("inf") if a is None else a, QColor(w), n) for a, w, n in kelas])
+    sh = QgsRasterShader()
+    sh.setRasterShaderFunction(f)
+    layer.setRenderer(QgsSingleBandPseudoColorRenderer(layer.dataProvider(), 1, sh))
+    return layer
+
+
+def nama_layer(gpkg, layer, nama, ekspresi, format_, saring="", tempat=None, prioritas=5, **k):
+    """Layer yang hanya menampilkan nama (tanpa simbol)."""
+    v = vektor(gpkg, layer, nama, saring)
+    v.setRenderer(QgsNullSymbolRenderer())
+    labeli(v, ekspresi, format_, tempat if tempat is not None else Qgis.LabelPlacement.Horizontal, prioritas, **k)
+    return v
+
+
+def posisi_label(layer, x, y, epsg):
+    """Tetapkan letak label di titik (x, y) dalam CRS peta."""
+    s = layer.labeling().settings()
+    t = f"transform(make_point({x},{y}),'EPSG:{epsg}','{layer.crs().authid()}')"
+    PP = QgsPalLayerSettings.Property
+    for k, e in ((PP.PositionX, f"x({t})"), (PP.PositionY, f"y({t})"), (PP.Hali, "'Center'"), (PP.Vali, "'Half'")):
+        s.dataDefinedProperties().setProperty(k, QgsProperty.fromExpression(e))
+    layer.setLabeling(QgsVectorLayerSimpleLabeling(s))
 
 
 def nilai_tampil(layer, kolom, cakupan, crs):
@@ -306,12 +365,16 @@ class Lembar:
             return g
 
         ribu = "replace(format_number(@grid_number,0,'en'),',','.')"
-        g = siapkan("Grid UTM", utm, 0.8, TEKS, f"{ribu} || if(@grid_axis='x',' mT',' mU')")
+        e = m.extent()  # label utara yang terlalu dekat sudut dihilangkan agar tidak menabrak label timur
+        d = 5 * e.height() / m.rect().height()
+        g = siapkan("Grid UTM", utm, 0.8, TEKS, f"CASE WHEN @grid_axis='x' THEN {ribu} || ' mT' "
+                    f"WHEN @grid_number BETWEEN {e.yMinimum() + d} AND {e.yMaximum() - d} THEN {ribu} || ' mU' ELSE '' END")
         g.setStyle(S.GridStyle.Solid)
         g.setLineSymbol(garis("#66333333", 0.1, ujung="flat"))
-        menit = "round(abs(@grid_number)*60)"
+        det = "round(abs(@grid_number)*3600)"
+        detik = f" || lpad(to_string({det}%60),2,'0') || '″'" if geo_menit < 1 else ""
         g = siapkan("Grid geografis", geo_menit / 60, 3.2, "#1c5f93",
-                    f"to_string(floor({menit}/60)) || '°' || lpad(to_string({menit}%60),2,'0') || '′ ' || "
+                    f"to_string(floor({det}/3600)) || '°' || lpad(to_string(floor(({det}%3600)/60)),2,'0') || '′'{detik} || ' ' || "
                     "if(@grid_axis='x','BT',if(@grid_number<0,'LS','LU'))")
         g.setCrs(QgsCoordinateReferenceSystem.fromEpsgId(4326))
         g.setStyle(S.GridStyle.FrameAnnotationsOnly)
@@ -463,6 +526,29 @@ class Lembar:
                 self.garis(x, yy, x + w, yy, 0.2)
         return y + len(data) * tinggi
 
+    def daftar(self, x, y, lebar, isi, tinggi=4.8, kolom=1, ukuran=7.5):
+        """Legenda kotak warna: isi [(warna, teks)]; kembalikan y akhir."""
+        baris = -(-len(isi) // kolom)
+        for i, (wn, tx) in enumerate(isi):
+            xx, yy = x + (i // baris) * lebar / kolom, y + (i % baris) * tinggi
+            self.kotak(xx, yy + (tinggi - 3) / 2, 6.5, 3, wn, "#555555", 0.1)
+            self.teks(tx, xx + 8.5, yy, lebar / kolom - 9, tinggi, ukuran, tegak="tengah")
+        return y + baris * tinggi
+
+    def diagram(self, tinggi, nas, reg, ne, wilayah, acuan, bagi=0.47):
+        """Blok diagram lokasi: Indonesia lalu provinsi/kabupaten (wilayah = xmin, ymin, xmax, ymax derajat)."""
+        x, y, w = self.blok(tinggi, "DIAGRAM LOKASI")
+        c4 = QgsCoordinateReferenceSystem.fromEpsgId(4326)
+        h = tinggi - 6.6 - 3 - 1.5
+        self.inset(x, y, w, h * bagi, [nas, ne], QgsRectangle(94.5, -11.5, 141.5, 6.5), c4, acuan, "titik", "Diagram Indonesia")
+        self.inset(x, y + h * bagi + 1.5, w, h * (1 - bagi), [reg, ne], QgsRectangle(*wilayah), c4, acuan, "kotak", "Diagram wilayah")
+
+    def uraian(self, judul, tinggi, baris, ukuran=7.5, penyusun=False):
+        x, y, w = self.blok(tinggi, judul)
+        self.teks("\n".join(baris), x, y - 0.6, w, tinggi - (13 if penyusun else 7), ukuran)
+        if penyusun:
+            self.teks(f"Penyusun: {PENYUSUN} · 2026", x, self.y - 6.5, w, 4, 7, True)
+
     # ---- simpan
     def simpan(self, qgz, keluaran):
         self.p.layoutManager().addLayout(self.l)
@@ -481,6 +567,7 @@ class Lembar:
 def layer_inset(provinsi, kabupaten):
     """Lapisan diagram lokasi: Indonesia (provinsi disorot) dan provinsi (kabupaten disorot)."""
     g = os.path.join(SINI, "Inset-BIG.gpkg")
+    daftar = ",".join(f"'{k}'" for k in ([kabupaten] if isinstance(kabupaten, str) else kabupaten))
     nas = vektor(g, "kabkota", "Provinsi (diagram lokasi)")
     akar = QgsRuleBasedRenderer.Rule(None)
     akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#d9773f", "#d9773f", 0.05), 0, 0, f"\"WADMPR\"='{provinsi}'", provinsi))
@@ -488,7 +575,7 @@ def layer_inset(provinsi, kabupaten):
     nas.setRenderer(QgsRuleBasedRenderer(akar))
     reg = vektor(g, "kabkota", "Kabupaten/kota (diagram lokasi)")
     akar = QgsRuleBasedRenderer.Rule(None)
-    akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#e8a87c", "#6b6b6b", 0.15), 0, 0, f"\"WADMKK\"='{kabupaten}'", kabupaten))
+    akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#e8a87c", "#6b6b6b", 0.15), 0, 0, f"\"WADMKK\" IN ({daftar})", "Lokasi kajian"))
     akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#f3efe2", "#6b6b6b", 0.15), 0, 0, "ELSE", "Kabupaten/kota lain"))
     reg.setRenderer(QgsRuleBasedRenderer(akar))
     labeli(reg, "\"WADMKK\"", fmt(7, halo=0.5), Qgis.LabelPlacement.Horizontal)
