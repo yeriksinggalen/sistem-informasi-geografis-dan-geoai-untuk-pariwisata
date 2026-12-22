@@ -10,7 +10,9 @@ function tampil(judul, kamus) {
     print(judul);
     Object.keys(h).forEach(function (k) {
       var n = h[k];
-      print('  ' + k + ': ' + (typeof n === 'number' ? Math.round(n * 1e6) / 1e6 : JSON.stringify(n)));
+      print('  ' + k + ': ' + JSON.stringify(n, function (_, v) {
+        return typeof v === 'number' ? Math.round(v * 1e6) / 1e6 : v;
+      }));
     });
   });
 }
@@ -65,20 +67,19 @@ function run(i0,i1) {
   var diff=b.subtract(a).rename(['Delta_NDVI','Delta_MNDWI']);
   // Radius 1500 m dari pin SISParnas; bukan batas Pulau Lusi.
   var pin=ee.Geometry.Point([112.8699226,-7.5661922]);
-  var circle=pin.transform(ee.Projection(crs),1).buffer(1500,1,ee.Projection(crs));
+  var circle=pin.transform(ee.Projection(crs),1).buffer(1500,ee.ErrorMargin(1,'projected'),ee.Projection(crs));
   function med(i,b,g) { return report(i.select(b),g,median).get(b); }
   function qa(g,name) {
     tampil('7.8 '+name,{
       piksel_seluruhnya: report(grid(ee.Image.constant(1)).rename('n'),g,ee.Reducer.count()).get('n'),
       piksel_valid: report(a.select('NDVI'),g,ee.Reducer.count()).get('NDVI'),
-      median_NDVI_2020: med(a,'NDVI',g), median_NDVI_2025: med(b,'NDVI',g),
-      median_selisih_NDVI: med(diff,'Delta_NDVI',g),
-      median_MNDWI_2020: med(a,'MNDWI',g), median_MNDWI_2025: med(b,'MNDWI',g),
-      median_selisih_MNDWI: med(diff,'Delta_MNDWI',g)
+      // Urutan angka: median 2020, median 2025, median selisih per piksel.
+      NDVI_2020_2025_selisih: [med(a,'NDVI',g), med(b,'NDVI',g), med(diff,'Delta_NDVI',g)],
+      MNDWI_2020_2025_selisih: [med(a,'MNDWI',g), med(b,'MNDWI',g), med(diff,'Delta_MNDWI',g)]
     });
   }
   qa(roi,'Seluruh cakupan'); qa(circle,'Radius 1,5 km');
-  Map.centerObject(roi,12); Map.addLayer(a.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2020',false);
+  Map.centerObject(roi,13); Map.addLayer(a.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2020',false);
   Map.addLayer(b.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2025',false);
   Map.addLayer(diff.select('Delta_NDVI'),{min:-1,max:1,palette:['b33c22','ffffff','006633']},'Delta NDVI');
   Map.addLayer(diff.select('Delta_MNDWI'),{min:-1,max:1,palette:['b33c22','ffffff','2255aa']},'Delta MNDWI',false);

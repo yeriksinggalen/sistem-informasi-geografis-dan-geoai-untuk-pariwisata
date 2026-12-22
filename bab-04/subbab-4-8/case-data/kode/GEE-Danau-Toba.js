@@ -45,6 +45,6 @@ tampil('4.8 Hasil', {
   median_NDVI_perairan: hitung(ndvi.updateMask(scl.eq(6)), median)
 });
 
-Map.centerObject(roi, 12);
+Map.centerObject(roi, 13);
 Map.addLayer(img.clip(roi), {bands: ['B4', 'B3', 'B2'], min: 200, max: 3000, gamma: 1.5}, 'Warna alami', false);
 Map.addLayer(ndvi.clip(roi), {min: -1, max: 1, palette: ['244c77', 'e7e6d0', '176748']}, 'NDVI');
