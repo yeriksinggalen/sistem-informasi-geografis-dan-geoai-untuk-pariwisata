@@ -32,6 +32,7 @@ Batasan: Jarak dan waktu adalah keluaran model pada 22 Desember 2026 dan dapat b
 - [Pengambilan data publik (Python)](case-data/kode/fetch.py)
 - [Penyusunan jaringan dan rute (Python)](case-data/kode/build.py)
 - [Layout peta, PyQGIS (Python)](case-data/kode/layout.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_rute.py)
 
 ## Referensi ilmiah
 

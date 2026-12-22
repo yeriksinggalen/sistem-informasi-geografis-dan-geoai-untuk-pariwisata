@@ -3518,6 +3518,10 @@
         {
           "title": "Layout peta, PyQGIS (Python)",
           "url": "../bab-11/subbab-11-8/case-data/kode/layout.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_rute.py"
         }
       ],
       "referensi": [

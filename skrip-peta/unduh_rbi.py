@@ -25,16 +25,25 @@ LAYERS_50 = {
     "danau": (RBI, 702, "Danau 1:50.000"), "permukiman": (RBI, 688, "Permukiman (area) 1:50.000"),
     "toponim": (RBI, 9, "Toponim 50K"), **{k: LAYERS[k] for k in ("area_kec", "area_desa", "batas")},
 }
+# skala regional (dua kabupaten): RBI 1:25.000 yang disaring agar sesuai skala 1:250.000
+BERNAMA = "NAMOBJ IS NOT NULL AND NAMOBJ<>' ' AND NAMOBJ<>''"
+LAYERS_REG = {
+    "jalan": (RBI, 547, "Ruas Jalan 1:25.000, arteri dan kolektor", "REMARK IN ('Jalan Arteri','Jalan Kolektor')"),
+    "kereta": LAYERS["kereta"], "sungai_garis": (RBI, 566, "Sungai (garis) 1:25.000, yang bernama", BERNAMA),
+    **{k: LAYERS[k] for k in ("sungai_area", "garis_pantai")},
+    "toponim": (RBI, 7, "Toponim 25K, unsur laut dan ibu kota", "REMARK IN ('Teluk','Tanjung','Ujung','Ibukota Kecamatan','Kota','Kecamatan','Gunung')"),
+    "area_kec": LAYERS["area_kec"], "batas": (*LAYERS["batas"], "KLBADM IN (1,2,3)"),
+}
 def get(url, **p):
-    a = ["curl", "-sS", "-m", "120", "--retry", "4", "-G", url]
+    a = ["curl", "-sS", "-m", "240", "--retry", "4", "-G", url]
     for k, v in p.items(): a += ["--data-urlencode", f"{k}={v}"]
     r = subprocess.run(a, capture_output=True, text=True)
     if r.returncode: raise RuntimeError(r.stderr)
     d = json.loads(r.stdout)
     if "error" in d: raise RuntimeError(f"{url}: {d['error']}")
     return d
-def fetch(service, lid, bbox, **extra):
-    base = dict(where="1=1", geometry=bbox, geometryType="esriGeometryEnvelope", inSR=4326,
+def fetch(service, lid, bbox, where="1=1", **extra):
+    base = dict(where=where, geometry=bbox, geometryType="esriGeometryEnvelope", inSR=4326,
                 spatialRel="esriSpatialRelIntersects")
     url = f"{service}/{lid}/query"
     ids = get(url, returnIdsOnly="true", f="json", **base)
@@ -46,13 +55,13 @@ def fetch(service, lid, bbox, **extra):
     if len(feats) != n: raise RuntimeError(f"layer {lid}: {len(feats)} dari {n} fitur")
     return feats
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("bbox"); ap.add_argument("--ogr2ogr", default="ogr2ogr"); ap.add_argument("--skala", default="25", choices=("25", "50"))
+    ap = argparse.ArgumentParser(); ap.add_argument("out"); ap.add_argument("bbox"); ap.add_argument("--ogr2ogr", default="ogr2ogr"); ap.add_argument("--skala", default="25", choices=("25", "50", "reg"))
     a = ap.parse_args()
     if os.path.exists(a.out): sys.exit(f"{a.out} sudah ada; tidak ditimpa")
     log = {"penyedia": "Badan Informasi Geospasial (BIG)", "tanggal_akses": datetime.date.today().isoformat(), "bbox_wgs84": a.bbox, "layer": []}
     with tempfile.TemporaryDirectory() as t:
-        for name, (svc, lid, ket) in (LAYERS if a.skala == "25" else LAYERS_50).items():
-            f = [x for x in fetch(svc, lid, a.bbox) if x.get("geometry")]
+        for name, (svc, lid, ket, *syarat) in {"25": LAYERS, "50": LAYERS_50, "reg": LAYERS_REG}[a.skala].items():
+            f = [x for x in fetch(svc, lid, a.bbox, *syarat) if x.get("geometry")]
             log["layer"].append(dict(nama=name, keterangan=ket, url=f"{svc}/{lid}", fitur=len(f)))
             print(name, len(f), flush=True)
             if not f: continue

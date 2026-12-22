@@ -17,6 +17,7 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | 8.8 | `peta_bromo.py` | `Bromo-Layout` | 1:150.000 | 32749 | RBI 1:25.000 (jalan, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 14 Juli 2021; ESA WorldCover 2021 |
 | 9.8 | `peta_malioboro.py` | `Layout` | 1:12.500 dan 1:5.000 | 32749 | OpenStreetMap (jalan, rel, sungai); batas wilayah BIG edisi Juni 2026; Microsoft Global ML Building Footprints; UNESCO 1671; Wikidata |
 | 10.8 | `peta_labuan_bajo.py` | `Labuan-Bajo-NDVI, Labuan-Bajo-RGB` | 1:90.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); OpenStreetMap (jalan utama, landasan); Sentinel-2 L2A 27 Agustus 2020 dan 5 September 2025 |
+| 11.8 | `peta_rute.py` | `Layout` | 1:4.000 | 32748 dan 32749 | OpenStreetMap (jalan, rel, perairan, bangunan, penanda); batas wilayah BIG edisi Juni 2026; rute Valhalla (FOSSGIS) |
 | 12.8 | `peta_komodo.py` | `Komodo-Layout` | 1:250.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); ESA WorldCover 2021 |
 
 ## Berkas pendukung
@@ -24,7 +25,8 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | Berkas | Fungsi |
 |---|---|
 | `sni_layout.py` | Modul bersama: bingkai, kolom informasi tepi, grid, simbol, legenda, diagram lokasi, ekspor |
-| `unduh_rbi.py` | Mengunduh data dasar satu studi kasus dari layanan BIG (1:25.000 atau `--skala 50`) |
+| `ciamis_dasar.py` | Data titik dan peta dasar bersama untuk peta 3.8 dan 13.8 |
+| `unduh_rbi.py` | Mengunduh data dasar satu studi kasus dari layanan BIG (1:25.000, `--skala 50`, atau `--skala reg` untuk dua kabupaten) |
 | `unduh_inset.py` | Mengunduh batas kabupaten/kota untuk diagram lokasi |
 | `osm_ke_gpkg.py` | Mengubah hasil Overpass API menjadi GeoPackage peta dasar |
 
