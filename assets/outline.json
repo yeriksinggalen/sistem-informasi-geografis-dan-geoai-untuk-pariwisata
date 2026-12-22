@@ -1,0 +1,772 @@
+[
+  {
+    "slug": "bab-01",
+    "title": "Sistem Informasi Geografis dan GeoAI dalam Pariwisata",
+    "sub": [
+      {
+        "number": "1.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-1-1"
+      },
+      {
+        "number": "1.2",
+        "title": "Konsep ruang, lokasi, wilayah, dan destinasi",
+        "slug": "subbab-1-2"
+      },
+      {
+        "number": "1.3",
+        "title": "Konsep dan perkembangan sistem informasi geografis",
+        "slug": "subbab-1-3"
+      },
+      {
+        "number": "1.4",
+        "title": "Komponen, arsitektur, dan fungsi GIS",
+        "slug": "subbab-1-4"
+      },
+      {
+        "number": "1.5",
+        "title": "Hubungan geografi, pariwisata, dan kecerdasan artifisial",
+        "slug": "subbab-1-5"
+      },
+      {
+        "number": "1.6",
+        "title": "Konsep dan ruang lingkup GeoAI",
+        "slug": "subbab-1-6"
+      },
+      {
+        "number": "1.7",
+        "title": "Peran GIS dan GeoAI dalam pengambilan keputusan",
+        "slug": "subbab-1-7"
+      },
+      {
+        "number": "1.8",
+        "title": "Studi kasus - pemetaan sistem destinasi Borobudur",
+        "slug": "subbab-1-8"
+      },
+      {
+        "number": "1.9",
+        "title": "Penutup",
+        "slug": "subbab-1-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-02",
+    "title": "Model Data Geospasial dan Kartografi Digital",
+    "sub": [
+      {
+        "number": "2.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-2-1"
+      },
+      {
+        "number": "2.2",
+        "title": "Model data vektor dan raster",
+        "slug": "subbab-2-2"
+      },
+      {
+        "number": "2.3",
+        "title": "Data atribut, topologi, dan relasi spasial",
+        "slug": "subbab-2-3"
+      },
+      {
+        "number": "2.4",
+        "title": "Sistem koordinat, proyeksi, dan datum",
+        "slug": "subbab-2-4"
+      },
+      {
+        "number": "2.5",
+        "title": "Skala, resolusi, dan akurasi spasial",
+        "slug": "subbab-2-5"
+      },
+      {
+        "number": "2.6",
+        "title": "Simbologi, klasifikasi, dan visualisasi peta",
+        "slug": "subbab-2-6"
+      },
+      {
+        "number": "2.7",
+        "title": "Prinsip layout dan komunikasi kartografis",
+        "slug": "subbab-2-7"
+      },
+      {
+        "number": "2.8",
+        "title": "Studi kasus - pemetaan destinasi Kota Lama Semarang",
+        "slug": "subbab-2-8"
+      },
+      {
+        "number": "2.9",
+        "title": "Penutup",
+        "slug": "subbab-2-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-03",
+    "title": "Akuisisi, Integrasi, dan Manajemen Data Pariwisata",
+    "sub": [
+      {
+        "number": "3.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-3-1"
+      },
+      {
+        "number": "3.2",
+        "title": "Sumber data spasial primer dan sekunder",
+        "slug": "subbab-3-2"
+      },
+      {
+        "number": "3.3",
+        "title": "BIG, BPS, SISParnas, dan data pemerintah",
+        "slug": "subbab-3-3"
+      },
+      {
+        "number": "3.4",
+        "title": "GPS, GNSS, survei lapangan, dan geotagging",
+        "slug": "subbab-3-4"
+      },
+      {
+        "number": "3.5",
+        "title": "OpenStreetMap dan data geospasial partisipatif",
+        "slug": "subbab-3-5"
+      },
+      {
+        "number": "3.6",
+        "title": "Basis data spasial dan PostGIS",
+        "slug": "subbab-3-6"
+      },
+      {
+        "number": "3.7",
+        "title": "Metadata, interoperabilitas, dan kualitas data",
+        "slug": "subbab-3-7"
+      },
+      {
+        "number": "3.8",
+        "title": "Studi kasus - inventarisasi daya tarik wisata Pangandaran-Ciamis",
+        "slug": "subbab-3-8"
+      },
+      {
+        "number": "3.9",
+        "title": "Penutup",
+        "slug": "subbab-3-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-04",
+    "title": "Penginderaan Jauh dan Pengolahan Citra Satelit",
+    "sub": [
+      {
+        "number": "4.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-4-1"
+      },
+      {
+        "number": "4.2",
+        "title": "Prinsip penginderaan jauh dan spektrum elektromagnetik",
+        "slug": "subbab-4-2"
+      },
+      {
+        "number": "4.3",
+        "title": "Sensor optik, radar, dan model elevasi digital",
+        "slug": "subbab-4-3"
+      },
+      {
+        "number": "4.4",
+        "title": "Karakteristik Sentinel, Landsat, dan DEM",
+        "slug": "subbab-4-4"
+      },
+      {
+        "number": "4.5",
+        "title": "Koreksi, masking, mosaik, dan komposit citra",
+        "slug": "subbab-4-5"
+      },
+      {
+        "number": "4.6",
+        "title": "Resolusi spasial, spektral, temporal, dan radiometrik",
+        "slug": "subbab-4-6"
+      },
+      {
+        "number": "4.7",
+        "title": "Interpretasi citra dan validasi lapangan",
+        "slug": "subbab-4-7"
+      },
+      {
+        "number": "4.8",
+        "title": "Studi kasus - pengamatan lingkungan destinasi Danau Toba",
+        "slug": "subbab-4-8"
+      },
+      {
+        "number": "4.9",
+        "title": "Penutup",
+        "slug": "subbab-4-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-05",
+    "title": "Analisis Spasial dalam Perencanaan Pariwisata",
+    "sub": [
+      {
+        "number": "5.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-5-1"
+      },
+      {
+        "number": "5.2",
+        "title": "Query spasial dan spatial join",
+        "slug": "subbab-5-2"
+      },
+      {
+        "number": "5.3",
+        "title": "Analisis kedekatan dan buffer",
+        "slug": "subbab-5-3"
+      },
+      {
+        "number": "5.4",
+        "title": "Overlay dan analisis kesesuaian wilayah",
+        "slug": "subbab-5-4"
+      },
+      {
+        "number": "5.5",
+        "title": "Analisis lereng, elevasi, dan medan",
+        "slug": "subbab-5-5"
+      },
+      {
+        "number": "5.6",
+        "title": "Analisis jaringan dan wilayah pelayanan",
+        "slug": "subbab-5-6"
+      },
+      {
+        "number": "5.7",
+        "title": "Analisis multikriteria spasial",
+        "slug": "subbab-5-7"
+      },
+      {
+        "number": "5.8",
+        "title": "Studi kasus - kesesuaian pengembangan kawasan wisata",
+        "slug": "subbab-5-8"
+      },
+      {
+        "number": "5.9",
+        "title": "Penutup",
+        "slug": "subbab-5-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-06",
+    "title": "Statistika Spasial dan Pola Distribusi Pariwisata",
+    "sub": [
+      {
+        "number": "6.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-6-1"
+      },
+      {
+        "number": "6.2",
+        "title": "Distribusi spasial, konsentrasi, dan dispersi",
+        "slug": "subbab-6-2"
+      },
+      {
+        "number": "6.3",
+        "title": "Analisis pola titik dan nearest neighbor",
+        "slug": "subbab-6-3"
+      },
+      {
+        "number": "6.4",
+        "title": "Kernel density estimation",
+        "slug": "subbab-6-4"
+      },
+      {
+        "number": "6.5",
+        "title": "Autokorelasi spasial - Moran's I dan Geary's C",
+        "slug": "subbab-6-5"
+      },
+      {
+        "number": "6.6",
+        "title": "Hot spot analysis dan LISA",
+        "slug": "subbab-6-6"
+      },
+      {
+        "number": "6.7",
+        "title": "Regresi spasial dan geographically weighted regression",
+        "slug": "subbab-6-7"
+      },
+      {
+        "number": "6.8",
+        "title": "Studi kasus - konsentrasi atraksi dan fasilitas wisata Bali",
+        "slug": "subbab-6-8"
+      },
+      {
+        "number": "6.9",
+        "title": "Penutup",
+        "slug": "subbab-6-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-07",
+    "title": "Analisis Lingkungan dan Ekstraksi Fitur Spasial",
+    "sub": [
+      {
+        "number": "7.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-7-1"
+      },
+      {
+        "number": "7.2",
+        "title": "Indeks vegetasi (NDVI, EVI)",
+        "slug": "subbab-7-2"
+      },
+      {
+        "number": "7.3",
+        "title": "Indeks perairan dan kebasahan (NDWI, MNDWI)",
+        "slug": "subbab-7-3"
+      },
+      {
+        "number": "7.4",
+        "title": "Indeks kawasan terbangun (NDBI)",
+        "slug": "subbab-7-4"
+      },
+      {
+        "number": "7.5",
+        "title": "Suhu permukaan lahan (LST)",
+        "slug": "subbab-7-5"
+      },
+      {
+        "number": "7.6",
+        "title": "Tekstur, morfologi, dan fitur topografi",
+        "slug": "subbab-7-6"
+      },
+      {
+        "number": "7.7",
+        "title": "Analisis perubahan tutupan lahan",
+        "slug": "subbab-7-7"
+      },
+      {
+        "number": "7.8",
+        "title": "Studi kasus - perubahan lingkungan kawasan wisata pesisir",
+        "slug": "subbab-7-8"
+      },
+      {
+        "number": "7.9",
+        "title": "Penutup",
+        "slug": "subbab-7-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-08",
+    "title": "Machine Learning untuk Analisis Geospasial",
+    "sub": [
+      {
+        "number": "8.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-8-1"
+      },
+      {
+        "number": "8.2",
+        "title": "Representasi data dan fitur geospasial",
+        "slug": "subbab-8-2"
+      },
+      {
+        "number": "8.3",
+        "title": "Klasifikasi - Random Forest dan Support Vector Machine",
+        "slug": "subbab-8-3"
+      },
+      {
+        "number": "8.4",
+        "title": "Regresi dan prediksi spasial",
+        "slug": "subbab-8-4"
+      },
+      {
+        "number": "8.5",
+        "title": "Clustering - K-Means dan DBSCAN",
+        "slug": "subbab-8-5"
+      },
+      {
+        "number": "8.6",
+        "title": "Seleksi fitur, pelatihan, dan tuning model",
+        "slug": "subbab-8-6"
+      },
+      {
+        "number": "8.7",
+        "title": "Validasi spasial, spatial leakage, dan evaluasi model",
+        "slug": "subbab-8-7"
+      },
+      {
+        "number": "8.8",
+        "title": "Studi kasus - klasifikasi tutupan lahan destinasi",
+        "slug": "subbab-8-8"
+      },
+      {
+        "number": "8.9",
+        "title": "Penutup",
+        "slug": "subbab-8-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-09",
+    "title": "Deep Learning dan Computer Vision Geospasial",
+    "sub": [
+      {
+        "number": "9.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-9-1"
+      },
+      {
+        "number": "9.2",
+        "title": "Jaringan saraf dan representasi citra geospasial",
+        "slug": "subbab-9-2"
+      },
+      {
+        "number": "9.3",
+        "title": "Convolutional Neural Network (CNN)",
+        "slug": "subbab-9-3"
+      },
+      {
+        "number": "9.4",
+        "title": "Deteksi objek geospasial",
+        "slug": "subbab-9-4"
+      },
+      {
+        "number": "9.5",
+        "title": "Segmentasi citra dengan U-Net",
+        "slug": "subbab-9-5"
+      },
+      {
+        "number": "9.6",
+        "title": "Vision Transformer dan foundation model penginderaan jauh",
+        "slug": "subbab-9-6"
+      },
+      {
+        "number": "9.7",
+        "title": "Evaluasi, interpretabilitas, dan generalisasi model",
+        "slug": "subbab-9-7"
+      },
+      {
+        "number": "9.8",
+        "title": "Studi kasus - deteksi bangunan dan fasilitas wisata",
+        "slug": "subbab-9-8"
+      },
+      {
+        "number": "9.9",
+        "title": "Penutup",
+        "slug": "subbab-9-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-10",
+    "title": "Analisis Spasiotemporal dan Pemodelan Prediktif",
+    "sub": [
+      {
+        "number": "10.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-10-1"
+      },
+      {
+        "number": "10.2",
+        "title": "Konsep data spasial deret waktu",
+        "slug": "subbab-10-2"
+      },
+      {
+        "number": "10.3",
+        "title": "Pendeteksian perubahan multitemporal",
+        "slug": "subbab-10-3"
+      },
+      {
+        "number": "10.4",
+        "title": "Analisis tren dan musiman",
+        "slug": "subbab-10-4"
+      },
+      {
+        "number": "10.5",
+        "title": "Pemodelan perubahan lingkungan berbasis deret waktu",
+        "slug": "subbab-10-5"
+      },
+      {
+        "number": "10.6",
+        "title": "Pembelajaran spasiotemporal dan prediksi",
+        "slug": "subbab-10-6"
+      },
+      {
+        "number": "10.7",
+        "title": "Ketidakpastian, validasi temporal, dan evaluasi",
+        "slug": "subbab-10-7"
+      },
+      {
+        "number": "10.8",
+        "title": "Studi kasus - dinamika kawasan pariwisata Labuan Bajo",
+        "slug": "subbab-10-8"
+      },
+      {
+        "number": "10.9",
+        "title": "Penutup",
+        "slug": "subbab-10-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-11",
+    "title": "Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute",
+    "sub": [
+      {
+        "number": "11.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-11-1"
+      },
+      {
+        "number": "11.2",
+        "title": "Mobilitas wisatawan dan data lintasan",
+        "slug": "subbab-11-2"
+      },
+      {
+        "number": "11.3",
+        "title": "Analisis jaringan jalan dan transportasi",
+        "slug": "subbab-11-3"
+      },
+      {
+        "number": "11.4",
+        "title": "Aksesibilitas pejalan kaki dan transportasi publik",
+        "slug": "subbab-11-4"
+      },
+      {
+        "number": "11.5",
+        "title": "Algoritma shortest path dan optimasi rute",
+        "slug": "subbab-11-5"
+      },
+      {
+        "number": "11.6",
+        "title": "Analisis isochrone dan jangkauan layanan",
+        "slug": "subbab-11-6"
+      },
+      {
+        "number": "11.7",
+        "title": "Pemodelan arus perjalanan dan itinerari berbasis GeoAI",
+        "slug": "subbab-11-7"
+      },
+      {
+        "number": "11.8",
+        "title": "Studi kasus - konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama",
+        "slug": "subbab-11-8"
+      },
+      {
+        "number": "11.9",
+        "title": "Penutup",
+        "slug": "subbab-11-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-12",
+    "title": "GeoAI untuk Pariwisata Berkelanjutan",
+    "sub": [
+      {
+        "number": "12.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-12-1"
+      },
+      {
+        "number": "12.2",
+        "title": "Indikator spasial keberlanjutan destinasi",
+        "slug": "subbab-12-2"
+      },
+      {
+        "number": "12.3",
+        "title": "Analisis daya dukung kawasan wisata",
+        "slug": "subbab-12-3"
+      },
+      {
+        "number": "12.4",
+        "title": "Pemantauan vegetasi, biodiversitas, dan ekosistem",
+        "slug": "subbab-12-4"
+      },
+      {
+        "number": "12.5",
+        "title": "Perubahan tutupan lahan dan tekanan pembangunan",
+        "slug": "subbab-12-5"
+      },
+      {
+        "number": "12.6",
+        "title": "Analisis kepadatan wisatawan dan overtourism",
+        "slug": "subbab-12-6"
+      },
+      {
+        "number": "12.7",
+        "title": "Konservasi, zonasi, dan rekomendasi pengelolaan",
+        "slug": "subbab-12-7"
+      },
+      {
+        "number": "12.8",
+        "title": "Studi kasus - keberlanjutan kawasan wisata Komodo",
+        "slug": "subbab-12-8"
+      },
+      {
+        "number": "12.9",
+        "title": "Penutup",
+        "slug": "subbab-12-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-13",
+    "title": "GeoAI, Risiko Bencana, dan Ketahanan Destinasi",
+    "sub": [
+      {
+        "number": "13.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-13-1"
+      },
+      {
+        "number": "13.2",
+        "title": "Bahaya, paparan, kerentanan, dan risiko bencana",
+        "slug": "subbab-13-2"
+      },
+      {
+        "number": "13.3",
+        "title": "Pemetaan bahaya banjir, longsor, dan pesisir",
+        "slug": "subbab-13-3"
+      },
+      {
+        "number": "13.4",
+        "title": "Penginderaan jauh untuk pemantauan kejadian bencana",
+        "slug": "subbab-13-4"
+      },
+      {
+        "number": "13.5",
+        "title": "Pemodelan kerawanan berbasis machine learning",
+        "slug": "subbab-13-5"
+      },
+      {
+        "number": "13.6",
+        "title": "Integrasi bukti kejadian dan validasi spasial",
+        "slug": "subbab-13-6"
+      },
+      {
+        "number": "13.7",
+        "title": "Analisis jalur evakuasi dan sistem peringatan dini",
+        "slug": "subbab-13-7"
+      },
+      {
+        "number": "13.8",
+        "title": "Studi kasus - paparan daya tarik wisata di Pangandaran dan Ciamis",
+        "slug": "subbab-13-8"
+      },
+      {
+        "number": "13.9",
+        "title": "Penutup",
+        "slug": "subbab-13-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-14",
+    "title": "Integrasi QGIS, Google Earth Engine, Python, dan WebGIS",
+    "sub": [
+      {
+        "number": "14.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-14-1"
+      },
+      {
+        "number": "14.2",
+        "title": "Arsitektur alur analisis geospasial",
+        "slug": "subbab-14-2"
+      },
+      {
+        "number": "14.3",
+        "title": "Integrasi QGIS dan PyQGIS",
+        "slug": "subbab-14-3"
+      },
+      {
+        "number": "14.4",
+        "title": "Pengolahan data berskala besar dengan Google Earth Engine",
+        "slug": "subbab-14-4"
+      },
+      {
+        "number": "14.5",
+        "title": "Pemodelan dengan Python dan pustaka geospasial",
+        "slug": "subbab-14-5"
+      },
+      {
+        "number": "14.6",
+        "title": "WebGIS, API, dan dashboard spasial interaktif",
+        "slug": "subbab-14-6"
+      },
+      {
+        "number": "14.7",
+        "title": "Sistem pendukung keputusan dan analisis skenario",
+        "slug": "subbab-14-7"
+      },
+      {
+        "number": "14.8",
+        "title": "Studi kasus - pengembangan dashboard GeoAI destinasi",
+        "slug": "subbab-14-8"
+      },
+      {
+        "number": "14.9",
+        "title": "Penutup",
+        "slug": "subbab-14-9"
+      }
+    ]
+  },
+  {
+    "slug": "bab-15",
+    "title": "Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata",
+    "sub": [
+      {
+        "number": "15.1",
+        "title": "Pendahuluan",
+        "slug": "subbab-15-1"
+      },
+      {
+        "number": "15.2",
+        "title": "Etika data geospasial dan privasi lokasi",
+        "slug": "subbab-15-2"
+      },
+      {
+        "number": "15.3",
+        "title": "Bias spasial, ketidakpastian, dan keadilan algoritma",
+        "slug": "subbab-15-3"
+      },
+      {
+        "number": "15.4",
+        "title": "Explainable GeoAI dan transparansi model",
+        "slug": "subbab-15-4"
+      },
+      {
+        "number": "15.5",
+        "title": "Keamanan, lisensi, dan kedaulatan data",
+        "slug": "subbab-15-5"
+      },
+      {
+        "number": "15.6",
+        "title": "Reproduksibilitas penelitian dan integritas akademik",
+        "slug": "subbab-15-6"
+      },
+      {
+        "number": "15.7",
+        "title": "Generative AI, agen geospasial, dan spatial digital twins",
+        "slug": "subbab-15-7"
+      },
+      {
+        "number": "15.8",
+        "title": "Agenda riset dan kompetensi profesional masa depan",
+        "slug": "subbab-15-8"
+      },
+      {
+        "number": "15.9",
+        "title": "Studi kasus - audit sistem GeoAI untuk pengelolaan destinasi",
+        "slug": "subbab-15-9"
+      },
+      {
+        "number": "15.10",
+        "title": "Penutup",
+        "slug": "subbab-15-10"
+      }
+    ]
+  }
+]
