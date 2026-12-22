@@ -264,6 +264,10 @@
         {
           "title": "Perhitungan dan peta, PyQGIS (Python)",
           "url": "../bab-01/subbab-1-8/case-data/kode/build_case.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_borobudur.py"
         }
       ],
       "referensi": [
@@ -564,6 +568,10 @@
         {
           "title": "Pengolahan dan peta, PyQGIS (Python)",
           "url": "../bab-02/subbab-2-8/case-data/kode/build_case.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_kota_lama.py"
         }
       ],
       "referensi": [
@@ -1209,6 +1217,10 @@
           "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-04/subbab-4-8/case-data/kode/GEE-Danau-Toba.js",
           "note": "Dijalankan di Code Editor pada 22 Desember 2026."
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_danau_toba.py"
         }
       ],
       "referensi": [
@@ -1521,6 +1533,10 @@
         {
           "title": "Perhitungan lereng dan tabulasi silang (Python)",
           "url": "../bab-05/subbab-5-8/case-data/kode/process.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_mandalika.py"
         }
       ],
       "referensi": [
@@ -1837,6 +1853,10 @@
         {
           "title": "Layout PyQGIS",
           "url": "../bab-06/subbab-6-8/case-data/layout.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_denpasar.py"
         }
       ],
       "referensi": [
@@ -2171,6 +2191,10 @@
           "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-07/subbab-7-8/case-data/kode/GEE-Pulau-Lusi.js",
           "note": "Dijalankan di Code Editor pada 22 Desember 2026."
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_pulau_lusi.py"
         }
       ],
       "referensi": [
@@ -2512,6 +2536,10 @@
           "title": "Pemeriksaan hasil (Python)",
           "url": "../bab-08/subbab-8-8/case-data/kode/verify.py",
           "note": "Memerlukan proyek QGIS penulis yang tidak disertakan."
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_bromo.py"
         }
       ],
       "referensi": [
@@ -2828,6 +2856,10 @@
         {
           "title": "Seleksi dan perhitungan luas (Python)",
           "url": "../bab-09/subbab-9-8/case-data/kode/process.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_malioboro.py"
         }
       ],
       "referensi": [
@@ -3170,6 +3202,10 @@
           "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-10/subbab-10-8/case-data/kode/GEE-Labuan-Bajo.js",
           "note": "Dijalankan di Code Editor pada 22 Desember 2026."
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_labuan_bajo.py"
         }
       ],
       "referensi": [
@@ -3790,6 +3826,10 @@
         {
           "title": "Perhitungan luas per pulau (Python)",
           "url": "../bab-12/subbab-12-8/case-data/kode/process.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_komodo.py"
         }
       ],
       "referensi": [

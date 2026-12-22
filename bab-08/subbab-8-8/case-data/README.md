@@ -27,3 +27,6 @@ WorldCover adalah hasil klasifikasi tahunan dari Sentinel-1 dan Sentinel-2, tida
 - `kode/`: `acquire.py`, `prepare.py`, `train.py`, lalu `write.py`, dijalankan menurut urutan ini. `verify.py` memerlukan proyek QGIS penulis yang tidak disertakan; skrip itu dilampirkan untuk menunjukkan pemeriksaan yang dilakukan.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Skrip memerlukan GDAL, NumPy, SciPy, scikit-learn 1.8.0, dan joblib. Berkas model tidak disertakan karena dapat dibuat ulang oleh `train.py`.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:150.000, EPSG:32749. Sumber data pada peta: RBI 1:25.000 (jalan, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 14 Juli 2021; ESA WorldCover 2021. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

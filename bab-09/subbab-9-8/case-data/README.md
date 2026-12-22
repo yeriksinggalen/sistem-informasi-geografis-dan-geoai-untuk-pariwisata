@@ -15,3 +15,6 @@ Bukti hanya menunjukkan output deteksi penyedia dan perbandingan penanda; akuras
 - `kode/process.py`: seleksi bangunan dan perhitungan luas.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Data sumber diunduh dari alamat di `tile-metadata.json` dengan nama `building-tile.csv.gz`. Skrip memerlukan Shapely dan pyproj.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:12.500 dan 1:5.000, EPSG:32749. Sumber data pada peta: OpenStreetMap (jalan, rel, sungai); batas wilayah BIG edisi Juni 2026; Microsoft Global ML Building Footprints; UNESCO 1671; Wikidata. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

@@ -35,6 +35,7 @@ Batasan: Data sumber tidak memuat tingkat keyakinan deteksi dan tinggi bangunan.
 ## Kode
 
 - [Seleksi dan perhitungan luas (Python)](case-data/kode/process.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_malioboro.py)
 
 ## Referensi ilmiah
 

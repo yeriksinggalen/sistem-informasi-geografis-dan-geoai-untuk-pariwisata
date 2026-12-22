@@ -56,6 +56,7 @@ Hasil Python dan Google Earth Engine:
 - [Perhitungan perubahan (Python)](case-data/kode/process.py)
 - [Pemeriksaan hasil (Python)](case-data/kode/verify.py). Memerlukan proyek QGIS penulis yang tidak disertakan.
 - [Pemeriksaan silang (Google Earth Engine)](case-data/kode/GEE-Labuan-Bajo.js). Dijalankan di Code Editor pada 22 Desember 2026.
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_labuan_bajo.py)
 
 ## Referensi ilmiah
 

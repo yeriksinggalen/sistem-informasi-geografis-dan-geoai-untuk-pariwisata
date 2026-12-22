@@ -24,3 +24,6 @@ Dari 1.757.120 piksel ROI, 1.750.962 valid (99,65%). Median NDVI darat (kelas SC
 - `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Saluran asli diunduh kembali dari alamat di `selected-scene.json`. Skrip memerlukan GDAL dan NumPy.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:100.000, EPSG:32647. Sumber data pada peta: RBI 1:50.000 (jalan, tepi danau, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 18 Agustus 2025. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

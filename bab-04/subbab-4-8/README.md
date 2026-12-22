@@ -51,6 +51,7 @@ Hasil Python dan Google Earth Engine:
 - [Pengambilan data (Python)](case-data/kode/acquire.py)
 - [Perhitungan NDVI (Python)](case-data/kode/process.py)
 - [Pemeriksaan silang (Google Earth Engine)](case-data/kode/GEE-Danau-Toba.js). Dijalankan di Code Editor pada 22 Desember 2026.
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_danau_toba.py)
 
 ## Referensi ilmiah
 

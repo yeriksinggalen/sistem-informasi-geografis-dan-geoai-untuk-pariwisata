@@ -15,3 +15,6 @@ KDE Gaussian dengan bandwidth 1 km, grid 250 m, bobot 1 per titik. Rumus densita
 
 ## Atribusi dan pemeriksaan
 Dinas Pariwisata Kota Denpasar dan Dinas PUPR Kota Denpasar, Portal Satu Data Denpasar, lisensi metadata Other (Public Domain). Olahan penulis, 2026. Endpoint CKAN dan ZIP sumber diuji kembali 22 Desember 2026; kedua hash cocok dengan input asli. ZIP asli tersedia dari penyedia; gunakan kedua link sumber di atas. File publik berisi hasil turunan dan CSV bersih, bukan metadata workstation pihak ketiga.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:100.000, EPSG:32750. Sumber data pada peta: RBI 1:25.000 (jalan, sungai, garis pantai, toponim); nama wilayah BIG edisi Juni 2026; titik DTW dan batas RTRW Satu Data Denpasar. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

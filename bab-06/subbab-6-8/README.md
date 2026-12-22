@@ -35,6 +35,7 @@ Batasan: Kepadatan titik tertinggi sekitar 1,454 titik per km². Angka ini mengg
 
 - [KDE Python NumPy/GDAL](case-data/process.py)
 - [Layout PyQGIS](case-data/layout.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_denpasar.py)
 
 ## Referensi ilmiah
 

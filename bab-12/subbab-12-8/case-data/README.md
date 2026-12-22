@@ -22,3 +22,6 @@ Komodo: sekitar 320,4 km² daratan terklasifikasi, pohon 45,1%, padang rumput 53
 - `kode/process.py`: pemotongan raster dan perhitungan luas.
 
 Untuk mengulang, buat folder kerja dengan subfolder `Script`, `Data`, dan `Output`. Simpan `process.py` di `Script`, lalu unduh tile WorldCover dari tautan di atas ke `Data/WorldCover-source.tif`. Skrip memerlukan GDAL, NumPy, dan SciPy.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:250.000, EPSG:32750. Sumber data pada peta: RBI 1:25.000 (garis pantai, toponim); ESA WorldCover 2021. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

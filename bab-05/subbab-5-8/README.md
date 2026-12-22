@@ -33,6 +33,7 @@ Batasan: Batas kelas bersifat eksploratif, bukan standar kelayakan resmi. Hasil 
 ## Kode
 
 - [Perhitungan lereng dan tabulasi silang (Python)](case-data/kode/process.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_mandalika.py)
 
 ## Referensi ilmiah
 

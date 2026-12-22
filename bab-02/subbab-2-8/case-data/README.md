@@ -21,3 +21,6 @@ Organisasi penanggung jawab program Copernicus berdasarkan hukum atau pendelegas
 - `kode/build_case.py`: menyiapkan data dan menyusun peta.
 
 Untuk mengulang, salin `kode/build_case.py` ke folder kerja baru, lalu unduh tile Copernicus DEM dari tautan di atas dengan nama `Copernicus_GLO30_S07_E110.tif`. Jalankan skrip dengan Python bawaan QGIS 3.40 atau yang lebih baru.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:10.000, EPSG:32749. Sumber data pada peta: OpenStreetMap (jalan, rel, perairan, bangunan); batas wilayah BIG edisi Juni 2026; Copernicus GLO-30; titik Wikidata dan Undip. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

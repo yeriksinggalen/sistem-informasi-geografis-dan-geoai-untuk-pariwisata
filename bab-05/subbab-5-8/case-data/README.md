@@ -21,3 +21,6 @@ Hasil akumulasi pada 106.370 sel daratan valid (9.573,3 ha) adalah 34,93%, 40,30
 - `kode/process.py`: perhitungan lereng dan tabulasi silang.
 
 Untuk mengulang, salin `kode/process.py` ke folder kerja baru dan unduh tile DSM dari tautan di atas dengan nama `Copernicus_GLO30_S09_E116.tif`. Skrip memerlukan GDAL dan NumPy.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:75.000, EPSG:32750. Sumber data pada peta: RBI 1:25.000 (jalan, sungai, garis pantai, toponim); batas wilayah BIG edisi Juni 2026; ESA WorldCover 2021; Copernicus GLO-30. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

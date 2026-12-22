@@ -30,6 +30,7 @@ Batasan: Angka ini adalah jarak lurus di permukaan bumi, bukan jarak tempuh mela
 ## Kode
 
 - [Perhitungan dan peta, PyQGIS (Python)](case-data/kode/build_case.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_borobudur.py)
 
 ## Referensi ilmiah
 
