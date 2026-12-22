@@ -1,8 +1,19 @@
-// DRAF verifikasi silang GEE, belum dijalankan di server. Tidak menghasilkan angka final.
-// Sumber: Sentinel-2 L2A di Earth Search (arsip lokal) dan GEE COPERNICUS/S2_SR_HARMONIZED.
-// Referensi katalog: https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED
-// Pencocokan harus tepat PRODUCT_ID; jika versi pemrosesan berbeda, berhenti.
-// Harmonized: skala 0.0001, jangan menerapkan pengurangan 1000 lagi.
+// Studi kasus 7.8: pemeriksaan silang NDVI dan MNDWI Pulau Lusi di Google Earth Engine.
+// Citra dicocokkan menurut PRODUCT_ID; skrip berhenti jika produknya tidak sama persis.
+// Koleksi HARMONIZED sudah mengoreksi pergeseran nilai, sehingga tidak perlu dikurangi 1000 lagi.
+// Median dihitung dengan histogram halus. Bawaan GEE memakai kelas yang terlalu lebar untuk NDVI.
+var median = ee.Reducer.median({maxBuckets: 16384, minBucketWidth: 0.0002}).unweighted();
+// Menulis hasil sebagai baris teks di Console agar mudah dibaca dan disalin.
+function tampil(judul, kamus) {
+  ee.Dictionary(kamus).evaluate(function (h, galat) {
+    if (galat) { print(judul + ' | GALAT: ' + galat); return; }
+    print(judul);
+    Object.keys(h).forEach(function (k) {
+      var n = h[k];
+      print('  ' + k + ': ' + (typeof n === 'number' ? Math.round(n * 1e6) / 1e6 : JSON.stringify(n)));
+    });
+  });
+}
 var crs = 'EPSG:32749';
 var tr = [20,0,703020,0,-20,9167240];
 var roi = ee.Geometry.Rectangle([703020,9157240,714000,9167240], ee.Projection(crs), false);
@@ -10,7 +21,7 @@ var catalog = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED');
 function selectProduct(start, end, tile, spacecraft, product) {
   var candidates = catalog.filterBounds(roi).filterDate(start, end)
     .filter(ee.Filter.eq('MGRS_TILE',tile)).filter(ee.Filter.eq('SPACECRAFT_NAME',spacecraft));
-  print('Kandidat / PRODUCT_ID',candidates.aggregate_array('PRODUCT_ID'));
+  tampil('7.8 Kandidat '+start,{produk:candidates.aggregate_array('PRODUCT_ID')});
   return candidates.filter(ee.Filter.inList('PRODUCT_ID',[product,product+'.SAFE']));
 }
 var c0 = selectProduct('2020-09-17','2020-09-18','49MGM','Sentinel-2A','S2A_MSIL2A_20200917T022551_N0500_R046_T49MGM_20230417T184823');
@@ -48,7 +59,6 @@ function calc(i) {
   return ee.Image.cat([ndvi,mndwi]).updateMask(good).clip(roi);
 }
 function run(i0,i1) {
-  print('Produk terpilih',i0.get('PRODUCT_ID'),i1.get('PRODUCT_ID'));
   var a=calc(i0), b=calc(i1);
   var paired=a.mask().reduce(ee.Reducer.min()).and(b.mask().reduce(ee.Reducer.min()));
   a=a.updateMask(paired); b=b.updateMask(paired);
@@ -56,24 +66,20 @@ function run(i0,i1) {
   // Radius 1500 m dari pin SISParnas; bukan batas Pulau Lusi.
   var pin=ee.Geometry.Point([112.8699226,-7.5661922]);
   var circle=pin.transform(ee.Projection(crs),1).buffer(1500,1,ee.Projection(crs));
-  function classify(i) {
-    var n=i.select('NDVI'),m=i.select('MNDWI');
-    return n.gte(0).add(n.gte(.2)).add(n.gte(.4)).add(n.gte(.6)).add(1).rename('NDVI_kelas')
-      .addBands(m.gte(-.5).add(m.gte(0)).add(m.gte(.5)).add(1).rename('MNDWI_kelas'));
-  }
-  var reducer=ee.Reducer.mean().unweighted().combine({reducer2:ee.Reducer.median().unweighted(),sharedInputs:true})
-    .combine({reducer2:ee.Reducer.percentile([10,90]).unweighted(),sharedInputs:true})
-    .combine({reducer2:ee.Reducer.count(),sharedInputs:true});
+  function med(i,b,g) { return report(i.select(b),g,median).get(b); }
   function qa(g,name) {
-    print(name,'jumlah piksel ROI',report(grid(ee.Image.constant(1)),g,ee.Reducer.count()));
-    print(name,'2020',report(a,g,reducer),'2025',report(b,g,reducer),'delta',report(diff,g,reducer));
-    print(name,'frekuensi kelas 2020',report(classify(a),g,ee.Reducer.frequencyHistogram().unweighted()));
-    print(name,'frekuensi kelas 2025',report(classify(b),g,ee.Reducer.frequencyHistogram().unweighted()));
-    print(name,'persentase di atas ambang 2020',report(a.select('NDVI').gt(.4).addBands(a.select('MNDWI').gt(0)).multiply(100),g,ee.Reducer.mean().unweighted()));
-    print(name,'persentase di atas ambang 2025',report(b.select('NDVI').gt(.4).addBands(b.select('MNDWI').gt(0)).multiply(100),g,ee.Reducer.mean().unweighted()));
+    tampil('7.8 '+name,{
+      piksel_seluruhnya: report(grid(ee.Image.constant(1)).rename('n'),g,ee.Reducer.count()).get('n'),
+      piksel_valid: report(a.select('NDVI'),g,ee.Reducer.count()).get('NDVI'),
+      median_NDVI_2020: med(a,'NDVI',g), median_NDVI_2025: med(b,'NDVI',g),
+      median_selisih_NDVI: med(diff,'Delta_NDVI',g),
+      median_MNDWI_2020: med(a,'MNDWI',g), median_MNDWI_2025: med(b,'MNDWI',g),
+      median_selisih_MNDWI: med(diff,'Delta_MNDWI',g)
+    });
   }
-  qa(roi,'Seluruh cakupan'); qa(circle,'Radius 1.5 km');
-  Map.centerObject(roi,12); Map.addLayer(a.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2020');
-  Map.addLayer(b.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2025');
-  Map.addLayer(diff.select('Delta_MNDWI'),{min:-1,max:1,palette:['b33c22','ffffff','2255aa']},'Delta MNDWI');
+  qa(roi,'Seluruh cakupan'); qa(circle,'Radius 1,5 km');
+  Map.centerObject(roi,12); Map.addLayer(a.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2020',false);
+  Map.addLayer(b.select('NDVI'),{min:-1,max:1,palette:['003366','f6edd0','006633']},'NDVI 2025',false);
+  Map.addLayer(diff.select('Delta_NDVI'),{min:-1,max:1,palette:['b33c22','ffffff','006633']},'Delta NDVI');
+  Map.addLayer(diff.select('Delta_MNDWI'),{min:-1,max:1,palette:['b33c22','ffffff','2255aa']},'Delta MNDWI',false);
 }
