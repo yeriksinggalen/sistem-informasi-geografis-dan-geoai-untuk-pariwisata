@@ -1,4 +1,6 @@
-# Bab 10 — Analisis Spasiotemporal dan Pemodelan Prediktif
+# Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
+
+Menghubungkan perubahan temporal dengan pola spasial.
 
 - [10.1 Pendahuluan](subbab-10-1/)
 - [10.2 Konsep data spasial deret waktu](subbab-10-2/)

@@ -3,7 +3,12 @@
 Repositori pendamping buku referensi Dr. Yerik Afrianto Singgalen, M.Si., M.Kom.
 
 ## Data and Software Availability
-Repositori ini sedang disusun untuk menopang transparansi analisis spasial. Dataset legal, metadata, skrip QGIS/Python/GEE, versi perangkat lunak, instruksi reproduksi, dan tautan sumber akan ditambahkan pada bab serta subbab terkait setelah diverifikasi. Tidak ada data penelitian yang diklaim sudah tersedia jika foldernya masih berstatus dalam persiapan.
+Repositori ini memuat hasil, data olahan, metadata, dan kode untuk 15 studi kasus, serta daftar referensi untuk 106 subbab. Setiap studi kasus memiliki README yang mencatat sumber data, lisensi, metode, batasan, dan cara mengulang analisis.
+
+Beberapa hal perlu diperhatikan:
+- Studi kasus 3.8 dan 13.8 hanya memuat jumlah hasil olahan, karena hak penyebaran ulang data titik SISParnas belum dipastikan.
+- Skrip Google Earth Engine pada 4.8, 7.8, dan 10.8 adalah pembanding yang belum dijalankan. Angka studi kasus berasal dari skrip Python.
+- Semua hasil bersifat eksploratif untuk pembelajaran dan belum divalidasi di lapangan.
 
 ## Struktur buku
 - [Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata](bab-01/)
@@ -23,28 +28,31 @@ Repositori ini sedang disusun untuk menopang transparansi analisis spasial. Data
 - [Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata](bab-15/)
 
 ## Hak akses dan lisensi
-Hanya data dan kode yang memiliki izin redistribusi akan disertakan. Artikel berlisensi akses berlangganan tidak diunggah. Setiap dataset akan mencantumkan sumber dan lisensinya. Data pribadi, kredensial, token, lokasi sensitif, serta direktori kerja lokal tidak disertakan.
-
-## Studi kasus dan akses dari buku
-Setiap studi kasus akan memiliki tangkapan layar hasil aktual di buku, tautan langsung ke folder subbab, dan kode QR dengan tujuan yang sama. Folder tersebut akan memuat data yang boleh didistribusikan, metadata dan tautan sumber asli, skrip, proyek QGIS, layout, hasil analisis lengkap, serta petunjuk reproduksi. Jika hak redistribusi terbatas, hanya sumber dan petunjuk memperoleh data yang disediakan. Status dalam persiapan bukan bukti bahwa analisis sudah selesai.
+Hanya data dan kode yang boleh disebarkan ulang yang disertakan. Lisensi setiap data tercantum pada README studi kasusnya. Artikel berlisensi langganan tidak diunggah; daftar referensi hanya memuat tautan DOI. Data pribadi, kredensial, dan lokasi sensitif tidak disertakan.
 
 ## Portal pendamping
-Situs statis ini memiliki beranda, halaman 15 bab dan 136 subbab, serta navigasi kasus. Semua ilustrasi pada assets/images merupakan kreasi AI konseptual, bukan peta resmi atau bukti analisis. Sumber ilustrasi dicatat pada assets/image-prompts.json. Jangan menggunakan ilustrasi ini sebagai bukti hasil studi kasus.
+Situs statis ini terdiri atas beranda, 15 halaman bab, dan 136 halaman subbab. Ilustrasi di `assets/images` adalah gambar konseptual buatan AI, bukan peta atau bukti analisis. Keterangannya ada di `assets/image-prompts.json`.
 
-### Menjalankan portal untuk peninjauan lokal
-Di dalam folder repositori, jalankan `python3 -m http.server 8080` lalu buka `http://localhost:8080/`.
+### Memperbarui isi
+Halaman bab, halaman subbab, dan README-nya disusun oleh skrip. Jangan menyunting halaman itu langsung, karena perubahannya akan tertimpa. Ubah sumbernya:
 
-### Publikasi GitHub Pages
-Setelah seluruh file diunggah ke branch main, aktifkan Settings → Pages → Build and deployment → Deploy from a branch → main / (root). Periksa URL produksi dari GitHub Pages secara langsung sebelum membuat dan menanam QR dalam buku. Jangan mengubah slug bab/subbab setelah QR dicetak. Folder subbab menggunakan pola `bab-01/subbab-1-8/`, dan seterusnya.
- 
-### Memperbarui data tanpa mengubah URL
-Untuk setiap subbab:
-1. Simpan data yang memiliki hak redistribusi, kode/proyek, keluaran hasil, dan metadata sumber di folder subbab terkait.
-2. Perbarui README di folder tersebut. Tambahkan tautan sumber bagi data yang harus diperoleh dari penyedia.
-3. Perbarui assets/resources.json menggunakan kunci, misalnya `bab-01/subbab-1-8`, dengan grup `hasil`, `data`, `kode`, dan `referensi`. Masing-masing berisi array objek dengan `title`, `url` (URL absolut HTTPS atau jalur relatif dari assets/resources.json), dan `note` opsional.
-4. Setelah verifikasi hasil, hapus status "Dalam persiapan" pada halaman terkait dan pastikan tautan/QR sesuai.
-5. Cantumkan data/model/parameter yang sebenarnya, bukan screenshot ilustrasi atau data simulasi tak berlabel.
+| Berkas | Isi |
+| --- | --- |
+| `assets/outline.json` | Judul bab dan subbab, kelompok, deskripsi bab |
+| `assets/ringkasan.json` | Pokok bahasan 91 subbab konsep |
+| `assets/kasus.json` | Pengantar, gambar, tabel, dan batasan studi kasus |
+| `assets/resources.json` | Tautan hasil, data, kode, dan referensi |
 
+Setelah itu jalankan:
 
-## Keluaran analisis awal
-Enam studi kasus sudah menampilkan peta QGIS dan ringkasan hasil yang diperiksa. Materi ini masih dalam sinkronisasi dengan naskah buku. Dataset/kode yang dapat didistribusikan akan ditambahkan bertahap setelah pemeriksaan reproduksibilitas dan hak akses.
+```
+python3 tools/build_site.py
+```
+
+Skrip berhenti jika ada berkas yang ditautkan tetapi tidak ditemukan. Teks beranda di luar daftar bab dan daftar studi kasus disunting langsung di `index.html`. README di dalam folder `case-data` juga disunting langsung.
+
+### Meninjau secara lokal
+Jalankan `python3 -m http.server 8080` di folder repositori, lalu buka `http://localhost:8080/`.
+
+### Tautan tetap
+Kode QR di buku mengarah ke folder subbab dengan pola `bab-01/subbab-1-8/`. Jangan mengubah nama folder itu.

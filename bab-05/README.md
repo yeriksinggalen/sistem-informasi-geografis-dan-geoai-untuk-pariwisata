@@ -1,4 +1,6 @@
-# Bab 05 — Analisis Spasial dalam Perencanaan Pariwisata
+# Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
+
+Menggunakan analisis keruangan dalam keputusan destinasi.
 
 - [5.1 Pendahuluan](subbab-5-1/)
 - [5.2 Query spasial dan spatial join](subbab-5-2/)

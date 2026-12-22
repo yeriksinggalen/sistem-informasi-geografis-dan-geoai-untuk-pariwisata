@@ -1,4 +1,6 @@
-# Bab 08 — Machine Learning untuk Analisis Geospasial
+# Bab 08: Machine Learning untuk Analisis Geospasial
+
+Memahami klasifikasi dan prediksi dengan pembelajaran mesin.
 
 - [8.1 Pendahuluan](subbab-8-1/)
 - [8.2 Representasi data dan fitur geospasial](subbab-8-2/)

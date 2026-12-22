@@ -1,4 +1,6 @@
-# Bab 02 — Model Data Geospasial dan Kartografi Digital
+# Bab 02: Model Data Geospasial dan Kartografi Digital
+
+Mengenali model vektor, raster, sistem koordinat, dan bahasa peta.
 
 - [2.1 Pendahuluan](subbab-2-1/)
 - [2.2 Model data vektor dan raster](subbab-2-2/)

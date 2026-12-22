@@ -1,0 +1,14 @@
+{
+  "https://geoportal.denpasarkota.go.id/api/3/action/resource_show?id=c67bff74-cec9-490a-9d85-6b61c690645c": {
+    "error": "<urlopen error timed out>"
+  },
+  "https://geoportal.denpasarkota.go.id/api/3/action/resource_show?id=04e4e582-6ec3-4115-8eda-56bcc78a9f04": {
+    "error": "<urlopen error timed out>"
+  },
+  "https://satudata.denpasarkota.go.id/api/3/action/resource_show?id=c67bff74-cec9-490a-9d85-6b61c690645c": {
+    "error": "<urlopen error timed out>"
+  },
+  "https://satudata.denpasarkota.go.id/api/3/action/resource_show?id=04e4e582-6ec3-4115-8eda-56bcc78a9f04": {
+    "error": "<urlopen error timed out>"
+  }
+}

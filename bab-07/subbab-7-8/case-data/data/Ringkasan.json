@@ -1,0 +1,306 @@
+{
+  "grid": {
+    "crs": "EPSG:32749",
+    "cell_m": 20,
+    "width": 549,
+    "height": 500,
+    "geotransform": [
+      703020.0,
+      20.0,
+      0.0,
+      9167240.0,
+      0.0,
+      -20.0
+    ],
+    "extent_area_km2": 109.8
+  },
+  "mask_scl_retained": [
+    4,
+    5,
+    6
+  ],
+  "common_valid_count": 266533,
+  "common_valid_pct": 97.0976320582878,
+  "per_scene_valid": {
+    "2020": 269245,
+    "2025": 268616
+  },
+  "scl_hist": {
+    "2020": {
+      "2": 23,
+      "4": 34562,
+      "5": 11347,
+      "6": 223348,
+      "7": 5220
+    },
+    "2025": {
+      "2": 15,
+      "4": 35442,
+      "5": 11379,
+      "6": 221795,
+      "7": 5869
+    }
+  },
+  "reflectance": {
+    "2020": {
+      "red": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1061770,
+        "dn_nonzero": 1099000
+      },
+      "green": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1072361,
+        "dn_nonzero": 1099000
+      },
+      "blue": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1089654,
+        "dn_nonzero": 1099000
+      },
+      "nir": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 868386,
+        "dn_nonzero": 1098988
+      },
+      "swir16": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 232970,
+        "dn_nonzero": 275000
+      }
+    },
+    "2025": {
+      "red": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1066548,
+        "dn_nonzero": 1099000
+      },
+      "green": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1072644,
+        "dn_nonzero": 1099000
+      },
+      "blue": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 1090241,
+        "dn_nonzero": 1099000
+      },
+      "nir": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 862912,
+        "dn_nonzero": 1099000
+      },
+      "swir16": {
+        "scale": 0.0001,
+        "stac_offset": -0.1,
+        "applied_offset": 0,
+        "boa_offset_applied": true,
+        "dn_lt1000": 233354,
+        "dn_nonzero": 275000
+      }
+    }
+  },
+  "pin": {
+    "lon": 112.8699226,
+    "lat": -7.5661922,
+    "source": "https://sisparnas.kemenpar.go.id/p/38724",
+    "verification": "listed, not yet verified by local tourism office; pin from linked Google Maps"
+  },
+  "statistics": [
+    {
+      "year": 2020,
+      "area": "Seluruh cakupan",
+      "index": "NDVI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": -0.24999999999999997,
+      "mean": -0.11885290158565608,
+      "p10": -0.4832065393676288,
+      "p90": 0.6504958685249645,
+      "threshold": 0.4,
+      "above_pct": 15.048418019532289
+    },
+    {
+      "year": 2020,
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "NDVI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": -0.004471964224286286,
+      "mean": 0.0837084993861249,
+      "p10": -0.6515637910774567,
+      "p90": 0.8398322724626597,
+      "threshold": 0.4,
+      "above_pct": 39.840584523414144
+    },
+    {
+      "year": 2020,
+      "area": "Seluruh cakupan",
+      "index": "MNDWI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": 0.6427104722792608,
+      "mean": 0.4522591084253033,
+      "p10": -0.31590916154238907,
+      "p90": 0.7675335911675751,
+      "threshold": 0.0,
+      "above_pct": 81.72871651915523
+    },
+    {
+      "year": 2020,
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "MNDWI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": 0.2768361581920904,
+      "mean": 0.23693456038500488,
+      "p10": -0.34381077686684214,
+      "p90": 0.794134718464698,
+      "threshold": 0.0,
+      "above_pct": 60.79043507140484
+    },
+    {
+      "year": 2025,
+      "area": "Seluruh cakupan",
+      "index": "NDVI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": -0.248371335504886,
+      "mean": -0.07650724854118113,
+      "p10": -0.33187749069920286,
+      "p90": 0.6243086397400184,
+      "threshold": 0.4,
+      "above_pct": 14.772279605152082
+    },
+    {
+      "year": 2025,
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "NDVI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": 0.3177583912464882,
+      "mean": 0.2742859787318432,
+      "p10": -0.29105673394539705,
+      "p90": 0.7870970842402372,
+      "threshold": 0.4,
+      "above_pct": 47.50581202258386
+    },
+    {
+      "year": 2025,
+      "area": "Seluruh cakupan",
+      "index": "MNDWI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": 0.7196969696969697,
+      "mean": 0.5038951615818715,
+      "p10": -0.2680784585385694,
+      "p90": 0.7870617953176456,
+      "threshold": 0.0,
+      "above_pct": 82.68844758435165
+    },
+    {
+      "year": 2025,
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "MNDWI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": 0.09780439121756491,
+      "mean": 0.17122521382523592,
+      "p10": -0.2989347832839781,
+      "p90": 0.7374860821737513,
+      "threshold": 0.0,
+      "above_pct": 54.02191962803056
+    },
+    {
+      "year": "2025 minus 2020",
+      "area": "Seluruh cakupan",
+      "index": "NDVI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": 0.015451110548570623,
+      "mean": 0.042345653044474935,
+      "p10": -0.11773635331608134,
+      "p90": 0.24854573029959107,
+      "threshold": "",
+      "above_pct": ""
+    },
+    {
+      "year": "2025 minus 2020",
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "NDVI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": 0.1298964176596198,
+      "mean": 0.19057747934571834,
+      "p10": -0.16692836905471506,
+      "p90": 0.7178993888154069,
+      "threshold": "",
+      "above_pct": ""
+    },
+    {
+      "year": "2025 minus 2020",
+      "area": "Seluruh cakupan",
+      "index": "MNDWI",
+      "valid_pixels": 266533,
+      "total_pixels": 274500,
+      "valid_pct": 97.0976,
+      "median": 0.058441473066961236,
+      "mean": 0.0516360531565681,
+      "p10": -0.0699769864340137,
+      "p90": 0.1728991996954161,
+      "threshold": "",
+      "above_pct": ""
+    },
+    {
+      "year": "2025 minus 2020",
+      "area": "Radius 1,5 km dari pin SISParnas",
+      "index": "MNDWI",
+      "valid_pixels": 15055,
+      "total_pixels": 17674,
+      "valid_pct": 85.1816,
+      "median": 0.007581162838495803,
+      "mean": -0.06570934655976894,
+      "p10": -0.518784980926457,
+      "p90": 0.192221524838255,
+      "threshold": "",
+      "above_pct": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "bbox_wgs84": [
+    119.3,
+    -8.88,
+    119.87,
+    -8.38
+  ],
+  "crs": "EPSG:32750",
+  "resolution_m": 10,
+  "source": "ESA WorldCover 10 m 2021 v200, tile S09E117",
+  "doi": "10.5281/zenodo.7254221",
+  "source_sha256": "36fea99abd0e16926460952234ef910be66999ce709b3839b4a02785a3c576f5",
+  "source_url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_S09E117_Map.tif",
+  "method": "Nearest-neighbor resampling to UTM 50S 10 m, 8-neighbor land connected components (classes 0/80 excluded) seeded inside three named islands. This is map-derived approximation, not official area or administrative boundary.",
+  "islands": {
+    "Komodo": {
+      "seed_lonlat": [
+        119.45,
+        -8.55
+      ],
+      "component_id": 10,
+      "pixels": 3203956,
+      "area_km2": 320.3956,
+      "percent": {
+        "10": 45.06915825310959,
+        "20": 0.0018414734784123127,
+        "30": 53.727048686061856,
+        "40": 0.0084582934347413,
+        "50": 0.029307518580155283,
+        "60": 0.650633154762425,
+        "90": 0.0009675538615386728,
+        "95": 0.5125850667112782
+      }
+    },
+    "Padar": {
+      "seed_lonlat": [
+        119.575,
+        -8.654
+      ],
+      "component_id": 159,
+      "pixels": 137127,
+      "area_km2": 13.7127,
+      "percent": {
+        "10": 3.1510935118539747,
+        "30": 93.108578179352,
+        "50": 0.003646254931559795,
+        "60": 2.295682104910047,
+        "90": 0.002187752958935877,
+        "95": 1.4388121959934952
+      }
+    },
+    "Rinca": {
+      "seed_lonlat": [
+        119.69,
+        -8.7
+      ],
+      "component_id": 135,
+      "pixels": 2047628,
+      "area_km2": 204.7628,
+      "percent": {
+        "10": 62.36122967648421,
+        "20": 9.767399156487408e-05,
+        "30": 35.87243386005661,
+        "40": 0.0007325549367365557,
+        "50": 0.037799834735606275,
+        "60": 0.47757698175645186,
+        "90": 0.004346492624636897,
+        "95": 1.2457829254141866
+      }
+    }
+  }
+}

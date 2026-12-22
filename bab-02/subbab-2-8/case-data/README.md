@@ -1,5 +1,5 @@
 # Studi kasus 2.8: model data vektor dan raster di Kota Lama Semarang (analisis awal)
- 
+
 Empat titik destinasi yang benar-benar ada dipilih untuk membandingkan geometri diskret vektor dengan raster sel berukuran 30 m pada luasan spasial yang sama. Titik adalah koordinat indikatif sumber publik; bukan pengukuran GNSS lapangan, batas bangunan, koordinat pintu masuk, atau sensus seluruh daya tarik Kota Lama. Peta tidak mengklasifikasikan zona bencana atau membuktikan ketinggian bangunan.
 
 ## Sumber
@@ -14,6 +14,10 @@ produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defenc
 
 Organisasi penanggung jawab program Copernicus berdasarkan hukum atau pendelegasian tidak bertanggung jawab atas penggunaan Copernicus WorldDEM-30.
 
+## Berkas dan reproduksi
+- `Kota-Lama-Layout.png` dan `.pdf`: peta hasil.
+- `DSM-summary.csv`: statistik seluruh potongan raster, bukan hanya di titik destinasi.
+- `data/Titik-destinasi.csv`: empat titik beserta sumber dan status koordinatnya.
+- `kode/build_case.py`: menyiapkan data dan menyusun peta.
 
-## Ketersediaan
-Peta dan ringkasan hasil tersedia di halaman ini. File kerja dan kode lengkap masih menjalani pemeriksaan; tautan sumber data asli dicantumkan di atas. Hasil ini bukan narasi final buku.
+Untuk mengulang, salin `kode/build_case.py` ke folder kerja baru, lalu unduh tile Copernicus DEM dari tautan di atas dengan nama `Copernicus_GLO30_S07_E110.tif`. Jalankan skrip dengan Python bawaan QGIS 3.40 atau yang lebih baru.

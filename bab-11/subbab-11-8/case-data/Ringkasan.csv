@@ -1,0 +1,3 @@
+city,origin,destination,routes_tested,routes_returned,modeled_network_km,modeled_time_s,origin_to_model_start_m,destination_to_model_end_m,provider,retrieved_wib,limitation
+Jakarta,Stasiun Jakarta Kota,Museum Wayang,1,1,0.529,399.534,38.6,23.2,FOSSGIS Valhalla pedestrian,2026-12-22 18:00,POI marker; not verified entrance; time and route model only
+Semarang,Stasiun Tawang,Museum Kota Lama,1,1,0.834,624.302,4.2,21.0,FOSSGIS Valhalla pedestrian,2026-12-22 18:00,POI marker; not verified entrance; time and route model only

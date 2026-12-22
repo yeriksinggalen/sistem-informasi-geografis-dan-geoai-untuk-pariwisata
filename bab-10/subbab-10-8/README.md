@@ -1,16 +1,54 @@
 # 10.8 Studi kasus - dinamika kawasan pariwisata Labuan Bajo
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Citra Sentinel-2 27 Agustus 2020 dan 5 September 2025 dibandingkan di Labuan Bajo pada 365.220 piksel daratan yang valid pada kedua tanggal. Median perubahan NDVI per piksel adalah +0,0513.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
+## Hasil utama
 
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+Kelas perubahan NDVI dengan ambang ±0,10:
 
-## Hasil studi kasus
-Tangkapan layar hasil sebenarnya, peta/layout lengkap, tabel keluaran, dan tautan ke data serta kode akan ditambahkan setelah kasus Indonesia ini dianalisis dan diperiksa. QR di buku akan mengarah langsung ke subbab ini.
+| Kelas | Jumlah piksel | Bagian |
+| --- | --- | --- |
+| Menurun | 38.021 | 10,41% |
+| Di dalam ambang | 203.479 | 55,71% |
+| Meningkat | 123.720 | 33,88% |
+
+Batasan: Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan perubahan permanen dan tidak menjelaskan penyebabnya.
+
+## Hasil dan visualisasi
+
+- [Peta perubahan NDVI (PNG)](case-data/Labuan-Bajo-NDVI.png)
+- [Peta perubahan NDVI (PDF)](case-data/Labuan-Bajo-NDVI.pdf)
+- [Peta komposit warna alami (PNG)](case-data/Labuan-Bajo-RGB.png)
+- [Ringkasan statistik (CSV)](case-data/Ringkasan.csv)
+- [Ringkasan statistik (JSON)](case-data/data/Ringkasan.json)
+
+## Data dan metadata
+
+- [Selisih NDVI 2025 dan 2020 (GeoTIFF)](case-data/data/NDVI-difference.tif)
+- [Kelas perubahan NDVI (GeoTIFF)](case-data/data/NDVI-change-class.tif)
+- [Metadata citra 2020 (JSON)](case-data/data/selected-2020.json)
+- [Metadata citra 2025 (JSON)](case-data/data/selected-2025.json)
+- [Metode, sumber, dan lisensi](case-data/README.md)
+
+## Kode
+
+- [Pencarian citra (Python)](case-data/kode/stac_search.py)
+- [Pengambilan data (Python)](case-data/kode/acquire.py)
+- [Perhitungan perubahan (Python)](case-data/kode/process.py)
+- [Pemeriksaan hasil (Python)](case-data/kode/verify.py). Memerlukan proyek QGIS penulis yang tidak disertakan.
+- [Skrip pembanding Google Earth Engine](case-data/kode/GEE-Labuan-Bajo.js). Belum dijalankan. Angka studi kasus berasal dari skrip Python.
+
+## Referensi ilmiah
+
+- Barros, J. L., Tavares, A. O., & Santos, P. P. (2021). Land use and land cover dynamics in Leiria City: Relation between peri-urbanization processes and hydro-geomorphologic disasters. Natural Hazards, 106, 757–784. <https://doi.org/10.1007/s11069-020-04490-y>
+- Burroughs, C., & Rodríguez-Troncoso, A. P. (2024). Contrasts in ecological assessment and tourism sector perceptions of coral reefs: A case study at Islas Marietas National Park. Discover Oceans, 1, 10. <https://doi.org/10.1007/s44289-024-00014-9>
+- Leeuwerik, R. N. C. (2025). Tracing prescribed knowledge flows in wastewater management policies: An AI-assisted, governmentality-informed framework with insights from Indonesia. Environmental Management, 75, 3461–3478. <https://doi.org/10.1007/s00267-025-02277-0>
+- Lewis, J. P., Giery, S. T., Rossin, K. A., Rossin, K. A., Cissell, J. R., Steinberg, M. K., Sanchez, N. L., Adams, A. J., & Layman, C. A. (2025). Community-based mangrove restoration following a catastrophic hurricane in The Bahamas. Wetlands Ecology and Management, 33, 46. <https://doi.org/10.1007/s11273-025-10053-4>
+- Mncwabe, N. P., Mutanga, O., Matongera, T. N., & Odindi, J. (2025). Monitoring bush encroachment in Bisley Nature Reserve using RapidEye and PlanetScope data. Landscape Ecology, 40, 138. <https://doi.org/10.1007/s10980-025-02151-8>
+- N. A., A., Makhdumi, W., G. S., D., & B., J. P. (2025). Coastal vulnerability assessment of the Kasaragod Coast in Kerala, West Coast of India. Anthropocene Coasts, 8, 38. <https://doi.org/10.1007/s44218-025-00096-8>
+- Partelow, S. (2021). Social capital and community disaster resilience: Post-earthquake tourism recovery on Gili Trawangan, Indonesia. Sustainability Science, 16, 203–220. <https://doi.org/10.1007/s11625-020-00854-2>
+- Rahayu, Y. P., Kusumaningtyas, M. A., Daulat, A., Rustam, A., Suryono, D. D., Salim, H. L., Ati, R. N. A., Sudirman, N., Kepel, T. L., Hutahaean, A. A., & Adi, N. S. (2023). Sedimentary seagrass carbon stock and sources of organic carbon across contrasting seagrass meadows in Indonesia. Environmental Science and Pollution Research, 30, 97754–97764. <https://doi.org/10.1007/s11356-023-29257-3>
+
+Teks lengkap artikel tidak disertakan di repositori ini.

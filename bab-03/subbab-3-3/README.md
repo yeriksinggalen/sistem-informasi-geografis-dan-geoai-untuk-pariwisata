@@ -1,13 +1,20 @@
 # 3.3 BIG, BPS, SISParnas, dan data pemerintah
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Lembaga pemerintah menyediakan peta dasar, statistik, dan inventaris daya tarik wisata. Subbab ini memperkenalkan data dari BIG, BPS, SISParnas, dan portal pemerintah, serta hal yang perlu diperiksa sebelum datanya digabungkan.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
 
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+## Referensi ilmiah
+
+- Akter, S., Chairunissa, T. F., & Pundit, M. (2024). Assessing “invisible loss” during medium-term earthquake recovery: The case of Indonesia’s 2016 Aceh earthquakes. Economics of Disasters and Climate Change, 8, 541–561. <https://doi.org/10.1007/s41885-024-00153-5>
+- Hornok, C., & Raeskyesa, D. G. S. (2024). Economic zones and local income inequality: Evidence from Indonesia. The Journal of Economic Inequality, 22, 69–100. <https://doi.org/10.1007/s10888-023-09581-x>
+- Malamassam, M. A. (2022). Spatial structure of youth migration in Indonesia: Does education matter?. Applied Spatial Analysis and Policy, 15, 1045–1074. <https://doi.org/10.1007/s12061-022-09434-6>
+- Marhaento, H., Booij, M. J., Rahardjo, N., & Ahmed, N. (2021). Impacts of forestation on the annual and seasonal water balance of a tropical catchment under climate change. Forest Ecosystems, 8, Article 64. <https://doi.org/10.1186/s40663-021-00345-5>
+- Rahmadian, E., Feitosa, D., & Virantina, Y. (2023). Digital twins, big data governance, and sustainable tourism. Ethics and Information Technology, 25, Article 61. <https://doi.org/10.1007/s10676-023-09730-w>
+- Sari, V. A., & Tiwari, S. (2024). The geography of human capital: Insights from the subnational human capital index in Indonesia. Social Indicators Research, 172, 673–702. <https://doi.org/10.1007/s11205-024-03322-x>
+- Setiawati, M. D., Nandika, M. R., Hernawan, U. E., Rachman, H. A., Chatterjee, U., Adi, N. S., Alifatri, L. O., Eguchi, T., Supriyadi, I. H., Hanifa, N. R., Prayudha, B., Djamil, Y. S., Oktaviani, A., Wouthuyzen, S., Sulha, S., Renyaan, J., & Muslim, A. M. (2024). Application of coastal hazard index to advance nature based protection for coastal communities in the small islands. Discover Applied Sciences, 6, Article 462. <https://doi.org/10.1007/s42452-024-06164-x>
+- Silalahi, F. E. S., Hidayat, F., Dewi, R. S., Purwono, N., & Oktaviani, N. (2020). GIS-based approaches on the accessibility of referral hospital using network analysis and the spatial distribution model of the spreading case of COVID-19 in Jakarta, Indonesia. BMC Health Services Research, 20, Article 1053. <https://doi.org/10.1186/s12913-020-05896-x>
+
+Teks lengkap artikel tidak disertakan di repositori ini.

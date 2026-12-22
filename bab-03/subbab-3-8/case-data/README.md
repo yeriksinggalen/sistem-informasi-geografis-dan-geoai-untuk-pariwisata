@@ -4,3 +4,6 @@ Sumber: SISParnas Kementerian Pariwisata https://sisparnas.kemenpar.go.id/datapa
 
 
 Keluaran publik berupa agregat jumlah titik hasil analisis penulis; tidak mengandung koordinat, nama, atau raster sumber. Rujukan diseminasi statistik resmi: https://api.kemenpar.go.id/storage/app/uploads/public/69e/9c0/17d/69e9c017d4fb6418943074.pdf#page=143 .
+
+## Mengapa data titik dan peta tidak diterbitkan
+Hak untuk menyebarkan ulang data titik SISParnas belum dipastikan. Karena itu, situs ini hanya memuat jumlah titik hasil olahan penulis. Peta titik, koordinat, dan skrip yang membaca data tersebut tidak disertakan. Data asli dapat dilihat langsung pada tautan sumber di atas.

@@ -1,0 +1,106 @@
+{
+  "width": 878,
+  "height": 723,
+  "extent": [
+    706180.0,
+    9115160.0,
+    723740.0,
+    9129620.0
+  ],
+  "geotransform": [
+    706180.0,
+    20.0,
+    0.0,
+    9129620.0,
+    0.0,
+    -20.0
+  ],
+  "epsg": 32749,
+  "cell_m": 20,
+  "scene": "S2A_49MGM_20210714_1_L2A",
+  "datetime": "2021-07-14T02:50:05.212000Z",
+  "scl_retained": [
+    4,
+    5,
+    6
+  ],
+  "spectral_pixels": 582196,
+  "eligible_pixels": 582196,
+  "all_pixels": 634794,
+  "worldcover_hist": {
+    "10": 410256,
+    "20": 2,
+    "30": 157979,
+    "40": 20977,
+    "50": 12553,
+    "60": 33027
+  },
+  "eligible_hist": {
+    "1": 390201,
+    "2": 150985,
+    "3": 19559,
+    "4": 11761,
+    "5": 9690
+  },
+  "features": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "swir16",
+    "swir22",
+    "ndvi",
+    "ndbi",
+    "mndwi"
+  ],
+  "radiometry": {
+    "blue": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 2513350,
+      "dn_nonzero": 2542065
+    },
+    "green": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 2435817,
+      "dn_nonzero": 2542067
+    },
+    "red": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 2422111,
+      "dn_nonzero": 2542068
+    },
+    "nir": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 88516,
+      "dn_nonzero": 2542068
+    },
+    "swir16": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 25206,
+      "dn_nonzero": 635517
+    },
+    "swir22": {
+      "scale": 0.0001,
+      "stac_offset": -0.1,
+      "used_offset": 0.0,
+      "flag": true,
+      "dn_lt1000": 381481,
+      "dn_nonzero": 635517
+    }
+  }
+}
