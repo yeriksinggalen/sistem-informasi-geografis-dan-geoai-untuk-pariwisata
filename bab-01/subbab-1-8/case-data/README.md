@@ -23,3 +23,6 @@ Organisasi penanggung jawab program Copernicus berdasarkan hukum atau pendelegas
 - `kode/build_case.py`: menghitung jarak dan menyusun peta.
 
 Untuk mengulang, salin `kode/build_case.py` ke folder kerja baru. Letakkan ZIP Natural Earth yang sudah diekstrak di folder `natural-earth`, dan tile Copernicus DEM dengan nama `Copernicus_GLO30_S08_E110.tif`. Keduanya diunduh dari tautan sumber di atas. Jalankan skrip dengan Python bawaan QGIS 3.40 atau yang lebih baru.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:20.000, EPSG:32749. Sumber data pada peta: RBI 1:25.000 (jalan, sungai, permukiman, toponim); batas wilayah BIG edisi Juni 2026; Copernicus GLO-30; UNESCO 592. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

@@ -23,3 +23,6 @@ Inset: Natural Earth 1:110m Admin 0 Countries, public domain (https://www.natura
 - `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Tahap pengambilan data memerlukan internet. Skrip memerlukan GDAL dan NumPy.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:90.000, EPSG:32750. Sumber data pada peta: RBI 1:25.000 (garis pantai, toponim); OpenStreetMap (jalan utama, landasan); Sentinel-2 L2A 27 Agustus 2020 dan 5 September 2025. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

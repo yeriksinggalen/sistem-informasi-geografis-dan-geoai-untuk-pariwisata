@@ -302,6 +302,8 @@ def readme_subbab(bab, sub):
                 url = x["url"]
                 if not re.match(r"https?://", url):
                     url = quote(url.removeprefix(f"../{bab['slug']}/{sub['slug']}/"))
+                    if url.startswith("../"):  # berkas di luar folder subbab, mis. skrip-peta/
+                        url = "../" + url
                 b.append(f'- [{x["title"]}]({url})' + (f'. {x["note"]}' if x.get("note") else ""))
             b.append("")
     else:

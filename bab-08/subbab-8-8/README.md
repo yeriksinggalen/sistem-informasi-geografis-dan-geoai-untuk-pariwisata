@@ -42,6 +42,7 @@ Batasan: Kesesuaian keseluruhan 69,91%, F1 makro 0,595, dan kappa 0,508. Selalu 
 - [Pelatihan dan evaluasi (Python)](case-data/kode/train.py)
 - [Penulisan raster hasil (Python)](case-data/kode/write.py)
 - [Pemeriksaan hasil (Python)](case-data/kode/verify.py). Memerlukan proyek QGIS penulis yang tidak disertakan.
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_bromo.py)
 
 ## Referensi ilmiah
 

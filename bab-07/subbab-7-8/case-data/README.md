@@ -22,3 +22,6 @@ Valid bersama 266.533/274.500 (97,0976%) pada keseluruhan cakupan; radius 1,5 km
 - `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. `acquire.py` tidak mengunduh saluran inframerah dekat; ambil aset `nir` dari metadata citra yang sama dengan cakupan yang sama. Skrip memerlukan GDAL dan NumPy.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:100.000, EPSG:32749. Sumber data pada peta: RBI 1:25.000 (toponim); Sentinel-2 L2A 17 September 2020 dan 23 September 2025; pin SISParnas. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).

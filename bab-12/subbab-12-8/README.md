@@ -32,6 +32,7 @@ Batasan: Luas dihitung pada jendela kajian, bukan luas resmi taman nasional. Dat
 ## Kode
 
 - [Perhitungan luas per pulau (Python)](case-data/kode/process.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_komodo.py)
 
 ## Referensi ilmiah
 

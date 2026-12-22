@@ -32,6 +32,7 @@ Batasan: Koordinat bersifat indikatif dan berasal dari sumber daring, bukan surv
 ## Kode
 
 - [Pengolahan dan peta, PyQGIS (Python)](case-data/kode/build_case.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_kota_lama.py)
 
 ## Referensi ilmiah
 
