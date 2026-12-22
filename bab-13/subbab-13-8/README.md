@@ -35,6 +35,7 @@ Batasan: Tanpa nilai model tidak berarti aman. Peta ini adalah model skala globa
 ## Kode
 
 - [Pemeriksaan batas dan ringkasan (Python)](case-data/kode/ringkasan.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_banjir_ciamis.py)
 
 ## Referensi ilmiah
 

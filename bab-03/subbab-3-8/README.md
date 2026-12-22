@@ -35,6 +35,7 @@ Batasan: Berada di dalam batas tidak membuktikan bahwa posisi titik akurat.
 ## Kode
 
 - [Pemeriksaan batas dan ringkasan (Python)](case-data/kode/ringkasan.py)
+- [Tata letak peta A3, PyQGIS 4.4](../../skrip-peta/peta_dtw_ciamis.py)
 
 ## Referensi ilmiah
 
