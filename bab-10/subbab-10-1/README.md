@@ -1,13 +1,7 @@
 # 10.1 Pendahuluan
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Menghubungkan perubahan temporal dengan pola spasial.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
-
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)

@@ -1,13 +1,7 @@
 # 9.9 Penutup
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 09: Deep Learning dan Computer Vision Geospasial
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Mengeksplorasi segmentasi, deteksi objek, dan visi komputer.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
-
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)

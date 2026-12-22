@@ -1,4 +1,6 @@
-# Bab 07 — Analisis Lingkungan dan Ekstraksi Fitur Spasial
+# Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
+
+Mengamati karakteristik lingkungan dan fitur fisik destinasi.
 
 - [7.1 Pendahuluan](subbab-7-1/)
 - [7.2 Indeks vegetasi (NDVI, EVI)](subbab-7-2/)

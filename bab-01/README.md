@@ -1,4 +1,6 @@
-# Bab 01 — Sistem Informasi Geografis dan GeoAI dalam Pariwisata
+# Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
+
+Memahami hubungan ruang, destinasi, dan kecerdasan artifisial.
 
 - [1.1 Pendahuluan](subbab-1-1/)
 - [1.2 Konsep ruang, lokasi, wilayah, dan destinasi](subbab-1-2/)

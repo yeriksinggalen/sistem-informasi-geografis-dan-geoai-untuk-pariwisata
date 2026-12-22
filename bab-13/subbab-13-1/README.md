@@ -1,13 +1,7 @@
 # 13.1 Pendahuluan
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Memahami paparan bahaya dan ketahanan kawasan wisata.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
-
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)

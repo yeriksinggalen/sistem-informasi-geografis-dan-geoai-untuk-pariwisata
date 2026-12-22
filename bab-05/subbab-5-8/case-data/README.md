@@ -14,6 +14,10 @@ DEM dan WorldCover diproyeksikan ke EPSG:32750 dan disejajarkan pada grid 30 m; 
 
 Hasil akumulasi pada 106.370 sel daratan valid (9.573,3 ha) adalah 34,93%, 40,30%, dan 24,77% pada ketiga kelompok kemiringan berturut-turut. Area tersebut **bukan** luas KEK. WorldCover menunjukkan kondisi 2021, bukan penggunaan lahan terkini. DSM memuat permukaan, bukan DTM; diperlukan verifikasi tata ruang, bahaya, status lahan, infrastruktur, ekologi, serta sumber ilmiah untuk menilai kelayakan pengembangan final.
 
+## Berkas dan reproduksi
+- `Mandalika-Layout.png` dan `.pdf`: peta hasil.
+- `Tabulasi-silang.csv` dan `Ringkasan.json`: luas menurut tutupan lahan dan kelas kemiringan.
+- `data/Mandalika-Slope.tif`, `data/Mandalika-SlopeClasses.tif`, `data/Mandalika-LandCover30m.tif`: raster hasil pada grid 30 m, EPSG:32750.
+- `kode/process.py`: perhitungan lereng dan tabulasi silang.
 
-## Ketersediaan
-Peta dan ringkasan hasil tersedia di halaman ini. File kerja dan kode lengkap masih menjalani pemeriksaan; tautan sumber data asli dicantumkan di atas. Hasil ini bukan narasi final buku.
+Untuk mengulang, salin `kode/process.py` ke folder kerja baru dan unduh tile DSM dari tautan di atas dengan nama `Copernicus_GLO30_S09_E116.tif`. Skrip memerlukan GDAL dan NumPy.

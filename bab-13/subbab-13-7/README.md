@@ -1,13 +1,20 @@
 # 13.7 Analisis jalur evakuasi dan sistem peringatan dini
 
-## Status
-Dalam persiapan. Belum ada dataset, kode, atau keluaran analisis yang dipublikasikan untuk subbab ini.
+Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-## Ketersediaan data
-Sumber, versi, tanggal akses, lisensi, dan batas penggunaan akan dicatat setelah diverifikasi.
+Evakuasi bergantung pada rute, waktu, dan informasi yang sampai kepada wisatawan. Subbab ini membahas pemodelan jalur evakuasi, kapasitas titik kumpul, ambang peringatan, dan penyampaian peringatan dini.
 
-## Ketersediaan perangkat lunak
-Skrip, versi perangkat lunak, parameter analisis, serta instruksi reproduksi akan ditambahkan jika relevan.
+Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
-## Bukti ilmiah
-Daftar DOI artikel akan ditambahkan setelah telaah selesai. Teks lengkap dari penerbit tidak didistribusikan melalui repositori ini.
+## Referensi ilmiah
+
+- Benazir, & Oktari, R. S. (2024). Assessing tsunami risk along the Aceh coast, Indonesia: A quantitative analysis of fault rupture potential and early warning system efficacy for predicting arrival time and flood extent. Natural Hazards, 120, 4875–4900. <https://doi.org/10.1007/s11069-024-06401-x>
+- Ibrahim, Syamsidik, Azmeri, Hasan, M., Irwansyah, A., & Al Farizi, M. D. (2023). Assessing tsunami vertical evacuation processes based on probabilistic tsunami hazard assessment for west coast of Aceh Besar, Indonesia. Geoenvironmental Disasters, 10, Article 8. <https://doi.org/10.1186/s40677-023-00238-5>
+- Muhammad, A., De Risi, R., De Luca, F., Mori, N., Yasuda, T., & Goda, K. (2021). Are current tsunami evacuation approaches safe enough? Stochastic Environmental Research and Risk Assessment, 35, 759–779. <https://doi.org/10.1007/s00477-021-02000-5>
+- Musolino, G., Ahmadian, R., & Xia, J. (2022). Enhancing pedestrian evacuation routes during flood events. Natural Hazards, 112, 1941–1965. <https://doi.org/10.1007/s11069-022-05251-9>
+- Peres, D. J., & Cancelliere, A. (2021). Comparing methods for determining landslide early warning thresholds: Potential use of non-triggering rainfall for locations with scarce landslide data availability. Landslides, 18, 3135–3147. <https://doi.org/10.1007/s10346-021-01704-7>
+- Satyaningsih, R., Jetten, V., Ettema, J., Sopaheluwakan, A., Lombardo, L., & Nuryanto, D. E. (2023). Dynamic rainfall thresholds for landslide early warning in Progo Catchment, Java, Indonesia. Natural Hazards, 119, 2133–2158. <https://doi.org/10.1007/s11069-023-06208-2>
+- Wang, Z., & Jia, G. (2022). Simulation-based and risk-informed assessment of the effectiveness of tsunami evacuation routes using agent-based modeling: A case study of Seaside, Oregon. International Journal of Disaster Risk Science, 13, 66–86. <https://doi.org/10.1007/s13753-021-00387-x>
+- Zhang, S., Pecoraro, G., Jiang, Q., & Calvello, M. (2025). A probabilistic procedure to define multidimensional rainfall thresholds for territorial landslide warning models. Landslides, 22, 1773–1787. <https://doi.org/10.1007/s10346-025-02461-7>
+
+Teks lengkap artikel tidak disertakan di repositori ini.

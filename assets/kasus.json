@@ -1,0 +1,747 @@
+{
+  "1.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Peta ini menempatkan Candi Borobudur, Candi Mendut, dan Candi Pawon sebagai satu sistem destinasi. Jarak dihitung dari koordinat resmi UNESCO di atas elipsoid WGS84.",
+    "gambar": [
+      {
+        "berkas": "Borobudur-Layout.png",
+        "alt": "Peta tiga komponen situs Borobudur di atas model permukaan digital",
+        "keterangan": "Tiga komponen situs Warisan Dunia Borobudur di atas model permukaan digital Copernicus 30 m."
+      }
+    ],
+    "tabel": {
+      "judul": "Jarak geodesik antarkomponen",
+      "kolom": [
+        "Dari",
+        "Ke",
+        "Jarak (km)"
+      ],
+      "baris": [
+        [
+          "Candi Borobudur",
+          "Candi Mendut",
+          "2,915"
+        ],
+        [
+          "Candi Borobudur",
+          "Candi Pawon",
+          "1,748"
+        ],
+        [
+          "Candi Mendut",
+          "Candi Pawon",
+          "1,166"
+        ]
+      ]
+    },
+    "batasan": "Angka ini adalah jarak lurus di permukaan bumi, bukan jarak tempuh melalui jalan. Titik UNESCO mewakili pusat komponen, bukan pintu masuk."
+  },
+  "2.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Empat lokasi di Kota Lama Semarang ditampilkan sebagai titik vektor di atas raster model permukaan digital 30 m, supaya perbedaan kedua model data terlihat pada tempat yang sama.",
+    "gambar": [
+      {
+        "berkas": "Kota-Lama-Layout.png",
+        "alt": "Peta empat titik destinasi Kota Lama Semarang di atas raster model permukaan digital",
+        "keterangan": "Empat titik destinasi (vektor) dan model permukaan digital 30 m (raster) di Kota Lama Semarang."
+      }
+    ],
+    "tabel": {
+      "judul": "Statistik raster model permukaan digital pada seluruh potongan",
+      "kolom": [
+        "Ukuran",
+        "Nilai"
+      ],
+      "baris": [
+        [
+          "Jumlah piksel valid",
+          "2.050"
+        ],
+        [
+          "Resolusi",
+          "30 m"
+        ],
+        [
+          "Nilai terendah",
+          "−0,27 m"
+        ],
+        [
+          "Nilai rata-rata",
+          "4,40 m"
+        ],
+        [
+          "Nilai tertinggi",
+          "13,72 m"
+        ]
+      ]
+    },
+    "batasan": "Koordinat bersifat indikatif dan berasal dari sumber daring, bukan survei lapangan. Nilai raster menggambarkan permukaan termasuk bangunan dan pohon, bukan tinggi tanah."
+  },
+  "3.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Sebanyak 111 rekaman daya tarik wisata dari SISParnas ditapis dengan batas wilayah resmi Badan Informasi Geospasial. Hasilnya, 92 rekaman jatuh di dalam batas kedua kabupaten dan 19 rekaman di luarnya.",
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta 92 daya tarik wisata di Kabupaten Pangandaran dan Ciamis",
+        "keterangan": "Sebaran 92 daya tarik wisata yang berada di dalam batas kabupaten. Sumber: SISParnas, Kementerian Pariwisata; batas wilayah BIG."
+      }
+    ],
+    "tabel": {
+      "judul": "Hasil penapisan rekaman",
+      "kolom": [
+        "Kategori",
+        "Jumlah titik"
+      ],
+      "baris": [
+        [
+          "Di dalam Kabupaten Pangandaran",
+          "61"
+        ],
+        [
+          "Di dalam Kabupaten Ciamis",
+          "31"
+        ],
+        [
+          "Di luar batas kedua kabupaten",
+          "19"
+        ],
+        [
+          "Seluruh rekaman",
+          "111"
+        ]
+      ]
+    },
+    "batasan": "Berada di dalam batas tidak membuktikan bahwa posisi titik akurat."
+  },
+  "4.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Satu citra Sentinel-2 tanggal 18 Agustus 2025 di sekitar Parapat, Danau Toba, diolah menjadi indeks vegetasi NDVI pada resolusi 10 m.",
+    "gambar": [
+      {
+        "berkas": "Danau-Toba-Layout.png",
+        "alt": "Peta citra warna alami dan NDVI di sekitar Parapat, Danau Toba",
+        "keterangan": "Citra warna alami dan NDVI di sekitar Parapat, 18 Agustus 2025."
+      }
+    ],
+    "tabel": {
+      "judul": "Ringkasan NDVI",
+      "kolom": [
+        "Ukuran",
+        "Nilai"
+      ],
+      "baris": [
+        [
+          "Piksel valid",
+          "1.750.962 dari 1.757.120 (99,65%)"
+        ],
+        [
+          "Median NDVI daratan",
+          "0,773"
+        ],
+        [
+          "Median NDVI perairan",
+          "−0,016"
+        ],
+        [
+          "Tutupan awan seluruh citra",
+          "8,75%"
+        ]
+      ]
+    },
+    "batasan": "Hasil berasal dari satu tanggal pengamatan, sehingga tidak menunjukkan tren dan belum diperiksa di lapangan.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada produk citra dan grid yang sama. Kedua hasil hampir sama; jumlah piksel valid berbeda 0,14%.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Piksel seluruhnya",
+            "1.757.120",
+            "1.757.120"
+          ],
+          [
+            "Piksel valid",
+            "1.750.962",
+            "1.753.391"
+          ],
+          [
+            "Median NDVI daratan",
+            "0,7725",
+            "0,7725"
+          ],
+          [
+            "Median NDVI perairan",
+            "−0,0162",
+            "−0,0161"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan NDVI Danau Toba dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
+  },
+  "5.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Penyaringan awal kawasan Kuta–Mandalika memakai kemiringan dari model permukaan digital 30 m dan tutupan lahan ESA WorldCover 2021.",
+    "gambar": [
+      {
+        "berkas": "Mandalika-Layout.png",
+        "alt": "Peta kelas kemiringan dan tutupan lahan kawasan Kuta–Mandalika",
+        "keterangan": "Kelas kemiringan dan tutupan lahan kawasan Kuta–Mandalika."
+      }
+    ],
+    "tabel": {
+      "judul": "Daratan menurut kelas kemiringan (9.573,3 ha)",
+      "kolom": [
+        "Kelas kemiringan",
+        "Bagian daratan"
+      ],
+      "baris": [
+        [
+          "0–5°",
+          "34,93%"
+        ],
+        [
+          "5–15°",
+          "40,30%"
+        ],
+        [
+          "Lebih dari 15°",
+          "24,77%"
+        ]
+      ]
+    },
+    "batasan": "Batas kelas bersifat eksploratif, bukan standar kelayakan resmi. Hasil ini tidak menggantikan rencana tata ruang atau survei geoteknik."
+  },
+  "6.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Data resmi 53 daya tarik wisata (DTW) Kota Denpasar dan batas RTRW diolah dengan kernel density estimation. Perhitungan memakai 52 titik yang berada di dalam batas kota.",
+    "gambar": [
+      {
+        "berkas": "Denpasar-Layout.png",
+        "alt": "Peta kepadatan daya tarik wisata di Kota Denpasar",
+        "keterangan": "Kepadatan daya tarik wisata terdaftar di Kota Denpasar, bandwidth 1 km dan grid 250 m."
+      }
+    ],
+    "tabel": {
+      "judul": "Daya tarik wisata menurut kecamatan",
+      "kolom": [
+        "Kecamatan",
+        "Jumlah DTW",
+        "Luas (km²)",
+        "DTW per km²"
+      ],
+      "baris": [
+        [
+          "Denpasar Selatan",
+          "24",
+          "49,90",
+          "0,481"
+        ],
+        [
+          "Denpasar Timur",
+          "18",
+          "25,94",
+          "0,694"
+        ],
+        [
+          "Denpasar Utara",
+          "6",
+          "26,70",
+          "0,225"
+        ],
+        [
+          "Denpasar Barat",
+          "4",
+          "23,47",
+          "0,170"
+        ]
+      ]
+    },
+    "batasan": "Kepadatan titik tertinggi sekitar 1,454 titik per km². Angka ini menggambarkan titik terdaftar, bukan jumlah kunjungan, pendapatan, atau mutu layanan."
+  },
+  "7.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Dua citra Sentinel-2, 17 September 2020 dan 23 September 2025, dibandingkan di sekitar Pulau Lusi pada grid 20 m yang sama. Piksel yang valid pada kedua tanggal mencapai 97,10%.",
+    "gambar": [
+      {
+        "berkas": "Pulau-Lusi-Layout.png",
+        "alt": "Peta NDVI dan MNDWI di sekitar Pulau Lusi tahun 2020 dan 2025",
+        "keterangan": "NDVI dan MNDWI di sekitar Pulau Lusi, 17 September 2020 dan 23 September 2025."
+      }
+    ],
+    "tabel": {
+      "judul": "Nilai pada radius 1,5 km dari titik Pulau Lusi",
+      "kolom": [
+        "Indeks",
+        "Median 2020",
+        "Median 2025",
+        "Median selisih per piksel"
+      ],
+      "baris": [
+        [
+          "NDVI",
+          "−0,004",
+          "0,318",
+          "+0,130"
+        ],
+        [
+          "MNDWI",
+          "0,277",
+          "0,098",
+          "+0,008"
+        ]
+      ]
+    },
+    "batasan": "Selisih dua median tidak sama dengan median selisih per piksel. Dua tanggal pengamatan juga tidak cukup untuk membuktikan perubahan permanen.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Pada seluruh cakupan hasilnya hampir sama. Pada radius 1,5 km, median berbeda sampai 0,035, tetapi arah perubahannya tetap sama. Earth Engine memakai piksel valid yang lebih sedikit di radius ini (14.738 berbanding 15.055), dan ini kemungkinan ikut menyebabkan selisihnya.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Seluruh cakupan: piksel valid",
+            "266.533",
+            "265.158"
+          ],
+          [
+            "Seluruh cakupan: median selisih NDVI",
+            "+0,015",
+            "+0,015"
+          ],
+          [
+            "Seluruh cakupan: median selisih MNDWI",
+            "+0,058",
+            "+0,058"
+          ],
+          [
+            "Radius 1,5 km: median NDVI 2020",
+            "−0,004",
+            "0,027"
+          ],
+          [
+            "Radius 1,5 km: median NDVI 2025",
+            "0,318",
+            "0,353"
+          ],
+          [
+            "Radius 1,5 km: median selisih NDVI",
+            "+0,130",
+            "+0,118"
+          ],
+          [
+            "Radius 1,5 km: median MNDWI 2020",
+            "0,277",
+            "0,261"
+          ],
+          [
+            "Radius 1,5 km: median MNDWI 2025",
+            "0,098",
+            "0,068"
+          ],
+          [
+            "Radius 1,5 km: median selisih MNDWI",
+            "+0,008",
+            "+0,007"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan selisih NDVI Pulau Lusi dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
+  },
+  "8.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Random Forest mengelompokkan lima kelas tutupan lahan di Bromo–Tengger dari citra Sentinel-2 14 Juli 2021. Label rujukan diambil dari ESA WorldCover 2021, dan pengujian memakai blok yang terpisah secara spasial.",
+    "gambar": [
+      {
+        "berkas": "Bromo-Layout.png",
+        "alt": "Peta klasifikasi tutupan lahan Bromo–Tengger dengan Random Forest",
+        "keterangan": "Hasil klasifikasi lima kelas tutupan lahan di Bromo–Tengger."
+      }
+    ],
+    "tabel": {
+      "judul": "Kesesuaian pada 118.788 piksel uji",
+      "kolom": [
+        "Kelas",
+        "Presisi",
+        "Recall",
+        "F1"
+      ],
+      "baris": [
+        [
+          "Pohon",
+          "0,930",
+          "0,696",
+          "0,796"
+        ],
+        [
+          "Semak atau rumput",
+          "0,749",
+          "0,676",
+          "0,711"
+        ],
+        [
+          "Tanaman budidaya",
+          "0,102",
+          "0,668",
+          "0,178"
+        ],
+        [
+          "Terbangun",
+          "0,286",
+          "0,780",
+          "0,419"
+        ],
+        [
+          "Lahan terbuka",
+          "0,835",
+          "0,908",
+          "0,870"
+        ]
+      ]
+    },
+    "batasan": "Kesesuaian keseluruhan 69,91%, F1 makro 0,595, dan kappa 0,508. Selalu menebak kelas terbanyak sudah memberi 64,91%. Label rujukan juga hasil model, sehingga angka ini mengukur kesesuaian dengan WorldCover, bukan akurasi di lapangan."
+  },
+  "9.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Tapak bangunan dari Microsoft Global ML Building Footprints diseleksi pada jendela seluas 6,10 km² di sekitar Malioboro, Yogyakarta, lalu dikelompokkan menurut luas.",
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta tapak bangunan terdeteksi di sekitar Malioboro",
+        "keterangan": "Tapak bangunan hasil deteksi dan penanda wisata di sekitar Malioboro."
+      }
+    ],
+    "tabel": {
+      "judul": "Bangunan menurut luas tapak",
+      "kolom": [
+        "Kelas luas",
+        "Jumlah"
+      ],
+      "baris": [
+        [
+          "Kurang dari 50 m²",
+          "849"
+        ],
+        [
+          "50–200 m²",
+          "2.065"
+        ],
+        [
+          "Lebih dari 200 m²",
+          "2.245"
+        ],
+        [
+          "Seluruhnya",
+          "5.159"
+        ]
+      ]
+    },
+    "batasan": "Data sumber tidak memuat tingkat keyakinan deteksi dan tinggi bangunan. Bentuk tapak tidak menunjukkan fungsi bangunan; penanda wisata berasal dari sumber lain."
+  },
+  "10.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Citra Sentinel-2 27 Agustus 2020 dan 5 September 2025 dibandingkan di Labuan Bajo pada 365.220 piksel daratan yang valid pada kedua tanggal. Median perubahan NDVI per piksel adalah +0,0513.",
+    "gambar": [
+      {
+        "berkas": "Labuan-Bajo-NDVI.png",
+        "alt": "Peta perubahan NDVI di Labuan Bajo antara 2020 dan 2025",
+        "keterangan": "NDVI Labuan Bajo pada kedua tanggal pengamatan dan selisihnya, 2025 dikurangi 2020."
+      },
+      {
+        "berkas": "Labuan-Bajo-RGB.png",
+        "alt": "Komposit warna alami Labuan Bajo tahun 2020 dan 2025",
+        "keterangan": "Komposit warna alami dari kedua tanggal pengamatan dan kelas selisih NDVI."
+      }
+    ],
+    "tabel": {
+      "judul": "Kelas perubahan NDVI dengan ambang ±0,10",
+      "kolom": [
+        "Kelas",
+        "Jumlah piksel",
+        "Bagian"
+      ],
+      "baris": [
+        [
+          "Menurun",
+          "38.021",
+          "10,41%"
+        ],
+        [
+          "Di dalam ambang",
+          "203.479",
+          "55,71%"
+        ],
+        [
+          "Meningkat",
+          "123.720",
+          "33,88%"
+        ]
+      ]
+    },
+    "batasan": "Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan perubahan permanen dan tidak menjelaskan penyebabnya.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Bagian setiap kelas perubahan berbeda kurang dari 0,1 poin persentase.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Piksel daratan bersama",
+            "365.220",
+            "366.460"
+          ],
+          [
+            "Median NDVI 2020",
+            "0,434",
+            "0,435"
+          ],
+          [
+            "Median NDVI 2025",
+            "0,516",
+            "0,516"
+          ],
+          [
+            "Median selisih NDVI",
+            "+0,0513",
+            "+0,0511"
+          ],
+          [
+            "Menurun",
+            "10,41%",
+            "10,44%"
+          ],
+          [
+            "Di dalam ambang",
+            "55,71%",
+            "55,73%"
+          ],
+          [
+            "Meningkat",
+            "33,88%",
+            "33,83%"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan kelas perubahan NDVI Labuan Bajo dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
+  },
+  "11.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Dua rute pejalan kaki dari stasiun ke museum dimodelkan dengan mesin rute Valhalla di atas data OpenStreetMap, masing-masing di Jakarta dan Semarang.",
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta dua rute pejalan kaki: Jakarta Kota ke Museum Wayang dan Semarang Tawang ke Museum Kota Lama",
+        "keterangan": "Rute pejalan kaki Jakarta Kota–Museum Wayang dan Semarang Tawang–Museum Kota Lama. © Kontributor OpenStreetMap."
+      }
+    ],
+    "tabel": {
+      "judul": "Jarak dan waktu menurut model",
+      "kolom": [
+        "Rute",
+        "Jarak",
+        "Waktu"
+      ],
+      "baris": [
+        [
+          "Stasiun Jakarta Kota ke Museum Wayang",
+          "0,529 km",
+          "6,7 menit"
+        ],
+        [
+          "Stasiun Semarang Tawang ke Museum Kota Lama",
+          "0,834 km",
+          "10,4 menit"
+        ]
+      ]
+    },
+    "batasan": "Jarak dan waktu adalah keluaran model pada 22 Desember 2026 dan dapat berubah. Model tidak menilai keamanan, mutu trotoar, akses kursi roda, atau letak pintu masuk."
+  },
+  "12.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Tutupan lahan ESA WorldCover 2021 dihitung untuk Pulau Komodo, Padar, dan Rinca pada resolusi 10 m.",
+    "gambar": [
+      {
+        "berkas": "Output/Komodo-Layout.png",
+        "alt": "Peta tutupan lahan Pulau Komodo, Padar, dan Rinca",
+        "keterangan": "Tutupan lahan Pulau Komodo, Padar, dan Rinca menurut ESA WorldCover 2021."
+      }
+    ],
+    "tabel": {
+      "judul": "Tutupan lahan utama per pulau",
+      "kolom": [
+        "Pulau",
+        "Daratan terklasifikasi (km²)",
+        "Tutupan pohon",
+        "Padang rumput"
+      ],
+      "baris": [
+        [
+          "Komodo",
+          "320,4",
+          "45,1%",
+          "53,7%"
+        ],
+        [
+          "Padar",
+          "13,7",
+          "3,2%",
+          "93,1%"
+        ],
+        [
+          "Rinca",
+          "204,8",
+          "62,4%",
+          "35,9%"
+        ]
+      ]
+    },
+    "batasan": "Luas dihitung pada jendela kajian, bukan luas resmi taman nasional. Data satu tahun ini tidak menunjukkan tren atau daya dukung wisata."
+  },
+  "13.8": {
+    "status": "Hasil, data, dan kode tersedia",
+    "intro": "Sebanyak 92 daya tarik wisata di Pangandaran dan Ciamis ditapis dengan peta bahaya banjir sungai JRC untuk periode ulang 100 tahun.",
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta 92 daya tarik wisata di Pangandaran dan Ciamis menurut kategori bahaya banjir sungai",
+        "keterangan": "Penapisan 92 daya tarik wisata dengan peta bahaya banjir sungai periode ulang 100 tahun. Sumber: SISParnas, Kementerian Pariwisata; BIG; JRC/CEMS GloFAS."
+      }
+    ],
+    "tabel": {
+      "judul": "Hasil penapisan pada 92 titik",
+      "kolom": [
+        "Kategori",
+        "Jumlah titik"
+      ],
+      "baris": [
+        [
+          "Memiliki kedalaman genangan menurut model",
+          "3"
+        ],
+        [
+          "Jatuh pada perairan permanen",
+          "2"
+        ],
+        [
+          "Piksel meragukan",
+          "2"
+        ],
+        [
+          "Tanpa nilai model",
+          "85"
+        ]
+      ]
+    },
+    "batasan": "Tanpa nilai model tidak berarti aman. Peta ini adalah model skala global, bukan catatan kejadian banjir, dan tidak memuat bahaya lain seperti tsunami atau longsor."
+  },
+  "14.8": {
+    "status": "Dashboard tersedia",
+    "intro": "Dashboard WebGIS ini menyajikan hasil studi kasus 6.8: 53 daya tarik wisata terdaftar di Denpasar, dengan 52 titik di dalam batas kota dan satu di luarnya.",
+    "gambar": [
+      {
+        "berkas": "screenshots/desktop-all.png",
+        "alt": "Tampilan dashboard WebGIS Denpasar di layar komputer",
+        "keterangan": "Tampilan dashboard di layar komputer. Klik gambar untuk membukanya.",
+        "tautan": "index.html"
+      }
+    ],
+    "tabel": {
+      "judul": "Isi dashboard",
+      "kolom": [
+        "Fungsi",
+        "Keterangan"
+      ],
+      "baris": [
+        [
+          "Filter",
+          "Memilih kecamatan dan status batas"
+        ],
+        [
+          "Pencarian",
+          "Mencari nama atau alamat daya tarik wisata"
+        ],
+        [
+          "Lapisan kepadatan",
+          "Menampilkan atau menyembunyikan hasil KDE seluruh kota"
+        ],
+        [
+          "Rincian titik",
+          "Nama, alamat, status batas, dan koordinat"
+        ],
+        [
+          "Unduhan",
+          "Data titik dan ringkasan dalam CSV"
+        ]
+      ]
+    },
+    "batasan": "Filter mengubah titik dan daftar, sedangkan lapisan kepadatan tetap menggambarkan seluruh kota. Dashboard tidak memuat data kunjungan, pendapatan, atau prediksi.",
+    "aksi": {
+      "teks": "Buka dashboard interaktif",
+      "url": "index.html"
+    }
+  },
+  "15.9": {
+    "status": "Audit tersedia",
+    "intro": "Dashboard Denpasar pada subbab 14.8 diaudit dengan 14 kriteria, lalu dinilai ulang setelah perbaikan dokumentasi dan penambahan dukungan aksesibilitas.",
+    "gambar": [],
+    "tabel": {
+      "judul": "Status 14 kriteria",
+      "kolom": [
+        "Status",
+        "Audit awal",
+        "Setelah perbaikan"
+      ],
+      "baris": [
+        [
+          "Terpenuhi (PASS)",
+          "6",
+          "7"
+        ],
+        [
+          "Terpenuhi sebagian (PARTIAL)",
+          "6",
+          "6"
+        ],
+        [
+          "Tidak terpenuhi (FAIL)",
+          "1",
+          "0"
+        ],
+        [
+          "Belum diuji (PENDING)",
+          "1",
+          "1"
+        ]
+      ]
+    },
+    "batasan": "Uji pembaca layar dan uji pada penggunaan nyata tidak termasuk dalam audit ini. Hasilnya bukan skor kepatuhan, audit hukum, atau sertifikasi aksesibilitas."
+  }
+}

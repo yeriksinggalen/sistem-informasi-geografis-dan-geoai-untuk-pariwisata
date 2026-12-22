@@ -1,4 +1,6 @@
-# Bab 03 — Akuisisi, Integrasi, dan Manajemen Data Pariwisata
+# Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
+
+Menelusuri sumber data dan menyiapkan basis data geospasial.
 
 - [3.1 Pendahuluan](subbab-3-1/)
 - [3.2 Sumber data spasial primer dan sekunder](subbab-3-2/)

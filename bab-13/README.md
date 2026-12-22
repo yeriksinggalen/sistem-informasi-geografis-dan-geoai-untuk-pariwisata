@@ -1,4 +1,6 @@
-# Bab 13 — GeoAI, Risiko Bencana, dan Ketahanan Destinasi
+# Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
+
+Memahami paparan bahaya dan ketahanan kawasan wisata.
 
 - [13.1 Pendahuluan](subbab-13-1/)
 - [13.2 Bahaya, paparan, kerentanan, dan risiko bencana](subbab-13-2/)

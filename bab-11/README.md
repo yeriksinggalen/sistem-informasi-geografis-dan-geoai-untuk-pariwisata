@@ -1,4 +1,6 @@
-# Bab 11 — Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
+# Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
+
+Menelaah aksesibilitas, mobilitas, dan jaringan perjalanan.
 
 - [11.1 Pendahuluan](subbab-11-1/)
 - [11.2 Mobilitas wisatawan dan data lintasan](subbab-11-2/)

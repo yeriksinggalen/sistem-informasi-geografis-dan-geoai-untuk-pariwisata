@@ -8,3 +8,8 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 .result-figure{margin:0 0 24px;border:1px solid var(--border);border-radius:16px;background:white;padding:16px}.result-figure img{width:100%;height:auto;border-radius:8px}.result-figure figcaption{font-size:13px;color:var(--muted);margin:14px 0 4px}.result-figure a{text-decoration:underline;color:#275e49}
+
+.lead-text{font-size:18px;line-height:1.7;color:var(--ink2);max-width:820px;margin:0 0 28px}.block{margin:44px 0 28px}.section .block h2{font-size:clamp(24px,2.6vw,31px);margin-bottom:12px}.block>p{max-width:820px}.btn.solid{display:inline-block;background:var(--dark);color:white;margin-bottom:24px}
+.table-scroll{overflow-x:auto;margin:18px 0;border:1px solid var(--border);border-radius:16px;background:white}.result-table{width:100%;border-collapse:collapse;font-size:15px}.result-table caption{text-align:left;padding:16px 18px;font-weight:700}.result-table th,.result-table td{text-align:left;padding:11px 18px;border-top:1px solid var(--border);font-variant-numeric:tabular-nums;vertical-align:top}.result-table thead th{font-size:13px;color:var(--muted);background:var(--cream)}.result-table tbody th{font-weight:600}
+.ref-list{padding-left:24px;margin:18px 0 0;max-width:900px}.ref-list li{margin-bottom:13px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}.resource-list a{display:inline}.ref-list a,.resource-list a{text-decoration:underline;text-underline-offset:2px;color:#275e49}.notice p+p{margin-top:8px}.notice a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.lead-text{font-size:16px}.result-table{font-size:14px}.result-table th,.result-table td{padding:10px 13px}.block{margin:34px 0 22px}}

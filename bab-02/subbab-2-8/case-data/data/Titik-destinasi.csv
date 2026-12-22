@@ -1,0 +1,5 @@
+id,nama,longitude,latitude,kategori,sumber_koordinat,sumber_identitas,catatan
+1,Gereja Blenduk,110.42749444444445,-6.968133333333333,Cagar budaya/religi,https://www.wikidata.org/wiki/Q4350177,https://cagarbudaya.semarangkota.go.id/page/halaman/122,"Koordinat Wikidata, tanpa rujukan survei; identitas Pemkot"
+2,Gedung Marba,110.42788888888889,-6.968555555555556,Bangunan cagar budaya,https://www.wikidata.org/wiki/Q106281685,https://cagarbudaya.semarangkota.go.id/page/halaman/119,Koordinat Wikidata; identitas Pemkot
+3,Stasiun Tawang,110.42795000000001,-6.9644200000000005,Transportasi/warisan,https://www.wikidata.org/wiki/Q2836773,https://pariwisata.semarangkota.go.id/frontend/web/download/kajian_mice_kota_semarang.pdf,Koordinat Wikidata dengan rujukan SINAR BIG; identitas Disbudpar
+4,Museum Kota Lama,110.430825,-6.969375,Museum,https://eprints2.undip.ac.id/id/eprint/40892/6/%28BAB%204%29Muhamad%20Alvis%20Akira_40030722066020_%20D3%20Perencanaan%20Tata%20Ruang%20Wilayah%20Dan%20Kota%20K.pdf#page=5,https://rri.co.id/semarang/berita-lain/2729966/museum-kota-lama-semarang-destinasi-wisata-edukasi,Koordinat tabel penelitian akses publik Undip; identitas RRI

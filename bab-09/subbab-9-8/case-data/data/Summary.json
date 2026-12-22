@@ -1,0 +1,31 @@
+{
+  "source": "Microsoft Global ML Building Footprints",
+  "source_tile": {
+    "Location": "Indonesia",
+    "QuadKey": "310013122",
+    "Url": "https://minedbuildings.z5.web.core.windows.net/global-buildings/2026-02-03/global-buildings.geojsonl/RegionName=Indonesia/quadkey=310013122/part-00052-4feead82-d499-422b-94cb-c036c212127a.c000.csv.gz",
+    "Size": "52.5MB",
+    "UploadDate": "2026-02-23"
+  },
+  "bbox": [
+    110.355,
+    -7.805,
+    110.375,
+    -7.78
+  ],
+  "tile_records": 681337,
+  "selection": "centroid within rectangular ROI",
+  "projected_crs": "EPSG:32749",
+  "n_selected": 5159,
+  "n_conf_available": 0,
+  "n_height_available": 0,
+  "total_footprint_m2_unclipped": 2863060.76,
+  "roi_area_km2": 6.09506500649867,
+  "counts_by_area_class": {
+    "Luasan < 50 m\u00b2": 849,
+    "50\u2013200 m\u00b2": 2065,
+    "> 200 m\u00b2": 2245
+  },
+  "invalid_geometry_fixed_in_bbox": 1,
+  "limitations": "Existing Microsoft model output, not a newly trained model, not verified inventory, date of individual imagery unknown; footprint totals include whole polygons whose centroids fall inside ROI, not fraction of land area. Missing confidence/height values are not zero. No functional tourism facility classification."
+}

@@ -1,4 +1,6 @@
-# Bab 14 — Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
+# Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
+
+Mengintegrasikan proses analisis lintas perangkat lunak.
 
 - [14.1 Pendahuluan](subbab-14-1/)
 - [14.2 Arsitektur alur analisis geospasial](subbab-14-2/)

@@ -2,6 +2,8 @@
   {
     "slug": "bab-01",
     "title": "Sistem Informasi Geografis dan GeoAI dalam Pariwisata",
+    "group": "Fondasi",
+    "description": "Memahami hubungan ruang, destinasi, dan kecerdasan artifisial.",
     "sub": [
       {
         "number": "1.1",
@@ -53,6 +55,8 @@
   {
     "slug": "bab-02",
     "title": "Model Data Geospasial dan Kartografi Digital",
+    "group": "Fondasi",
+    "description": "Mengenali model vektor, raster, sistem koordinat, dan bahasa peta.",
     "sub": [
       {
         "number": "2.1",
@@ -104,6 +108,8 @@
   {
     "slug": "bab-03",
     "title": "Akuisisi, Integrasi, dan Manajemen Data Pariwisata",
+    "group": "Fondasi",
+    "description": "Menelusuri sumber data dan menyiapkan basis data geospasial.",
     "sub": [
       {
         "number": "3.1",
@@ -155,6 +161,8 @@
   {
     "slug": "bab-04",
     "title": "Penginderaan Jauh dan Pengolahan Citra Satelit",
+    "group": "Penginderaan & analisis",
+    "description": "Menerjemahkan citra satelit menjadi informasi spasial.",
     "sub": [
       {
         "number": "4.1",
@@ -206,6 +214,8 @@
   {
     "slug": "bab-05",
     "title": "Analisis Spasial dalam Perencanaan Pariwisata",
+    "group": "Penginderaan & analisis",
+    "description": "Menggunakan analisis keruangan dalam keputusan destinasi.",
     "sub": [
       {
         "number": "5.1",
@@ -257,6 +267,8 @@
   {
     "slug": "bab-06",
     "title": "Statistika Spasial dan Pola Distribusi Pariwisata",
+    "group": "Penginderaan & analisis",
+    "description": "Mengenali distribusi, konsentrasi, dan pola spasial.",
     "sub": [
       {
         "number": "6.1",
@@ -295,7 +307,7 @@
       },
       {
         "number": "6.8",
-        "title": "Studi kasus - konsentrasi atraksi dan fasilitas wisata Bali",
+        "title": "Studi kasus - konsentrasi daya tarik wisata di Kota Denpasar, Bali",
         "slug": "subbab-6-8"
       },
       {
@@ -308,6 +320,8 @@
   {
     "slug": "bab-07",
     "title": "Analisis Lingkungan dan Ekstraksi Fitur Spasial",
+    "group": "Penginderaan & analisis",
+    "description": "Mengamati karakteristik lingkungan dan fitur fisik destinasi.",
     "sub": [
       {
         "number": "7.1",
@@ -359,6 +373,8 @@
   {
     "slug": "bab-08",
     "title": "Machine Learning untuk Analisis Geospasial",
+    "group": "GeoAI & pemodelan",
+    "description": "Memahami klasifikasi dan prediksi dengan pembelajaran mesin.",
     "sub": [
       {
         "number": "8.1",
@@ -410,6 +426,8 @@
   {
     "slug": "bab-09",
     "title": "Deep Learning dan Computer Vision Geospasial",
+    "group": "GeoAI & pemodelan",
+    "description": "Mengeksplorasi segmentasi, deteksi objek, dan visi komputer.",
     "sub": [
       {
         "number": "9.1",
@@ -448,7 +466,7 @@
       },
       {
         "number": "9.8",
-        "title": "Studi kasus - deteksi bangunan dan fasilitas wisata",
+        "title": "Studi kasus - deteksi bangunan di sekitar kawasan Malioboro",
         "slug": "subbab-9-8"
       },
       {
@@ -461,6 +479,8 @@
   {
     "slug": "bab-10",
     "title": "Analisis Spasiotemporal dan Pemodelan Prediktif",
+    "group": "GeoAI & pemodelan",
+    "description": "Menghubungkan perubahan temporal dengan pola spasial.",
     "sub": [
       {
         "number": "10.1",
@@ -512,6 +532,8 @@
   {
     "slug": "bab-11",
     "title": "Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute",
+    "group": "Aplikasi destinasi",
+    "description": "Menelaah aksesibilitas, mobilitas, dan jaringan perjalanan.",
     "sub": [
       {
         "number": "11.1",
@@ -563,6 +585,8 @@
   {
     "slug": "bab-12",
     "title": "GeoAI untuk Pariwisata Berkelanjutan",
+    "group": "Aplikasi destinasi",
+    "description": "Memetakan tantangan keberlanjutan dan konservasi.",
     "sub": [
       {
         "number": "12.1",
@@ -614,6 +638,8 @@
   {
     "slug": "bab-13",
     "title": "GeoAI, Risiko Bencana, dan Ketahanan Destinasi",
+    "group": "Aplikasi destinasi",
+    "description": "Memahami paparan bahaya dan ketahanan kawasan wisata.",
     "sub": [
       {
         "number": "13.1",
@@ -665,6 +691,8 @@
   {
     "slug": "bab-14",
     "title": "Integrasi QGIS, Google Earth Engine, Python, dan WebGIS",
+    "group": "Integrasi & tata kelola",
+    "description": "Mengintegrasikan proses analisis lintas perangkat lunak.",
     "sub": [
       {
         "number": "14.1",
@@ -716,6 +744,8 @@
   {
     "slug": "bab-15",
     "title": "Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata",
+    "group": "Integrasi & tata kelola",
+    "description": "Menilai tata kelola, etika, kualitas, dan masa depan GeoAI.",
     "sub": [
       {
         "number": "15.1",

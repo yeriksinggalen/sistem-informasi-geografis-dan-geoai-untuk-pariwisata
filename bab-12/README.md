@@ -1,4 +1,6 @@
-# Bab 12 — GeoAI untuk Pariwisata Berkelanjutan
+# Bab 12: GeoAI untuk Pariwisata Berkelanjutan
+
+Memetakan tantangan keberlanjutan dan konservasi.
 
 - [12.1 Pendahuluan](subbab-12-1/)
 - [12.2 Indikator spasial keberlanjutan destinasi](subbab-12-2/)

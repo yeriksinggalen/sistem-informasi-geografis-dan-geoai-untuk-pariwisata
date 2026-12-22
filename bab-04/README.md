@@ -1,4 +1,6 @@
-# Bab 04 — Penginderaan Jauh dan Pengolahan Citra Satelit
+# Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
+
+Menerjemahkan citra satelit menjadi informasi spasial.
 
 - [4.1 Pendahuluan](subbab-4-1/)
 - [4.2 Prinsip penginderaan jauh dan spektrum elektromagnetik](subbab-4-2/)

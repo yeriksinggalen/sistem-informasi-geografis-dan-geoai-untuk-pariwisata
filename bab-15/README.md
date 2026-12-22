@@ -1,4 +1,6 @@
-# Bab 15 — Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
+# Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
+
+Menilai tata kelola, etika, kualitas, dan masa depan GeoAI.
 
 - [15.1 Pendahuluan](subbab-15-1/)
 - [15.2 Etika data geospasial dan privasi lokasi](subbab-15-2/)
