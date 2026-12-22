@@ -888,6 +888,10 @@
         {
           "title": "Pemeriksaan batas dan ringkasan (Python)",
           "url": "../bab-03/subbab-3-8/case-data/kode/ringkasan.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_dtw_ciamis.py"
         }
       ],
       "referensi": [
@@ -4150,6 +4154,10 @@
         {
           "title": "Pemeriksaan batas dan ringkasan (Python)",
           "url": "../bab-13/subbab-13-8/case-data/kode/ringkasan.py"
+        },
+        {
+          "title": "Tata letak peta A3, PyQGIS 4.4",
+          "url": "../skrip-peta/peta_banjir_ciamis.py"
         }
       ],
       "referensi": [

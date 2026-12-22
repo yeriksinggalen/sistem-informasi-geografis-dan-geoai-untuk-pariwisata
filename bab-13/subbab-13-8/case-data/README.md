@@ -20,3 +20,6 @@ Berada di dalam batas tidak membuktikan bahwa posisi titik akurat. Daftar ini bu
 - `data/Batas-Wilayah.geojson`: batas kabupaten, koordinat dibulatkan enam desimal.
 - `kode/ringkasan.py`: memeriksa ulang posisi titik terhadap batas dan menghitung ringkasan. Jalankan `python3 ringkasan.py ../data` dari folder `kode`.
 Pengambilan nilai dari raster JRC tidak termasuk dalam skrip; nilainya sudah tersimpan di berkas data.
+
+## Tata letak peta
+Lembar A3 dibuat dengan QGIS 4.4.0, skala 1:400.000, EPSG:32749. Sumber data pada peta: RBI 1:25.000 (jalan, rel, sungai, garis pantai, toponim, disaring); batas wilayah BIG edisi Juni 2026; titik SISParnas; JRC/CEMS GloFAS v2.1.2 RP100. Data dasar diakses 22 Desember 2026. Tata letak mengacu pada SNI 19-6727-2002 yang disesuaikan untuk peta tematik, dan bukan pernyataan sertifikasi SNI. Batas wilayah sebagian indikatif dan bukan rujukan resmi. Skrip dan tautan sumber: [skrip-peta](../../../skrip-peta/README.md).
