@@ -1,4 +1,157 @@
 {
   "version": 1,
-  "subchapters": {}
+  "subchapters": {
+    "bab-04/subbab-4-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-04/subbab-4-8/case-data/Danau-Toba-Layout.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-04/subbab-4-8/case-data/Danau-Toba-Layout.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-04/subbab-4-8/case-data/NDVI-summary.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-04/subbab-4-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    },
+    "bab-07/subbab-7-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-07/subbab-7-8/case-data/Pulau-Lusi-Layout.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-07/subbab-7-8/case-data/Pulau-Lusi-Layout.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-07/subbab-7-8/case-data/hasil/Ringkasan.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-07/subbab-7-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    },
+    "bab-08/subbab-8-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-08/subbab-8-8/case-data/Bromo-Layout.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-08/subbab-8-8/case-data/Bromo-Layout.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-08/subbab-8-8/case-data/hasil/Confusion-matrix.csv"
+        },
+        {
+          "title": "Metrik per kelas (CSV)",
+          "url": "../bab-08/subbab-8-8/case-data/hasil/Per-class.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-08/subbab-8-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    },
+    "bab-09/subbab-9-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-09/subbab-9-8/case-data/Layout.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-09/subbab-9-8/case-data/Layout.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-09/subbab-9-8/case-data/Summary.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-09/subbab-9-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    },
+    "bab-10/subbab-10-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-10/subbab-10-8/case-data/Labuan-Bajo-NDVI.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-10/subbab-10-8/case-data/Labuan-Bajo-NDVI.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-10/subbab-10-8/case-data/Ringkasan.csv"
+        },
+        {
+          "title": "Komposit RGB",
+          "url": "../bab-10/subbab-10-8/case-data/Labuan-Bajo-RGB.png"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-10/subbab-10-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    },
+    "bab-12/subbab-12-8": {
+      "hasil": [
+        {
+          "title": "Peta hasil QGIS (PNG)",
+          "url": "../bab-12/subbab-12-8/case-data/Output/Komodo-Layout.png"
+        },
+        {
+          "title": "Peta hasil QGIS (PDF)",
+          "url": "../bab-12/subbab-12-8/case-data/Output/Komodo-Layout.pdf"
+        },
+        {
+          "title": "Ringkasan hasil (CSV)",
+          "url": "../bab-12/subbab-12-8/case-data/Output/Tutupan-Lahan-Per-Pulau.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-12/subbab-12-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": []
+    }
+  }
 }

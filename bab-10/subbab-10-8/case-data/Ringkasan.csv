@@ -1,0 +1,32 @@
+date_or_comparison,indicator,value
+2020,id,S2B_50LRR_20200827_1_L2A
+2020,datetime,2020-08-27T02:30:04.473000Z
+2020,tile_cloud_pct,3.902496
+2020,local_valid_pct,98.29413361745426
+2020,valid_count,861668
+2020,land_count,395560
+2020,SCL_counts,"{'0': 1748, '2': 2882, '3': 4020, '4': 214864, '5': 180696, '6': 466108, '7': 1640, '8': 3536, '9': 1128}"
+2020,metadata_offset_applied,True
+2020,reflectance_offsets,"{'red': 0.0, 'green': 0.0, 'blue': 0.0, 'nir': 0.0}"
+2020,common_land_median_ndvi,0.434109628200531
+2025,id,S2C_50LRR_20250905_0_L2A
+2025,datetime,2025-09-05T02:30:19.709000Z
+2025,tile_cloud_pct,2.138755
+2025,local_valid_pct,95.43885505953536
+2025,valid_count,836638
+2025,land_count,370008
+2025,SCL_counts,"{'0': 1748, '2': 6272, '3': 14196, '4': 237646, '5': 132362, '6': 466630, '7': 3712, '8': 8040, '9': 6016}"
+2025,metadata_offset_applied,True
+2025,reflectance_offsets,"{'red': 0.0, 'green': 0.0, 'blue': 0.0, 'nir': 0.0}"
+2025,common_land_median_ndvi,0.5161395072937012
+comparison,total_pixels,876622
+comparison,pixel_size_m,10.0
+comparison,common_land_valid_count,365220
+comparison,common_land_valid_pct_full_roi,41.66219875841583
+comparison,common_land_pct_union_land,91.22563369868215
+comparison,median_pixel_delta,0.051339030265808105
+comparison,class_counts,"{'1': 38021, '2': 203479, '3': 123720}"
+comparison,class_pct,"{'1': 10.41043754449373, '2': 55.7140901374514, '3': 33.87547231805487}"
+comparison,classes,"{'1': 'delta < -0.10', '2': '-0.10 <= delta <= 0.10', '3': 'delta > 0.10'}"
+comparison,ROI_WGS84,"[119.84, -8.53, 119.92, -8.44]"
+comparison,method,"NDVI=(NIR-red)/(NIR+red). Same 10m UTM grid; nearest-neighbor SCL. Paired land pixels SCL 4 or 5 both dates and valid reflectances, SCL20 m resampled. Excluded water/cloud/shadow and unclassified, invalid and zero-denominator pixels. No causal or permanent-change interpretation."

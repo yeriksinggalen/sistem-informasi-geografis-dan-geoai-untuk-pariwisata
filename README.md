@@ -45,3 +45,6 @@ Untuk setiap subbab:
 4. Setelah verifikasi hasil, hapus status "Dalam persiapan" pada halaman terkait dan pastikan tautan/QR sesuai.
 5. Cantumkan data/model/parameter yang sebenarnya, bukan screenshot ilustrasi atau data simulasi tak berlabel.
 
+
+## Keluaran analisis awal
+Enam studi kasus sudah menampilkan peta QGIS dan ringkasan hasil yang diperiksa. Materi ini masih dalam sinkronisasi dengan naskah buku. Dataset/kode yang dapat didistribusikan akan ditambahkan bertahap setelah pemeriksaan reproduksibilitas dan hak akses.

@@ -1,0 +1,14 @@
+metric,value
+scene_id,S2B_47NMC_20250818_0_L2A
+scene_datetime,2025-08-18T03:57:43.809000Z
+tile_cloud_pct,8.751059
+roi_west_south_east_north,"[98.87, 2.59, 99.0, 2.7]"
+pixel_size_m,10
+earthsearch_boa_offset_applied,True
+effective_reflectance_offset,0.0
+pixel_count,1757120
+valid_count,1750962
+valid_pct,99.64954015661992
+notes,"Single acquisition; valid SCL classes 4,5,6 with nonnegative reflectance and positive denominator; no trend or field-validated land cover inferred"
+median_ndvi_land,0.7725448608398438
+median_ndvi_water,-0.01618928648531437
