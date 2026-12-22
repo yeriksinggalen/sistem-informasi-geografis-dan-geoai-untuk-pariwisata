@@ -34,7 +34,7 @@ air = [palet(raster(os.path.join(D, f"{t}-scl.tif"), f"Perairan {t}"), {6: ("Per
 cakupan = ubah.extent()
 W, H = cakupan.width() / SKALA * 1000, cakupan.height() / SKALA * 1000  # seluruh cakupan data
 
-pantai = vektor(RBI, "garis_pantai", "Garis pantai"); pantai.setRenderer(QgsSingleSymbolRenderer(garis("#1c5f93", 0.18)))
+pantai = layer_pantai(RBI, 0.18, [1])  # gid 1: garis tertutup 25 ha di laut, seluruhnya perairan pada citra 2025
 jalan = vektor(OSM, "jalan", "Jalan utama", "\"REMARK\" IN ('Jalan Arteri','Jalan Kolektor')")
 jalan.setRenderer(QgsSingleSymbolRenderer(jalan_simbol("#ffffff", 0.22, "#222222", 0.1, 1)))
 landasan = vektor(OSM, "landasan", "Landasan pacu"); landasan.setRenderer(QgsSingleSymbolRenderer(garis("#111111", 0.9, ujung="flat")))
@@ -75,10 +75,10 @@ def lembar(jenis, judul, nomor, nama):
     y = L.daftar(x, y + 5, w, [(AIR, "Perairan (tidak dihitung)"), (TANPA, "Awan, bayangan, atau tidak valid")], 5.6)
     L.legenda(x, y + 1, w, [("Peta dasar", [kota, jalan, landasan, pantai])])
     if jenis != "NDVI":
-        L.teks("CARA MEMBACA PANEL A DAN B", x, L.ATAS + 78, w, 4, 8, True)
+        L.teks("CARA MEMBACA PANEL A DAN B", x, L.ATAS + 87, w, 4, 8, True)
         L.teks("Citra ditampilkan mendekati warna yang dilihat mata (kanal merah B4, hijau B3, biru B2) dengan peregangan yang sama pada kedua tanggal. "
                "Hijau tua umumnya vegetasi rapat, cokelat lahan kering atau terbuka, putih terang bangunan, jalan, atau awan. Awan sengaja tidak dihapus dari panel A dan B.",
-               x, L.ATAS + 84, w, 44, 8)
+               x, L.ATAS + 93, w, 44, 8)
     # kanan bawah: tabel
     x, w, y = xt + 5, L.xk - xt - 10, L.ATAS + TP + 3
     L.teks("PERUBAHAN NDVI PADA PIKSEL DARAT YANG VALID PADA KEDUA TANGGAL", x, y, w, 4, 8, True)
@@ -104,7 +104,7 @@ def lembar(jenis, judul, nomor, nama):
         "1. Citra: Copernicus Sentinel-2 L2A melalui Earth Search (Element 84), 10 m. Contains modified Copernicus Sentinel data [2020, 2025].",
         "2. Jalan utama dan landasan: © kontributor OpenStreetMap (ODbL), data 22 Desember 2026.",
         f"3. Garis pantai dan toponim: {BIG25}. {AKSES}", "4. Diagram lokasi: BIG (digeneralisasi) dan Natural Earth."], 7.5)
-    L.uraian("CATATAN", L.BAWAH - L.y, [
+    L.uraian("CATATAN", L.BAWAH - L.y, ["* Garis putus-putus di laut berasal dari RBI, yang tidak menyebut jenisnya. Pada citra tampak sebagai perairan dangkal, bukan daratan."] + [
         "• Dua tanggal pengamatan bukan bukti tren atau perubahan permanen. Musim, kelembapan, atmosfer, dan perbedaan sensor ikut memengaruhi nilai.",
         "• Peta tidak menunjukkan penyebab perubahan, termasuk pariwisata.",
         "• Jendela kajian bukan batas administrasi.", TATA], 7.5, True)

@@ -212,6 +212,16 @@ def layer_batas(gpkg, cakupan, crs, tingkat=(1, 2, 3, 4), halo=False):
     return v
 
 
+def layer_pantai(gpkg, lebar, cincin):
+    """Garis pantai RBI; `cincin` = gid garis tertutup di laut yang tidak terdeteksi sebagai daratan pada citra."""
+    v = vektor(gpkg, "garis_pantai", "Garis pantai")
+    akar, syarat = QgsRuleBasedRenderer.Rule(None), f"\"gid\" IN ({','.join(map(str, cincin))})"
+    akar.appendChild(QgsRuleBasedRenderer.Rule(garis("#1c5f93", lebar), 0, 0, f"NOT ({syarat})", "Garis pantai"))
+    akar.appendChild(QgsRuleBasedRenderer.Rule(garis("#1c5f93", lebar, "0.9;0.6"), 0, 0, syarat, "Garis di laut (RBI)*"))
+    v.setRenderer(QgsRuleBasedRenderer(akar))
+    return v
+
+
 def rel_simbol(faktor=1.0):
     """Jalan kereta api: garis hitam dengan balok melintang."""
     s = garis("#111111", 0.35 * faktor, ujung="flat")
@@ -266,7 +276,7 @@ def titik_nama(gpkg, nama, daftar, simbol, format_, layer="toponim", semua=True)
     s = v.labeling().settings()
     s.offsetUnits = MM
     SISI = {"atas": (1, "'0,-1.4'"), "kiri": (3, "'-1.6,0'"), "tengah": (4, "'0,0'"), "kanan": (5, "'1.6,0'"), "bawah": (7, "'0,1.4'"),
-            "bawah kanan": (8, "'0.6,1'")}
+            "bawah kanan": (8, "'0.6,1'"), "bawah kiri": (6, "'-0.6,1'")}
     for k, i in ((QgsPalLayerSettings.Property.OffsetQuad, 0), (QgsPalLayerSettings.Property.OffsetXY, 1)):
         s.dataDefinedProperties().setProperty(k, QgsProperty.fromExpression(kasus(lambda b: SISI[b[3]][i])))
     v.setLabeling(QgsVectorLayerSimpleLabeling(s))
@@ -598,9 +608,10 @@ def layer_inset(provinsi, kabupaten):
     """Lapisan diagram lokasi: Indonesia (provinsi disorot) dan provinsi (kabupaten disorot)."""
     g = os.path.join(SINI, "Inset-BIG.gpkg")
     daftar = ",".join(f"'{k}'" for k in ([kabupaten] if isinstance(kabupaten, str) else kabupaten))
+    prov = ",".join(f"'{k}'" for k in ([provinsi] if isinstance(provinsi, str) else provinsi))
     nas = vektor(g, "kabkota", "Provinsi (diagram lokasi)")
     akar = QgsRuleBasedRenderer.Rule(None)
-    akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#d9773f", "#d9773f", 0.05), 0, 0, f"\"WADMPR\"='{provinsi}'", provinsi))
+    akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#d9773f", "#d9773f", 0.05), 0, 0, f"\"WADMPR\" IN ({prov})", "Provinsi lokasi"))
     akar.appendChild(QgsRuleBasedRenderer.Rule(bidang("#c3cbb2", "#c3cbb2", 0.05), 0, 0, "ELSE", "Provinsi lain"))
     nas.setRenderer(QgsRuleBasedRenderer(akar))
     reg = vektor(g, "kabkota", "Kabupaten/kota (diagram lokasi)")

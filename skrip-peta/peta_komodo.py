@@ -40,7 +40,8 @@ ada = [k for k in (10, 20, 30, 40, 50, 60, 90, 95) if (muka == k).any()]
 KELAS = {k: (NAMA[k], WORLDCOVER[k][1]) for k in ada}
 palet(tutupan, {**KELAS, 80: ("Perairan", AIR)})
 
-pantai = vektor(RBI, "garis_pantai", "Garis pantai"); pantai.setRenderer(QgsSingleSymbolRenderer(garis("#1c5f93", 0.15)))
+CINCIN = [167, 168, 178, 180, 181, 200, 201, 202]  # garis tertutup > 5 ha tanpa satu pun piksel daratan WorldCover
+pantai = layer_pantai(RBI, 0.15, CINCIN)
 utama = titik_nama(RBI, "Nama pulau utama", [("Pulau Komodo", 119.4585, -8.5628, "tengah"), ("Pulau Padar Besar", 119.584, -8.6533, "bawah", "Pulau Padar"),
     ("Pulau Rinca", 119.6754, -8.6977, "tengah"), ("Pulau Flores", 119.8461, -8.6806, "tengah", "Flores")], None, fmt(11, True, warna="#1a1a1a", halo=0.9))
 kecil = titik_nama(RBI, "Nama pulau lain", [("Gili Motang", 119.7831, -8.8074, "tengah"), ("Nusa Kode", 119.6502, -8.7978, "tengah"), ("Pulau Sebayur Besar", 119.7152, -8.5075, "kiri"),
@@ -84,12 +85,13 @@ L.teks("Luas dihitung dari piksel 10 m di dalam gugus daratan tiap pulau, tanpa 
 L.judul(JUDUL, "Kabupaten Manggarai Barat, Nusa Tenggara Timur, 2021", "Peta 12.8", 32)
 L.skala(m, SKALA, 5, 3, ["Proyeksi: Transverse Mercator, UTM Zona 50 Selatan", "Datum: WGS 84 (EPSG:32750)", "Grid: UTM 10.000 m (garis) dan geografis 10′ (tik biru)", "Arah utara: utara grid UTM"], 42)
 L.diagram(90, nas, reg, ne, (118.7, -9.1, 121.0, -8.0), m)
-L.uraian("SUMBER DATA", 50, [
+L.uraian("SUMBER DATA", 42, [
     "1. Tutupan lahan: © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0, doi 10.5281/zenodo.7254221.",
     f"2. Garis pantai dan toponim: {BIG25}. {AKSES}", "3. Diagram lokasi: BIG (digeneralisasi) dan Natural Earth."], 7.5)
 L.uraian("CATATAN", L.BAWAH - L.y, [
     "• Kelas mengikuti ESA WorldCover, belum diuji di lapangan, dan tidak disetarakan dengan klasifikasi SNI.",
     "• Data satu tahun tidak menunjukkan tren, mutu ekosistem, atau dampak pariwisata. Padang rumput dapat berupa savana alami, bukan tanda kerusakan.",
+    f"* {len(CINCIN)} garis putus-putus di laut berasal dari RBI. RBI tidak menyebut jenisnya, dan WorldCover 2021 tidak mendeteksi daratan di dalamnya.",
     "• Batas Taman Nasional Komodo tidak digambar.", TATA], 7.5, True)
 L.simpan(os.path.join(PROYEK, "Komodo-SNI.qgz"), os.path.join(KELUAR, "Komodo-Layout"))
 print("skala:", m.scale(), "piksel tanpa data di muka peta:", kosong, ada); sys.stdout.flush(); os._exit(0)
