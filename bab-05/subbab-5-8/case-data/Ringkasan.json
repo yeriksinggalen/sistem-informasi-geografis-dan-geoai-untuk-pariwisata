@@ -1,0 +1,44 @@
+{
+  "roi_wgs84": [
+    116.27,
+    -8.9,
+    116.37,
+    -8.82
+  ],
+  "utm_bounds": [
+    419700,
+    9016110,
+    430740,
+    9024990
+  ],
+  "landcover_year": 2021,
+  "grid_m": 30,
+  "valid_land_pixels": 106370,
+  "valid_land_ha": 9573.3,
+  "classes": {
+    "1": {
+      "pixels": 37153,
+      "pct": 34.92808122590956
+    },
+    "2": {
+      "pixels": 42865,
+      "pct": 40.29801635799568
+    },
+    "3": {
+      "pixels": 26352,
+      "pct": 24.773902416094764
+    }
+  },
+  "landcover_codes": [
+    0,
+    10,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90,
+    95
+  ],
+  "criteria": "Exploratory slope groups only; not official suitability thresholds. No legal zoning, hazard, accessibility or tenure assessment."
+}

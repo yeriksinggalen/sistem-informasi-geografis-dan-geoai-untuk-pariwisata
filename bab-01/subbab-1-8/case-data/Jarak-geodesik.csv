@@ -1,0 +1,4 @@
+dari,ke,jarak_geodesik_km,metode
+Candi Borobudur,Candi Mendut,2.914503,QgsDistanceArea WGS84 ellipsoid; bukan rute jalan
+Candi Borobudur,Candi Pawon,1.748035,QgsDistanceArea WGS84 ellipsoid; bukan rute jalan
+Candi Mendut,Candi Pawon,1.166495,QgsDistanceArea WGS84 ellipsoid; bukan rute jalan

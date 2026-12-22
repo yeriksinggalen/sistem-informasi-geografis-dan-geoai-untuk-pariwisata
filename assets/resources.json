@@ -23,7 +23,40 @@
         }
       ],
       "kode": [],
-      "referensi": []
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00027-023-00982-8",
+          "url": "https://doi.org/10.1007/s00027-023-00982-8"
+        },
+        {
+          "title": "DOI 10.1007/s10661-025-14662-7",
+          "url": "https://doi.org/10.1007/s10661-025-14662-7"
+        },
+        {
+          "title": "DOI 10.1007/s10750-023-05219-1",
+          "url": "https://doi.org/10.1007/s10750-023-05219-1"
+        },
+        {
+          "title": "DOI 10.1007/s10933-022-00259-4",
+          "url": "https://doi.org/10.1007/s10933-022-00259-4"
+        },
+        {
+          "title": "DOI 10.1007/s13280-020-01360-6",
+          "url": "https://doi.org/10.1007/s13280-020-01360-6"
+        },
+        {
+          "title": "DOI 10.1007/s41324-020-00339-5",
+          "url": "https://doi.org/10.1007/s41324-020-00339-5"
+        },
+        {
+          "title": "DOI 10.1007/s42452-023-05491-9",
+          "url": "https://doi.org/10.1007/s42452-023-05491-9"
+        },
+        {
+          "title": "DOI 10.1186/s40068-022-00250-y",
+          "url": "https://doi.org/10.1186/s40068-022-00250-y"
+        }
+      ]
     },
     "bab-07/subbab-7-8": {
       "hasil": [
@@ -47,7 +80,40 @@
         }
       ],
       "kode": [],
-      "referensi": []
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10452-024-10107-4",
+          "url": "https://doi.org/10.1007/s10452-024-10107-4"
+        },
+        {
+          "title": "DOI 10.1007/s12237-024-01331-0",
+          "url": "https://doi.org/10.1007/s12237-024-01331-0"
+        },
+        {
+          "title": "DOI 10.1007/s12237-024-01367-2",
+          "url": "https://doi.org/10.1007/s12237-024-01367-2"
+        },
+        {
+          "title": "DOI 10.1007/s12237-024-01391-2",
+          "url": "https://doi.org/10.1007/s12237-024-01391-2"
+        },
+        {
+          "title": "DOI 10.1007/s44218-024-00068-4",
+          "url": "https://doi.org/10.1007/s44218-024-00068-4"
+        },
+        {
+          "title": "DOI 10.1007/s44273-023-00014-9",
+          "url": "https://doi.org/10.1007/s44273-023-00014-9"
+        },
+        {
+          "title": "DOI 10.1007/s44288-024-00033-1",
+          "url": "https://doi.org/10.1007/s44288-024-00033-1"
+        },
+        {
+          "title": "DOI 10.1080/23311886.2025.2494713",
+          "url": "https://doi.org/10.1080/23311886.2025.2494713"
+        }
+      ]
     },
     "bab-08/subbab-8-8": {
       "hasil": [
@@ -160,7 +226,40 @@
         }
       ],
       "kode": [],
-      "referensi": []
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00267-025-02277-0",
+          "url": "https://doi.org/10.1007/s00267-025-02277-0"
+        },
+        {
+          "title": "DOI 10.1007/s10980-025-02151-8",
+          "url": "https://doi.org/10.1007/s10980-025-02151-8"
+        },
+        {
+          "title": "DOI 10.1007/s11069-020-04490-y",
+          "url": "https://doi.org/10.1007/s11069-020-04490-y"
+        },
+        {
+          "title": "DOI 10.1007/s11273-025-10053-4",
+          "url": "https://doi.org/10.1007/s11273-025-10053-4"
+        },
+        {
+          "title": "DOI 10.1007/s11356-023-29257-3",
+          "url": "https://doi.org/10.1007/s11356-023-29257-3"
+        },
+        {
+          "title": "DOI 10.1007/s11625-020-00854-2",
+          "url": "https://doi.org/10.1007/s11625-020-00854-2"
+        },
+        {
+          "title": "DOI 10.1007/s44218-025-00096-8",
+          "url": "https://doi.org/10.1007/s44218-025-00096-8"
+        },
+        {
+          "title": "DOI 10.1007/s44289-024-00014-9",
+          "url": "https://doi.org/10.1007/s44289-024-00014-9"
+        }
+      ]
     },
     "bab-12/subbab-12-8": {
       "hasil": [
@@ -454,8 +553,27 @@
       ]
     },
     "bab-01/subbab-1-8": {
-      "hasil": [],
-      "data": [],
+      "hasil": [
+        {
+          "title": "Peta analisis awal (PNG)",
+          "url": "../bab-01/subbab-1-8/case-data/Borobudur-Layout.png",
+          "note": "QGIS 3.40.6; 3 komponen UNESCO dan jarak geodesik"
+        },
+        {
+          "title": "Peta analisis awal (PDF)",
+          "url": "../bab-01/subbab-1-8/case-data/Borobudur-Layout.pdf"
+        },
+        {
+          "title": "Tabel jarak geodesik (CSV)",
+          "url": "../bab-01/subbab-1-8/case-data/Jarak-geodesik.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-01/subbab-1-8/case-data/README.md"
+        }
+      ],
       "kode": [],
       "referensi": [
         {
@@ -3219,6 +3337,559 @@
         {
           "title": "DOI 10.1186/s12942-025-00405-x",
           "url": "https://doi.org/10.1186/s12942-025-00405-x"
+        }
+      ]
+    },
+    "bab-02/subbab-2-8": {
+      "hasil": [
+        {
+          "title": "Peta perbandingan vektor dan raster (PNG)",
+          "url": "../bab-02/subbab-2-8/case-data/Kota-Lama-Layout.png"
+        },
+        {
+          "title": "Peta perbandingan (PDF)",
+          "url": "../bab-02/subbab-2-8/case-data/Kota-Lama-Layout.pdf"
+        },
+        {
+          "title": "Statistik raster DSM (CSV)",
+          "url": "../bab-02/subbab-2-8/case-data/DSM-summary.csv",
+          "note": "Statistik area potongan, bukan nilai tinggi bangunan."
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-02/subbab-2-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s11759-023-09487-0",
+          "url": "https://doi.org/10.1007/s11759-023-09487-0"
+        },
+        {
+          "title": "DOI 10.1080/13467581.2021.2024196",
+          "url": "https://doi.org/10.1080/13467581.2021.2024196"
+        },
+        {
+          "title": "DOI 10.1080/23311886.2023.2170740",
+          "url": "https://doi.org/10.1080/23311886.2023.2170740"
+        },
+        {
+          "title": "DOI 10.1080/23311983.2023.2247671",
+          "url": "https://doi.org/10.1080/23311983.2023.2247671"
+        },
+        {
+          "title": "DOI 10.1111/sjtg.70021",
+          "url": "https://doi.org/10.1111/sjtg.70021"
+        },
+        {
+          "title": "DOI 10.1186/s43238-020-00004-8",
+          "url": "https://doi.org/10.1186/s43238-020-00004-8"
+        },
+        {
+          "title": "DOI 10.1186/s43238-022-00071-z",
+          "url": "https://doi.org/10.1186/s43238-022-00071-z"
+        },
+        {
+          "title": "DOI 10.1186/s43238-024-00140-5",
+          "url": "https://doi.org/10.1186/s43238-024-00140-5"
+        }
+      ]
+    },
+    "bab-05/subbab-5-8": {
+      "hasil": [
+        {
+          "title": "Peta analisis awal (PNG)",
+          "url": "../bab-05/subbab-5-8/case-data/Mandalika-Layout.png"
+        },
+        {
+          "title": "Peta analisis awal (PDF)",
+          "url": "../bab-05/subbab-5-8/case-data/Mandalika-Layout.pdf"
+        },
+        {
+          "title": "Tabulasi silang tutupan lahan dan kelas kemiringan (CSV)",
+          "url": "../bab-05/subbab-5-8/case-data/Tabulasi-silang.csv"
+        },
+        {
+          "title": "Ringkasan area dan kategori (JSON)",
+          "url": "../bab-05/subbab-5-8/case-data/Ringkasan.json"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber, lisensi, dan batasan",
+          "url": "../bab-05/subbab-5-8/case-data/README.md"
+        }
+      ],
+      "kode": []
+    },
+    "bab-10/subbab-10-7": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00477-020-01928-4",
+          "url": "https://doi.org/10.1007/s00477-020-01928-4"
+        },
+        {
+          "title": "DOI 10.1007/s00521-024-10461-2",
+          "url": "https://doi.org/10.1007/s00521-024-10461-2"
+        },
+        {
+          "title": "DOI 10.1007/s10687-020-00397-w",
+          "url": "https://doi.org/10.1007/s10687-020-00397-w"
+        },
+        {
+          "title": "DOI 10.1007/s11440-025-02631-w",
+          "url": "https://doi.org/10.1007/s11440-025-02631-w"
+        },
+        {
+          "title": "DOI 10.1007/s13253-024-00617-x",
+          "url": "https://doi.org/10.1007/s13253-024-00617-x"
+        },
+        {
+          "title": "DOI 10.1186/s12874-023-01997-3",
+          "url": "https://doi.org/10.1186/s12874-023-01997-3"
+        },
+        {
+          "title": "DOI 10.1186/s12874-024-02141-5",
+          "url": "https://doi.org/10.1186/s12874-024-02141-5"
+        },
+        {
+          "title": "DOI 10.1186/s40623-025-02241-6",
+          "url": "https://doi.org/10.1186/s40623-025-02241-6"
+        }
+      ]
+    },
+    "bab-15/subbab-15-3": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10109-024-00448-x",
+          "url": "https://doi.org/10.1007/s10109-024-00448-x"
+        },
+        {
+          "title": "DOI 10.1007/s10618-022-00887-4",
+          "url": "https://doi.org/10.1007/s10618-022-00887-4"
+        },
+        {
+          "title": "DOI 10.1007/s10618-022-00913-5",
+          "url": "https://doi.org/10.1007/s10618-022-00913-5"
+        },
+        {
+          "title": "DOI 10.1007/s10994-024-06721-w",
+          "url": "https://doi.org/10.1007/s10994-024-06721-w"
+        },
+        {
+          "title": "DOI 10.1007/s11004-024-10163-4",
+          "url": "https://doi.org/10.1007/s11004-024-10163-4"
+        },
+        {
+          "title": "DOI 10.1007/s12145-023-01117-1",
+          "url": "https://doi.org/10.1007/s12145-023-01117-1"
+        },
+        {
+          "title": "DOI 10.1007/s41060-021-00259-z",
+          "url": "https://doi.org/10.1007/s41060-021-00259-z"
+        },
+        {
+          "title": "DOI 10.1007/s43681-024-00498-3",
+          "url": "https://doi.org/10.1007/s43681-024-00498-3"
+        }
+      ]
+    },
+    "bab-15/subbab-15-5": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00799-025-00414-y",
+          "url": "https://doi.org/10.1007/s00799-025-00414-y"
+        },
+        {
+          "title": "DOI 10.1007/s00799-025-00420-0",
+          "url": "https://doi.org/10.1007/s00799-025-00420-0"
+        },
+        {
+          "title": "DOI 10.1007/s10109-025-00472-5",
+          "url": "https://doi.org/10.1007/s10109-025-00472-5"
+        },
+        {
+          "title": "DOI 10.1007/s10460-024-10674-0",
+          "url": "https://doi.org/10.1007/s10460-024-10674-0"
+        },
+        {
+          "title": "DOI 10.1007/s10708-020-10260-x",
+          "url": "https://doi.org/10.1007/s10708-020-10260-x"
+        },
+        {
+          "title": "DOI 10.1007/s13280-024-02077-6",
+          "url": "https://doi.org/10.1007/s13280-024-02077-6"
+        },
+        {
+          "title": "DOI 10.1186/s12544-022-00538-1",
+          "url": "https://doi.org/10.1186/s12544-022-00538-1"
+        },
+        {
+          "title": "DOI 10.1186/s13677-022-00332-3",
+          "url": "https://doi.org/10.1186/s13677-022-00332-3"
+        }
+      ]
+    },
+    "bab-04/subbab-4-7": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00477-021-02062-5",
+          "url": "https://doi.org/10.1007/s00477-021-02062-5"
+        },
+        {
+          "title": "DOI 10.1007/s10661-022-10667-8",
+          "url": "https://doi.org/10.1007/s10661-022-10667-8"
+        },
+        {
+          "title": "DOI 10.1007/s10708-024-11183-7",
+          "url": "https://doi.org/10.1007/s10708-024-11183-7"
+        },
+        {
+          "title": "DOI 10.1007/s12524-024-01862-w",
+          "url": "https://doi.org/10.1007/s12524-024-01862-w"
+        },
+        {
+          "title": "DOI 10.1007/s40899-023-01019-6",
+          "url": "https://doi.org/10.1007/s40899-023-01019-6"
+        },
+        {
+          "title": "DOI 10.1007/s42452-022-05028-6",
+          "url": "https://doi.org/10.1007/s42452-022-05028-6"
+        },
+        {
+          "title": "DOI 10.1007/s44288-024-00031-3",
+          "url": "https://doi.org/10.1007/s44288-024-00031-3"
+        },
+        {
+          "title": "DOI 10.1186/s40537-021-00436-8",
+          "url": "https://doi.org/10.1186/s40537-021-00436-8"
+        }
+      ]
+    },
+    "bab-05/subbab-5-2": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00778-022-00759-9",
+          "url": "https://doi.org/10.1007/s00778-022-00759-9"
+        },
+        {
+          "title": "DOI 10.1007/s10619-022-07408-8",
+          "url": "https://doi.org/10.1007/s10619-022-07408-8"
+        },
+        {
+          "title": "DOI 10.1007/s10766-023-00755-8",
+          "url": "https://doi.org/10.1007/s10766-023-00755-8"
+        },
+        {
+          "title": "DOI 10.1007/s10844-025-00921-z",
+          "url": "https://doi.org/10.1007/s10844-025-00921-z"
+        },
+        {
+          "title": "DOI 10.1007/s41019-020-00147-9",
+          "url": "https://doi.org/10.1007/s41019-020-00147-9"
+        },
+        {
+          "title": "DOI 10.1007/s44196-023-00188-8",
+          "url": "https://doi.org/10.1007/s44196-023-00188-8"
+        },
+        {
+          "title": "DOI 10.1186/s12302-024-00991-w",
+          "url": "https://doi.org/10.1186/s12302-024-00991-w"
+        },
+        {
+          "title": "DOI 10.1186/s40537-022-00587-2",
+          "url": "https://doi.org/10.1186/s40537-022-00587-2"
+        }
+      ]
+    },
+    "bab-05/subbab-5-4": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00477-023-02611-0",
+          "url": "https://doi.org/10.1007/s00477-023-02611-0"
+        },
+        {
+          "title": "DOI 10.1007/s10816-024-09680-7",
+          "url": "https://doi.org/10.1007/s10816-024-09680-7"
+        },
+        {
+          "title": "DOI 10.1007/s41742-021-00326-0",
+          "url": "https://doi.org/10.1007/s41742-021-00326-0"
+        },
+        {
+          "title": "DOI 10.1080/17538947.2022.2041117",
+          "url": "https://doi.org/10.1080/17538947.2022.2041117"
+        },
+        {
+          "title": "DOI 10.1186/s40068-021-00220-w",
+          "url": "https://doi.org/10.1186/s40068-021-00220-w"
+        },
+        {
+          "title": "DOI 10.1186/s40068-023-00291-x",
+          "url": "https://doi.org/10.1186/s40068-023-00291-x"
+        },
+        {
+          "title": "DOI 10.1186/s40068-024-00333-y",
+          "url": "https://doi.org/10.1186/s40068-024-00333-y"
+        },
+        {
+          "title": "DOI 10.1186/s40068-024-00377-0",
+          "url": "https://doi.org/10.1186/s40068-024-00377-0"
+        }
+      ]
+    },
+    "bab-08/subbab-8-2": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00778-020-00647-0",
+          "url": "https://doi.org/10.1007/s00778-020-00647-0"
+        },
+        {
+          "title": "DOI 10.1007/s41019-024-00255-w",
+          "url": "https://doi.org/10.1007/s41019-024-00255-w"
+        },
+        {
+          "title": "DOI 10.1007/s41064-024-00299-7",
+          "url": "https://doi.org/10.1007/s41064-024-00299-7"
+        },
+        {
+          "title": "DOI 10.1007/s41095-023-0365-1",
+          "url": "https://doi.org/10.1007/s41095-023-0365-1"
+        },
+        {
+          "title": "DOI 10.1007/s42421-023-00068-9",
+          "url": "https://doi.org/10.1007/s42421-023-00068-9"
+        },
+        {
+          "title": "DOI 10.1007/s43762-022-00049-8",
+          "url": "https://doi.org/10.1007/s43762-022-00049-8"
+        },
+        {
+          "title": "DOI 10.1007/s44212-023-00035-3",
+          "url": "https://doi.org/10.1007/s44212-023-00035-3"
+        },
+        {
+          "title": "DOI 10.1007/s44223-024-00052-5",
+          "url": "https://doi.org/10.1007/s44223-024-00052-5"
+        }
+      ]
+    },
+    "bab-08/subbab-8-4": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00477-022-02180-8",
+          "url": "https://doi.org/10.1007/s00477-022-02180-8"
+        },
+        {
+          "title": "DOI 10.1007/s10109-023-00413-0",
+          "url": "https://doi.org/10.1007/s10109-023-00413-0"
+        },
+        {
+          "title": "DOI 10.1007/s10109-025-00468-1",
+          "url": "https://doi.org/10.1007/s10109-025-00468-1"
+        },
+        {
+          "title": "DOI 10.1007/s10661-023-11172-2",
+          "url": "https://doi.org/10.1007/s10661-023-11172-2"
+        },
+        {
+          "title": "DOI 10.1007/s11004-021-09972-8",
+          "url": "https://doi.org/10.1007/s11004-021-09972-8"
+        },
+        {
+          "title": "DOI 10.1007/s40808-024-02158-1",
+          "url": "https://doi.org/10.1007/s40808-024-02158-1"
+        },
+        {
+          "title": "DOI 10.1007/s43762-024-00117-1",
+          "url": "https://doi.org/10.1007/s43762-024-00117-1"
+        },
+        {
+          "title": "DOI 10.1186/s12942-020-00213-5",
+          "url": "https://doi.org/10.1186/s12942-020-00213-5"
+        }
+      ]
+    },
+    "bab-15/subbab-15-4": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10653-024-02201-1",
+          "url": "https://doi.org/10.1007/s10653-024-02201-1"
+        },
+        {
+          "title": "DOI 10.1007/s10980-025-02195-w",
+          "url": "https://doi.org/10.1007/s10980-025-02195-w"
+        },
+        {
+          "title": "DOI 10.1007/s10994-023-06327-8",
+          "url": "https://doi.org/10.1007/s10994-023-06327-8"
+        },
+        {
+          "title": "DOI 10.1007/s10994-024-06550-x",
+          "url": "https://doi.org/10.1007/s10994-024-06550-x"
+        },
+        {
+          "title": "DOI 10.1007/s10994-025-06852-8",
+          "url": "https://doi.org/10.1007/s10994-025-06852-8"
+        },
+        {
+          "title": "DOI 10.1007/s11205-023-03234-2",
+          "url": "https://doi.org/10.1007/s11205-023-03234-2"
+        },
+        {
+          "title": "DOI 10.1007/s12525-025-00816-5",
+          "url": "https://doi.org/10.1007/s12525-025-00816-5"
+        },
+        {
+          "title": "DOI 10.1186/s40537-023-00740-5",
+          "url": "https://doi.org/10.1186/s40537-023-00740-5"
+        }
+      ]
+    },
+    "bab-15/subbab-15-6": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10109-021-00350-w",
+          "url": "https://doi.org/10.1007/s10109-021-00350-w"
+        },
+        {
+          "title": "DOI 10.1007/s12665-025-12501-z",
+          "url": "https://doi.org/10.1007/s12665-025-12501-z"
+        },
+        {
+          "title": "DOI 10.1007/s41060-024-00617-7",
+          "url": "https://doi.org/10.1007/s41060-024-00617-7"
+        },
+        {
+          "title": "DOI 10.1038/s41467-021-27353-x",
+          "url": "https://doi.org/10.1038/s41467-021-27353-x"
+        },
+        {
+          "title": "DOI 10.1038/s41467-022-34003-3",
+          "url": "https://doi.org/10.1038/s41467-022-34003-3"
+        },
+        {
+          "title": "DOI 10.1186/s12544-025-00718-9",
+          "url": "https://doi.org/10.1186/s12544-025-00718-9"
+        },
+        {
+          "title": "DOI 10.1186/s12942-020-00256-8",
+          "url": "https://doi.org/10.1186/s12942-020-00256-8"
+        },
+        {
+          "title": "DOI 10.3758/s13428-020-01486-1",
+          "url": "https://doi.org/10.3758/s13428-020-01486-1"
+        }
+      ]
+    },
+    "bab-15/subbab-15-7": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s11135-025-02073-2",
+          "url": "https://doi.org/10.1007/s11135-025-02073-2"
+        },
+        {
+          "title": "DOI 10.1007/s41064-020-00092-2",
+          "url": "https://doi.org/10.1007/s41064-020-00092-2"
+        },
+        {
+          "title": "DOI 10.1007/s41324-025-00609-0",
+          "url": "https://doi.org/10.1007/s41324-025-00609-0"
+        },
+        {
+          "title": "DOI 10.1007/s43762-024-00123-3",
+          "url": "https://doi.org/10.1007/s43762-024-00123-3"
+        },
+        {
+          "title": "DOI 10.1007/s43762-025-00230-9",
+          "url": "https://doi.org/10.1007/s43762-025-00230-9"
+        },
+        {
+          "title": "DOI 10.1007/s44243-024-00033-2",
+          "url": "https://doi.org/10.1007/s44243-024-00033-2"
+        },
+        {
+          "title": "DOI 10.1140/epjds/s13688-022-00372-4",
+          "url": "https://doi.org/10.1140/epjds/s13688-022-00372-4"
+        },
+        {
+          "title": "DOI 10.1140/epjds/s13688-024-00466-1",
+          "url": "https://doi.org/10.1140/epjds/s13688-024-00466-1"
+        }
+      ]
+    },
+    "bab-15/subbab-15-8": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10040-024-02843-6",
+          "url": "https://doi.org/10.1007/s10040-024-02843-6"
+        },
+        {
+          "title": "DOI 10.1007/s10639-025-13380-4",
+          "url": "https://doi.org/10.1007/s10639-025-13380-4"
+        },
+        {
+          "title": "DOI 10.1007/s11233-021-09081-5",
+          "url": "https://doi.org/10.1007/s11233-021-09081-5"
+        },
+        {
+          "title": "DOI 10.1007/s12518-022-00416-4",
+          "url": "https://doi.org/10.1007/s12518-022-00416-4"
+        },
+        {
+          "title": "DOI 10.1007/s42489-023-00135-9",
+          "url": "https://doi.org/10.1007/s42489-023-00135-9"
+        },
+        {
+          "title": "DOI 10.1080/1331677x.2022.2077790",
+          "url": "https://doi.org/10.1080/1331677x.2022.2077790"
+        },
+        {
+          "title": "DOI 10.1080/23311975.2025.2493312",
+          "url": "https://doi.org/10.1080/23311975.2025.2493312"
+        },
+        {
+          "title": "DOI 10.1186/s40561-025-00384-3",
+          "url": "https://doi.org/10.1186/s40561-025-00384-3"
         }
       ]
     }
