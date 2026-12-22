@@ -365,7 +365,8 @@ class Lembar:
             g.setAnnotationTextFormat(fmt(ukuran, warna=warna))
             g.setAnnotationFrameDistance(jarak)
             for n, q in sisi_q.items():
-                g.setAnnotationDisplay(S.DisplayMode.ShowAll if n in sisi else S.DisplayMode.HideAll, q)
+                tampil = S.DisplayMode.LatitudeOnly if n in ("kiri", "kanan") else S.DisplayMode.LongitudeOnly
+                g.setAnnotationDisplay(tampil if n in sisi else S.DisplayMode.HideAll, q)
                 g.setAnnotationPosition(S.AnnotationPosition.OutsideMapFrame, q)
             g.setAnnotationDirection(S.AnnotationDirection.Vertical, S.BorderSide.Left)
             g.setAnnotationDirection(S.AnnotationDirection.VerticalDescending, S.BorderSide.Right)

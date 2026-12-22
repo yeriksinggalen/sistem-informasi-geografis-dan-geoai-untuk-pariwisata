@@ -14,6 +14,8 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | 5.8 | `peta_mandalika.py` | `Mandalika-Layout` | 1:75.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); batas wilayah BIG edisi Juni 2026; ESA WorldCover 2021; Copernicus GLO-30 |
 | 6.8 | `peta_denpasar.py` | `Denpasar-Layout` | 1:100.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); nama wilayah BIG edisi Juni 2026; titik DTW dan batas RTRW Satu Data Denpasar |
 | 7.8 | `peta_pulau_lusi.py` | `Pulau-Lusi-Layout` | 1:100.000 | 32749 | RBI 1:25.000 (toponim); Sentinel-2 L2A 17 September 2020 dan 23 September 2025; pin SISParnas |
+| 8.8 | `peta_bromo.py` | `Bromo-Layout` | 1:150.000 | 32749 | RBI 1:25.000 (jalan, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 14 Juli 2021; ESA WorldCover 2021 |
+| 9.8 | `peta_malioboro.py` | `Layout` | 1:12.500 dan 1:5.000 | 32749 | OpenStreetMap (jalan, rel, sungai); batas wilayah BIG edisi Juni 2026; Microsoft Global ML Building Footprints; UNESCO 1671; Wikidata |
 
 ## Berkas pendukung
 
