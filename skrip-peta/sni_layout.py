@@ -148,6 +148,13 @@ def bidang(isi, tepi=None, lebar=0.1):
                                        "outline_style": "solid" if tepi else "no"})
 
 
+def tepi(warna, lebar, putus=None):
+    """Bidang tanpa isi dengan garis tepi (dapat putus-putus)."""
+    s = bidang("#ffffff")
+    s.changeSymbolLayer(0, garis(warna, lebar, putus).takeSymbolLayer(0))
+    return s
+
+
 def jalan_simbol(isi, lebar, tepi, lebar_tepi, tingkat):
     s = garis(tepi, lebar + 2 * lebar_tepi)
     s.appendSymbolLayer(garis(isi, lebar).takeSymbolLayer(0))

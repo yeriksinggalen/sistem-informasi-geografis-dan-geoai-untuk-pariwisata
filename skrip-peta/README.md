@@ -12,6 +12,8 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | 2.8 | `peta_kota_lama.py` | `Kota-Lama-Layout` | 1:10.000 | 32749 | OpenStreetMap (jalan, rel, perairan, bangunan); batas wilayah BIG edisi Juni 2026; Copernicus GLO-30; titik Wikidata dan Undip |
 | 4.8 | `peta_danau_toba.py` | `Danau-Toba-Layout` | 1:100.000 | 32647 | RBI 1:50.000 (jalan, tepi danau, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 18 Agustus 2025 |
 | 5.8 | `peta_mandalika.py` | `Mandalika-Layout` | 1:75.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); batas wilayah BIG edisi Juni 2026; ESA WorldCover 2021; Copernicus GLO-30 |
+| 6.8 | `peta_denpasar.py` | `Denpasar-Layout` | 1:100.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); nama wilayah BIG edisi Juni 2026; titik DTW dan batas RTRW Satu Data Denpasar |
+| 7.8 | `peta_pulau_lusi.py` | `Pulau-Lusi-Layout` | 1:100.000 | 32749 | RBI 1:25.000 (toponim); Sentinel-2 L2A 17 September 2020 dan 23 September 2025; pin SISParnas |
 
 ## Berkas pendukung
 
