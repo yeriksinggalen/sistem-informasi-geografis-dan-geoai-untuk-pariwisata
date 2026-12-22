@@ -1079,8 +1079,18 @@
       ]
     },
     "bab-03/subbab-3-8": {
-      "hasil": [],
-      "data": [],
+      "hasil": [
+        {
+          "title": "Ringkasan agregat hasil (CSV)",
+          "url": "../bab-03/subbab-3-8/case-data/Ringkasan.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber dan batasan",
+          "url": "../bab-03/subbab-3-8/case-data/README.md"
+        }
+      ],
       "kode": [],
       "referensi": [
         {
@@ -3263,9 +3273,44 @@
       ]
     },
     "bab-14/subbab-14-8": {
-      "hasil": [],
-      "data": [],
-      "kode": [],
+      "hasil": [
+        {
+          "title": "WebGIS Denpasar interaktif",
+          "url": "../bab-14/subbab-14-8/case-data/index.html"
+        },
+        {
+          "title": "Screenshot desktop asli",
+          "url": "../bab-14/subbab-14-8/case-data/screenshots/desktop-all.png"
+        },
+        {
+          "title": "Screenshot ponsel asli",
+          "url": "../bab-14/subbab-14-8/case-data/screenshots/phone-all.png"
+        }
+      ],
+      "data": [
+        {
+          "title": "Daftar DTW (CSV)",
+          "url": "../bab-14/subbab-14-8/case-data/data/DTW-53-titik.csv"
+        },
+        {
+          "title": "Metadata dan metode",
+          "url": "../bab-14/subbab-14-8/case-data/README.md"
+        },
+        {
+          "title": "Dataset resmi DTW",
+          "url": "https://satudata.denpasarkota.go.id/dataset/sebaran-daya-tarik-wisata-di-kota-denpasar/resource/c67bff74-cec9-490a-9d85-6b61c690645c"
+        },
+        {
+          "title": "Batas RTRW",
+          "url": "https://satudata.denpasarkota.go.id/dataset/batas-administrasi-rtrw-kota-denpasar/resource/04e4e582-6ec3-4115-8eda-56bcc78a9f04"
+        }
+      ],
+      "kode": [
+        {
+          "title": "Konversi data Python",
+          "url": "../bab-14/subbab-14-8/case-data/build_data.py"
+        }
+      ],
       "referensi": [
         {
           "title": "DOI 10.1007/s10209-024-01148-5",
@@ -3890,6 +3935,372 @@
         {
           "title": "DOI 10.1186/s40561-025-00384-3",
           "url": "https://doi.org/10.1186/s40561-025-00384-3"
+        }
+      ]
+    },
+    "bab-06/subbab-6-8": {
+      "hasil": [
+        {
+          "title": "Peta KDE Denpasar (PNG)",
+          "url": "../bab-06/subbab-6-8/case-data/Denpasar-Layout.png"
+        },
+        {
+          "title": "Peta KDE (PDF)",
+          "url": "../bab-06/subbab-6-8/case-data/Denpasar-Layout.pdf"
+        },
+        {
+          "title": "Ringkasan kecamatan (CSV)",
+          "url": "../bab-06/subbab-6-8/case-data/Ringkasan-kecamatan.csv"
+        },
+        {
+          "title": "Hasil KDE (GeoTIFF)",
+          "url": "../bab-06/subbab-6-8/case-data/Denpasar-KDE.tif"
+        }
+      ],
+      "data": [
+        {
+          "title": "53 DTW resmi dan status overlay (CSV)",
+          "url": "../bab-06/subbab-6-8/case-data/DTW-53-titik.csv"
+        },
+        {
+          "title": "Metadata, sumber, dan batasan",
+          "url": "../bab-06/subbab-6-8/case-data/README.md"
+        },
+        {
+          "title": "Dataset DTW asli",
+          "url": "https://satudata.denpasarkota.go.id/dataset/sebaran-daya-tarik-wisata-di-kota-denpasar/resource/c67bff74-cec9-490a-9d85-6b61c690645c"
+        },
+        {
+          "title": "Batas RTRW asli",
+          "url": "https://satudata.denpasarkota.go.id/dataset/batas-administrasi-rtrw-kota-denpasar/resource/04e4e582-6ec3-4115-8eda-56bcc78a9f04"
+        }
+      ],
+      "kode": [
+        {
+          "title": "KDE Python NumPy/GDAL",
+          "url": "../bab-06/subbab-6-8/case-data/process.py"
+        },
+        {
+          "title": "Layout PyQGIS",
+          "url": "../bab-06/subbab-6-8/case-data/layout.py"
+        }
+      ]
+    },
+    "bab-15/subbab-15-9": {
+      "hasil": [
+        {
+          "title": "Laporan audit awal (PDF)",
+          "url": "../bab-15/subbab-15-9/case-data/Audit Sistem GeoAI Destinasi Denpasar.pdf"
+        },
+        {
+          "title": "Addendum remediasi (PDF)",
+          "url": "../bab-15/subbab-15-9/case-data/Addendum FR Audit 15.9.pdf"
+        },
+        {
+          "title": "Register klaim (CSV)",
+          "url": "../bab-15/subbab-15-9/case-data/Register-klaim.csv"
+        },
+        {
+          "title": "Register remediasi (CSV)",
+          "url": "../bab-15/subbab-15-9/case-data/Register-remediasi.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Bukti audit (JSON)",
+          "url": "../bab-15/subbab-15-9/case-data/hasil-audit.json"
+        },
+        {
+          "title": "Bukti fase 2 (JSON)",
+          "url": "../bab-15/subbab-15-9/case-data/hasil-remediasi-fase2.json"
+        },
+        {
+          "title": "README batas audit",
+          "url": "../bab-15/subbab-15-9/case-data/README.md"
+        }
+      ],
+      "kode": [
+        {
+          "title": "Skrip audit independen",
+          "url": "../bab-15/subbab-15-9/case-data/audit.py"
+        }
+      ],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10209-025-01227-1",
+          "url": "https://doi.org/10.1007/s10209-025-01227-1"
+        },
+        {
+          "title": "DOI 10.1007/s10708-025-11383-9",
+          "url": "https://doi.org/10.1007/s10708-025-11383-9"
+        },
+        {
+          "title": "DOI 10.1007/s12371-025-01132-2",
+          "url": "https://doi.org/10.1007/s12371-025-01132-2"
+        },
+        {
+          "title": "DOI 10.1007/s12553-023-00793-9",
+          "url": "https://doi.org/10.1007/s12553-023-00793-9"
+        },
+        {
+          "title": "DOI 10.1007/s41651-023-00160-2",
+          "url": "https://doi.org/10.1007/s41651-023-00160-2"
+        },
+        {
+          "title": "DOI 10.1007/s42489-023-00142-w",
+          "url": "https://doi.org/10.1007/s42489-023-00142-w"
+        },
+        {
+          "title": "DOI 10.1007/s42489-025-00189-x",
+          "url": "https://doi.org/10.1007/s42489-025-00189-x"
+        },
+        {
+          "title": "DOI 10.1186/s12874-023-01883-y",
+          "url": "https://doi.org/10.1186/s12874-023-01883-y"
+        }
+      ]
+    },
+    "bab-13/subbab-13-8": {
+      "hasil": [
+        {
+          "title": "Ringkasan agregat hasil (CSV)",
+          "url": "../bab-13/subbab-13-8/case-data/Ringkasan.csv"
+        }
+      ],
+      "data": [
+        {
+          "title": "Sumber dan batasan",
+          "url": "../bab-13/subbab-13-8/case-data/README.md"
+        }
+      ],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00376-024-4102-1",
+          "url": "https://doi.org/10.1007/s00376-024-4102-1"
+        },
+        {
+          "title": "DOI 10.1007/s00477-025-02988-0",
+          "url": "https://doi.org/10.1007/s00477-025-02988-0"
+        },
+        {
+          "title": "DOI 10.1007/s11069-021-04843-1",
+          "url": "https://doi.org/10.1007/s11069-021-04843-1"
+        },
+        {
+          "title": "DOI 10.1007/s11069-025-07592-7",
+          "url": "https://doi.org/10.1007/s11069-025-07592-7"
+        },
+        {
+          "title": "DOI 10.1007/s11852-022-00854-7",
+          "url": "https://doi.org/10.1007/s11852-022-00854-7"
+        },
+        {
+          "title": "DOI 10.1007/s13753-025-00638-1",
+          "url": "https://doi.org/10.1007/s13753-025-00638-1"
+        },
+        {
+          "title": "DOI 10.1007/s41064-024-00277-z",
+          "url": "https://doi.org/10.1007/s41064-024-00277-z"
+        },
+        {
+          "title": "DOI 10.1186/s40645-020-00386-4",
+          "url": "https://doi.org/10.1186/s40645-020-00386-4"
+        }
+      ]
+    },
+    "bab-05/subbab-5-6": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s12065-024-00964-1",
+          "url": "https://doi.org/10.1007/s12065-024-00964-1"
+        },
+        {
+          "title": "DOI 10.1007/s41109-023-00581-4",
+          "url": "https://doi.org/10.1007/s41109-023-00581-4"
+        },
+        {
+          "title": "DOI 10.1007/s42489-024-00167-9",
+          "url": "https://doi.org/10.1007/s42489-024-00167-9"
+        },
+        {
+          "title": "DOI 10.1007/s43546-024-00768-6",
+          "url": "https://doi.org/10.1007/s43546-024-00768-6"
+        },
+        {
+          "title": "DOI 10.1007/s43762-021-00010-1",
+          "url": "https://doi.org/10.1007/s43762-021-00010-1"
+        },
+        {
+          "title": "DOI 10.1007/s43762-025-00187-9",
+          "url": "https://doi.org/10.1007/s43762-025-00187-9"
+        },
+        {
+          "title": "DOI 10.1140/epjds/s13688-025-00559-5",
+          "url": "https://doi.org/10.1140/epjds/s13688-025-00559-5"
+        },
+        {
+          "title": "DOI 10.1186/s12875-024-02296-6",
+          "url": "https://doi.org/10.1186/s12875-024-02296-6"
+        }
+      ]
+    },
+    "bab-05/subbab-5-7": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10098-024-02866-3",
+          "url": "https://doi.org/10.1007/s10098-024-02866-3"
+        },
+        {
+          "title": "DOI 10.1007/s10479-023-05339-w",
+          "url": "https://doi.org/10.1007/s10479-023-05339-w"
+        },
+        {
+          "title": "DOI 10.1007/s10668-024-05014-5",
+          "url": "https://doi.org/10.1007/s10668-024-05014-5"
+        },
+        {
+          "title": "DOI 10.1007/s11067-024-09644-0",
+          "url": "https://doi.org/10.1007/s11067-024-09644-0"
+        },
+        {
+          "title": "DOI 10.1007/s11069-024-06594-1",
+          "url": "https://doi.org/10.1007/s11069-024-06594-1"
+        },
+        {
+          "title": "DOI 10.1007/s12061-023-09541-y",
+          "url": "https://doi.org/10.1007/s12061-023-09541-y"
+        },
+        {
+          "title": "DOI 10.1007/s42452-021-04354-5",
+          "url": "https://doi.org/10.1007/s42452-021-04354-5"
+        },
+        {
+          "title": "DOI 10.1186/s12889-024-17684-x",
+          "url": "https://doi.org/10.1186/s12889-024-17684-x"
+        }
+      ]
+    },
+    "bab-06/subbab-6-7": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s00712-024-00890-x",
+          "url": "https://doi.org/10.1007/s00712-024-00890-x"
+        },
+        {
+          "title": "DOI 10.1007/s10824-024-09506-0",
+          "url": "https://doi.org/10.1007/s10824-024-09506-0"
+        },
+        {
+          "title": "DOI 10.1007/s11676-024-01720-y",
+          "url": "https://doi.org/10.1007/s11676-024-01720-y"
+        },
+        {
+          "title": "DOI 10.1007/s12076-022-00302-y",
+          "url": "https://doi.org/10.1007/s12076-022-00302-y"
+        },
+        {
+          "title": "DOI 10.1007/s41324-025-00608-1",
+          "url": "https://doi.org/10.1007/s41324-025-00608-1"
+        },
+        {
+          "title": "DOI 10.1007/s43762-024-00153-x",
+          "url": "https://doi.org/10.1007/s43762-024-00153-x"
+        },
+        {
+          "title": "DOI 10.1080/19475683.2020.1831603",
+          "url": "https://doi.org/10.1080/19475683.2020.1831603"
+        },
+        {
+          "title": "DOI 10.1186/s41182-025-00734-4",
+          "url": "https://doi.org/10.1186/s41182-025-00734-4"
+        }
+      ]
+    },
+    "bab-08/subbab-8-5": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10115-024-02275-4",
+          "url": "https://doi.org/10.1007/s10115-024-02275-4"
+        },
+        {
+          "title": "DOI 10.1007/s10994-022-06175-y",
+          "url": "https://doi.org/10.1007/s10994-022-06175-y"
+        },
+        {
+          "title": "DOI 10.1007/s11227-022-04634-w",
+          "url": "https://doi.org/10.1007/s11227-022-04634-w"
+        },
+        {
+          "title": "DOI 10.1007/s40314-024-03004-x",
+          "url": "https://doi.org/10.1007/s40314-024-03004-x"
+        },
+        {
+          "title": "DOI 10.1007/s41064-024-00281-3",
+          "url": "https://doi.org/10.1007/s41064-024-00281-3"
+        },
+        {
+          "title": "DOI 10.1007/s41742-022-00474-x",
+          "url": "https://doi.org/10.1007/s41742-022-00474-x"
+        },
+        {
+          "title": "DOI 10.1007/s42979-025-04248-y",
+          "url": "https://doi.org/10.1007/s42979-025-04248-y"
+        },
+        {
+          "title": "DOI 10.1186/s40537-022-00639-7",
+          "url": "https://doi.org/10.1186/s40537-022-00639-7"
+        }
+      ]
+    },
+    "bab-08/subbab-8-6": {
+      "hasil": [],
+      "data": [],
+      "kode": [],
+      "referensi": [
+        {
+          "title": "DOI 10.1007/s10732-025-09550-9",
+          "url": "https://doi.org/10.1007/s10732-025-09550-9"
+        },
+        {
+          "title": "DOI 10.1007/s10994-024-06712-x",
+          "url": "https://doi.org/10.1007/s10994-024-06712-x"
+        },
+        {
+          "title": "DOI 10.1007/s10994-024-06718-5",
+          "url": "https://doi.org/10.1007/s10994-024-06718-5"
+        },
+        {
+          "title": "DOI 10.1007/s11119-023-10064-2",
+          "url": "https://doi.org/10.1007/s11119-023-10064-2"
+        },
+        {
+          "title": "DOI 10.1007/s11270-024-07346-4",
+          "url": "https://doi.org/10.1007/s11270-024-07346-4"
+        },
+        {
+          "title": "DOI 10.1007/s12303-025-00054-z",
+          "url": "https://doi.org/10.1007/s12303-025-00054-z"
+        },
+        {
+          "title": "DOI 10.1007/s44246-025-00201-z",
+          "url": "https://doi.org/10.1007/s44246-025-00201-z"
+        },
+        {
+          "title": "DOI 10.1186/s40537-024-00905-w",
+          "url": "https://doi.org/10.1186/s40537-024-00905-w"
         }
       ]
     }

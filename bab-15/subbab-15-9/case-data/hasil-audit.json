@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "identical_source_csv_js": true,
+    "record_mismatch_ids": [],
+    "source_count": 53,
+    "unique_mm": 53,
+    "inside_count": 52,
+    "outside": [
+      {
+        "id": 20,
+        "name": "Estuari Dam  Tukad Badung",
+        "distance_to_boundary_m": 8.821586553272832,
+        "source_lonlat": [
+          115.18741365008628,
+          -8.72319482558803
+        ]
+      }
+    ],
+    "district_counts": {
+      "Denpasar Selatan": 24,
+      "Denpasar Timur": 18,
+      "Denpasar Barat": 4,
+      "Denpasar Utara": 6
+    },
+    "source_dtw_fields": [
+      "x",
+      "y",
+      "No",
+      "DTW",
+      "Alamat"
+    ],
+    "source_boundary_count": 46,
+    "city_area_km2": 125.9997573409681,
+    "kde_valid_cells": 2019,
+    "kde_max_abs_error_recalc": 5.7857995283683294e-08,
+    "js_max_abs_error_vs_raster": 4.988937378769265e-07,
+    "mask_mismatch_pixels": 0,
+    "bandwidth_sensitivity": [
+      {
+        "bandwidth_m": 500,
+        "peak_dtw_km2": 4.156162457132435,
+        "peak_easting": 303625.0,
+        "peak_northing": 9042625.0,
+        "integral_inside_mask": 40.24672920160633
+      },
+      {
+        "bandwidth_m": 1000,
+        "peak_dtw_km2": 1.4544504237844786,
+        "peak_easting": 303625.0,
+        "peak_northing": 9042875.0,
+        "integral_inside_mask": 38.26632904063578
+      },
+      {
+        "bandwidth_m": 2000,
+        "peak_dtw_km2": 0.6036320413705459,
+        "peak_easting": 305625.0,
+        "peak_northing": 9042625.0,
+        "integral_inside_mask": 34.482982359521294
+      }
+    ],
+    "kde_grid_m": 250.0,
+    "all_points_initial_extent": true,
+    "js_syntax_exit": 0,
+    "local_script_refs": [
+      "data/dashboard-data.js",
+      "dashboard.js"
+    ],
+    "network_api_tokens": [],
+    "storage_tokens": [],
+    "unsafe_html_eval_tokens": [],
+    "html_lang_id": true,
+    "aria_live_present": false,
+    "keyboard_svg_handler": true,
+    "visible_focus_css": true,
+    "parent_browser_test": "Reported by parent separately, not independently rerun here; local QA.json still says pending browser.",
+    "dashboard_qa_file": {
+      "status": "Static data validation passed; browser screenshots and functional viewport test pending Mac",
+      "points": 53,
+      "inside": 52,
+      "outside": 1,
+      "unique_mm": 53,
+      "district_counts": {
+        "Denpasar Utara": 6,
+        "Denpasar Timur": 18,
+        "Denpasar Barat": 4,
+        "Denpasar Selatan": 24
+      },
+      "max_kde": 1.45445,
+      "kde_cells": 2019,
+      "js_syntax": "passed"
+    }
+  },
+  "sha256": {
+    "QA.json": "085364864857bcf309b67d55667aeb91de9ca76812e9a5ec6d1fe0b854506914",
+    "README.md": "5b9ee82111af1bf7bed05b45a79ca17cf5723804c3c4bc9b94422509e760153e",
+    "build_data.py": "7c422decc8bae0dcce69d98c3a866adc0852730e8232471b5bceb045b07c4ba1",
+    "dashboard.js": "377bcdd6515fcdd5da669c5fb773a910846b22e274af2321d60f5fb638b58e8a",
+    "data/Batas-Denpasar.zip": "33ce2e4c2cf8d548e5b1ddf519acc522208412a5ac1cff8eb83168c9d5c1f121",
+    "data/DTW-53-titik.csv": "607f567002e9a088de30962f3fbb4e6843230b2d7cd85f294685a39f215fd80b",
+    "data/DTW-Denpasar.zip": "6c420922ecec47c3f0b09bcf5938fd81d2df31f38343c27e905a585405d2c379",
+    "data/Denpasar-KDE.tif": "c1ef988fd811855d3009c23825a9f6c1bf2aec8df21a60396c5f79faff126afa",
+    "data/Denpasar.gpkg": "a1a47a9338bc202264ececcb76ff19bbef973f7cc2a2ab0a0f67ec993ed50ab7",
+    "data/Ringkasan-kecamatan.csv": "e397308ad4f59bb889d42f1609e5c120cb560d42fd246e7bad500946557c3834",
+    "data/Ringkasan.json": "1e70a98a296a06ab2c9d52c13697563894e785e6f85c4ecc41404fe8726951c9",
+    "data/Sumber-dan-metode-6.8.md": "6a071425d7f3bd07461ddb3547e7f9967244f6df0dfd65bad951f7796c4e7093",
+    "data/dashboard-data.js": "7ef4a9caa6ffa3ca29cf7c87160728ecfafa7d0a826ce00aa4095e7186d9883e",
+    "index.html": "63423bc75836245be4e8b0638e85486509c142ac5d39cdc80aa340fe8acadcd1",
+    "style.css": "9218216da5fb16c15ffd97dacc9fc7d63b527bd7b6bfb55c2ee2657bf604a097",
+    "test_dashboard.py": "46ff959b3a6e52fccae7335216369fdc52ac1b9e838a0d606d2c75a45a39118e"
+  }
+}

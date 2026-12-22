@@ -1,0 +1,19 @@
+{
+  "n_source": 53,
+  "n_unique_coordinate_rounded_mm": 53,
+  "n_inside": 52,
+  "outside": [
+    "Estuari Dam  Tukad Badung"
+  ],
+  "district_counts": {
+    "Denpasar Utara": 6,
+    "Denpasar Timur": 18,
+    "Denpasar Barat": 4,
+    "Denpasar Selatan": 24
+  },
+  "bandwidth_m": 1000,
+  "cell_m": 250,
+  "max_density_points_per_km2": 1.4544504237844786,
+  "city_area_planar_km2": 125.9997573409681,
+  "notes": "No boundary correction. Boundary mask used for display; Gaussian bandwidth explanatory, not statistically optimized. Site concentration not attendance, spending, capacity or visitor flow."
+}

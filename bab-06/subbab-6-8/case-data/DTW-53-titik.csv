@@ -1,0 +1,54 @@
+No,nama,alamat,longitude,latitude,kecamatan_overlay,inside_city
+1,Pantai Sanur,"Jl. Hang  Tuah, Sanur, Denpasar Selatan",115.26321307525687,-8.673711908395436,Denpasar Selatan,1
+2,Pantai Matahari  Terbit,"Jl. Matahari  Terbit, Sanur Kaja, Denpasar Selatan",115.26176794483371,-8.671055409663593,Denpasar Selatan,1
+3,Pantai Mertasari,"Jl.  Tirta  Empul Sanur, Denpasar Selatan",115.251109663037,-8.71243795138905,Denpasar Selatan,1
+4,Pantai Duyung,"Jl. Setapak, Sanur, Denpasar Selatan",115.2645,-8.704,Denpasar Selatan,1
+5,Pantai Kesuma Sari,"Jl. Setapak, Denpasar Selatan",115.26260115440105,-8.707081559748442,Denpasar Selatan,1
+6,Pantai Karang,"Jl. Pantai Karang, Sanur, Denpasar Selatan",115.26654849343949,-8.69367680212355,Denpasar Selatan,1
+7,Pantai Shindu,"Jl. Pantai Sindhu, Sanur, Denpasar Selatan",115.26445318623585,-8.6844555307793,Denpasar Selatan,1
+8,Pantai Segara Ayu,"Jl. Segara Ayu no 8, Sanur Kaja, Denpasar Selatan",115.26412542307288,-8.68257674521778,Denpasar Selatan,1
+9,Pantai Pengembak,"Jl. Pengembak no. 44, Sanur Kauh, Denpasar Selatan",115.24754261019407,-8.71256306809378,Denpasar Selatan,1
+10,Muntig Siokan (Dream Island),"Sanur Kauh, Denpasar Selatan",115.2478,-8.7124,Denpasar Selatan,1
+11,Pantai Sukamerta,"Jl. Sukamerta, Sanur, Denpasar Selatan",115.245927,-8.71057,Denpasar Selatan,1
+12,Pantai Cemara Alit,"Jl. Cemara, Sanur, Denpasar Selatan",115.2581,-8.7102,Denpasar Selatan,1
+13,Pantai Biaung,"Kesiman Kertalangu, Denpasar  Timur",115.27039283434553,-8.652722379842205,Denpasar Timur,1
+14,Pantai  Tangtu,"Jl. Pucuk Bang, Banjar Tangtu, Kesiman Kertalangu, Denpasar",115.2681984106445,-8.65432966702163,Denpasar Timur,1
+15,Pantai Serangan,"Serangan, Denpasar Selatan",115.24128715698272,-8.740961610551324,Denpasar Selatan,1
+16,Hutan Mangrove,"Jl. By Pass Ngurah Rai No.KM. 21, Pemogan, Kuta, Kota Denpasar",115.19435611298097,-8.724989144620977,Denpasar Selatan,1
+17,Desa Budaya Kertalangu,"Jl. By Pass Ngurah Rai No 88, Kesiman Kertalangu, Denpasar  Timur",115.25630139501894,-8.642239394272126,Denpasar Timur,1
+18,Tukad Bindu,"Gg. Sikarini, Kesiman, Denpasar Timur",115.23584988968636,-8.6419296165689,Denpasar Timur,1
+19,Tukad Badung,"Jl. Gajah Mada, Denpasar",115.21231974979294,-8.655886577150234,Denpasar Barat,1
+20,Estuari Dam  Tukad Badung,"Jl. By Pass Ngurah Rai, Denpasar",115.18741365008628,-8.72319482558803,Di luar/ambang batas,0
+21,Ekowisata Subak Sembung,"Jl. A. Yani, Peguyangan, Denpasar Utara",115.21410654946712,-8.613781278619683,Denpasar Utara,1
+22,Ekowisata Subak Anggabaya,"Jl.  Trenggana, Penatih, Denpasar  Timur",115.22969430505394,-8.593057662029342,Denpasar Timur,1
+23,Subak Intaran Barat dan  Timur,"Desa Sanur Kauh, Denpasar Selatan",115.24697699411837,-8.693098892323679,Denpasar Selatan,1
+24,Subak Kerdung,"Jl. Pulau Moyo, Pedungan, Denpasar Selatan",115.20330938676761,-8.698901867554797,Denpasar Selatan,1
+25,Pura Campuhan Windu Segara,"Kesiman, Denpasar  Timur",115.26751379291639,-8.654835489686715,Denpasar Timur,1
+26,Pura Petilan Pengerebongan,"Jl. WR Supratman no 222, Denpasar Utara",115.24452437256956,-8.646301597425685,Denpasar Timur,1
+27,Pura Geriya  Tanah Kilap,"Jl. Griya Anyar no 104 Pemogan, Denpasar Selatan",115.18720609810947,-8.720606269856638,Denpasar Selatan,1
+28,Pura Agung Jagatnatha,"Desa Dangin Puri Kauh, Denpasar Utara",115.21879951772225,-8.656570621148509,Denpasar Timur,1
+29,Pura Luhur Candi Narmada,"Jl. Griya Anyar no 104 Pemogan, Denpasar Selatan",115.18901777681229,-8.727026037170202,Denpasar Selatan,1
+30,Pura Dalem Cemara,"Br. Kaja Desa Serangan, Denpasar Selatan",115.2368958,-8.7227017,Denpasar Selatan,1
+31,Pura Sakenan,"Jl. Pulau Serangan, Serangan, Denpasar Selatan",115.2293623141001,-8.725140072189365,Denpasar Selatan,1
+32,Pura Maospahit,"Jl. Sutomo No.6 , Pemecutan Kaja, Denpasar Utara",115.21019939794884,-8.653822933276476,Denpasar Utara,1
+33,Puri   Agung Jrokuta,"Jl. Sutomo, Pemecutan Kaja, Denpasar Utara",115.210947734264,-8.65199343996019,Denpasar Utara,1
+34,Taman Budaya   ( Art Center ),"Jl. Nusa Indah no 1, Kesiman, Denpasar  Timur",115.2346,-8.6556,Denpasar Timur,1
+35,Museum Bali,"Desa Dangin Puri Kauh, Denpasar Utara",115.2186333894137,-8.657701145346236,Denpasar Timur,1
+36,Museum Le Mayeur,"Jl. Hang  Tuah, Sanur Kaja, Denpasar Selatan",115.26260784541232,-8.674783052842665,Denpasar Selatan,1
+37,Museum 3D (I Am Bali),"Jl. Raya Puputan no 142, Panjer Denpasar Selatan",115.234,-8.6719,Denpasar Timur,1
+38,Museum Lukisan Sidik Jari,"Jl. Hayam Wuruk No. 175/201, Denpasar  Timur",115.2407,-8.6632,Denpasar Timur,1
+39,Patung Catur Muka,"Desa Dangin Puri Kauh, Denpasar Utara",115.21693363450535,-8.655979479790249,Denpasar Utara,1
+40,Monumen Perjuangan Rakyat Bali,"Jl. Raya Puputan no 142, Renon, Denpasar Selatan",115.2338682125712,-8.671730919005313,Denpasar Timur,1
+41,Pasar Kreneng,"Dangin Puri Kangin, Denpasar Utara",115.22492894761817,-8.655463438617709,Denpasar Utara,1
+42,Pasar Sindhu,"Jl. Pasar Sindhu no 5, Sanur, Denpasar    Selatan",115.25993293363919,-8.685191825122038,Denpasar Selatan,1
+43,Pasar Badung,"Jl. Sulawesi no 1 Dangin Puri Kangin, Denpasar Barat",115.21274038047822,-8.656005693744635,Denpasar Barat,1
+44,Pasar Kumbasari,"Jl. Sulawesi no 1 Dangin Puri Kangin, Denpasar Barat",115.21184523334101,-8.656005693744635,Denpasar Barat,1
+45,"Sekaa Barong   & Keris, Sari Wisata Budaya","Jl. Griya Anyar No.25B, Pemogan, Denpasar Selatan",115.19237149324061,-8.718578642672185,Denpasar Selatan,1
+46,"Sekaa Barong   & Keris, Uma Dewi Budaya","Jl.Waribang No.21, Kesiman Petilan, Denpasar Timur",115.25290681553886,-8.654432334823126,Denpasar Timur,1
+47,Sekaa Barong Eka Budhi,"Jl. Waribang No. 11, Kesiman Petilan, Denpasar Timur",115.2476858698251,-8.649413854334101,Denpasar Timur,1
+48,Taman Kota Lumintang,"Jl. Mulawarman, Lumintang, Denpasar Utara",115.21306535642402,-8.637928406743987,Denpasar Utara,1
+49,Lapangan I Gusti Ngurah Made Agung,"Desa Dangin Puri Kauh, Denpasar Utara",115.2176653588609,-8.657142655326606,Denpasar Barat,1
+50,Duta Orchid Garden,"Jl. By Pass Ngurah Rai No.mor 21X,  Tohpati, Denpasar  Timur",115.25690701967888,-8.644417485846859,Denpasar Timur,1
+51,Big Garden Corner,"Jl. By Pass Ngurah Rai, Kesiman, Denpasar Selatan",115.25233462451494,-8.657122910772026,Denpasar Timur,1
+52,Turtle Conservation And  Education Center (TCEC),"Jl.  Tukad Punggawa, Serangan, Kec. Denpasar Selatan",115.23807082823399,-8.724088074371634,Denpasar Selatan,1
+53,Kebon Vintage Cars,"Jl.  Tegal Harum No. 13 Biaung, Denpasar  Timur",115.27090291864862,-8.646859911471713,Denpasar Timur,1
