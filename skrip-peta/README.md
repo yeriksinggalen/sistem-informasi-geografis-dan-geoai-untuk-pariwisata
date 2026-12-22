@@ -10,6 +10,7 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 |---|---|---|---|---|---|
 | 1.8 | `peta_borobudur.py` | `Borobudur-Layout` | 1:20.000 | 32749 | RBI 1:25.000 (jalan, sungai, permukiman, toponim); batas wilayah BIG edisi Juni 2026; Copernicus GLO-30; UNESCO 592 |
 | 2.8 | `peta_kota_lama.py` | `Kota-Lama-Layout` | 1:10.000 | 32749 | OpenStreetMap (jalan, rel, perairan, bangunan); batas wilayah BIG edisi Juni 2026; Copernicus GLO-30; titik Wikidata dan Undip |
+| 3.8 | `peta_dtw_ciamis.py` | `Layout` | 1:400.000 | 32749 | RBI 1:25.000 (jalan, rel, sungai, garis pantai, toponim, disaring); batas wilayah BIG edisi Juni 2026; titik SISParnas diakses 19 Desember 2026 |
 | 4.8 | `peta_danau_toba.py` | `Danau-Toba-Layout` | 1:100.000 | 32647 | RBI 1:50.000 (jalan, tepi danau, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 18 Agustus 2025 |
 | 5.8 | `peta_mandalika.py` | `Mandalika-Layout` | 1:75.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); batas wilayah BIG edisi Juni 2026; ESA WorldCover 2021; Copernicus GLO-30 |
 | 6.8 | `peta_denpasar.py` | `Denpasar-Layout` | 1:100.000 | 32750 | RBI 1:25.000 (jalan, sungai, garis pantai, toponim); nama wilayah BIG edisi Juni 2026; titik DTW dan batas RTRW Satu Data Denpasar |
@@ -19,6 +20,7 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | 10.8 | `peta_labuan_bajo.py` | `Labuan-Bajo-NDVI, Labuan-Bajo-RGB` | 1:90.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); OpenStreetMap (jalan utama, landasan); Sentinel-2 L2A 27 Agustus 2020 dan 5 September 2025 |
 | 11.8 | `peta_rute.py` | `Layout` | 1:4.000 | 32748 dan 32749 | OpenStreetMap (jalan, rel, perairan, bangunan, penanda); batas wilayah BIG edisi Juni 2026; rute Valhalla (FOSSGIS) |
 | 12.8 | `peta_komodo.py` | `Komodo-Layout` | 1:250.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); ESA WorldCover 2021 |
+| 13.8 | `peta_banjir_ciamis.py` | `Layout` | 1:400.000 | 32749 | RBI 1:25.000 (jalan, rel, sungai, garis pantai, toponim, disaring); batas wilayah BIG edisi Juni 2026; titik SISParnas; JRC/CEMS GloFAS v2.1.2 RP100 |
 
 ## Berkas pendukung
 
