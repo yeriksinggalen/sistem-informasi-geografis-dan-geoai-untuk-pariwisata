@@ -9,7 +9,6 @@ gdal.UseExceptions()
 JUDUL = "Klasifikasi Tutupan Lahan Bromo–Tengger"
 D, KELUAR, PROYEK, app, p, crs = siapkan("BAB 08", "Subbab 8.8", 32749, JUDUL)
 H_, RBI, SKALA = os.path.join(D, "hasil"), os.path.join(D, "Bromo-RBI.gpkg"), 150000
-P, Q = Qgis.LabelPlacement, Qgis.LabelQuadrantPosition
 
 # --- angka lembar = JSON = CSV = raster hasil
 R = json.load(open(os.path.join(H_, "Agreement.json")))
@@ -38,32 +37,12 @@ ras = [palet(raster(os.path.join(H_, n + ".tif"), t), k) for n, t, k in (
 cakupan = ras[0].extent()
 W, H = cakupan.width() / SKALA * 1000, cakupan.height() / SKALA * 1000  # seluruh cakupan data
 
-def pilih(daftar):
-    """gid toponim BIG menurut nama dan letak perkiraan (lintang/bujur)."""
-    v, ids = vektor(RBI, "toponim", "cari"), {}
-    for n, x, y in daftar:
-        calon = [(f.geometry().distance(QgsGeometry.fromPointXY(QgsPointXY(x, y))), f.id()) for f in v.getFeatures() if f["NAMOBJ"] == n]
-        d, ids[n] = min(calon); assert d < 0.002, n
-    return ids
-def titik_nama(nama, daftar, simbol, format_, kuadran):
-    ids = pilih(daftar)
-    v = vektor(RBI, "toponim", nama, f"gid IN ({','.join(map(str, ids.values()))})")
-    assert v.featureCount() == len(daftar)
-    v.setRenderer(QgsSingleSymbolRenderer(QgsMarkerSymbol.createSimple(simbol)))
-    labeli(v, "\"NAMOBJ\"", format_, P.OverPoint, 9, z=8, semua=True, kuadran=Q.Right)
-    s = v.labeling().settings(); s.dist, s.distUnits = 0, MM
-    sisi = lambda k: "CASE " + " ".join(f"WHEN \"NAMOBJ\"='{n}' THEN {k(q)}" for n, q in kuadran.items()) + " END"
-    s.dataDefinedProperties().setProperty(QgsPalLayerSettings.Property.OffsetQuad, QgsProperty.fromExpression(sisi(lambda q: {"atas": 1, "kiri": 3, "kanan": 5, "bawah": 7}[q])))
-    s.dataDefinedProperties().setProperty(QgsPalLayerSettings.Property.OffsetXY, QgsProperty.fromExpression(
-        sisi(lambda q: {"atas": "'0,-1.4'", "kiri": "'-1.6,0'", "kanan": "'1.6,0'", "bawah": "'0,1.4'"}[q])))
-    s.offsetUnits = MM
-    v.setLabeling(QgsVectorLayerSimpleLabeling(s)); return v
-gunung = titik_nama("Puncak gunung", [("G. Batok", 112.9451, -7.9333), ("G. Bromo", 112.9508, -7.9427), ("G. Kursi", 112.9531, -7.9594), ("G. Widodaren", 112.9331, -7.9495)],
-    {"name": "triangle", "color": "#5b2c0f", "outline_color": "#ffffff", "outline_width": "0.3", "size": "2.6"}, fmt(7.5, True, warna="#4a2208", halo=0.75),
-    {"G. Batok": "atas", "G. Bromo": "kanan", "G. Kursi": "kanan", "G. Widodaren": "kiri"})
-kampung = titik_nama("Permukiman", [("Tosari", 112.8986, -7.8809), ("Wonokitri", 112.9118, -7.8915), ("Cemorolawang", 112.9667, -7.9214), ("Ngadas", 112.9045, -7.9825)],
-    {"name": "circle", "color": "#111111", "outline_color": "#ffffff", "outline_width": "0.3", "size": "1.6"}, fmt(7, warna="#111111", halo=0.75),
-    {"Tosari": "kiri", "Wonokitri": "kanan", "Cemorolawang": "atas", "Ngadas": "kanan"})
+gunung = titik_nama(RBI, "Puncak gunung", [("G. Batok", 112.9451, -7.9333, "atas"), ("G. Bromo", 112.9508, -7.9427, "kanan"),
+    ("G. Kursi", 112.9531, -7.9594, "kanan"), ("G. Widodaren", 112.9331, -7.9495, "kiri")],
+    {"name": "triangle", "color": "#5b2c0f", "outline_color": "#ffffff", "outline_width": "0.3", "size": "2.6"}, fmt(7.5, True, warna="#4a2208", halo=0.75))
+kampung = titik_nama(RBI, "Permukiman", [("Tosari", 112.8986, -7.8809, "kiri"), ("Wonokitri", 112.9118, -7.8915, "kanan"),
+    ("Cemorolawang", 112.9667, -7.9214, "atas"), ("Ngadas", 112.9045, -7.9825, "kanan")],
+    {"name": "circle", "color": "#111111", "outline_color": "#ffffff", "outline_width": "0.3", "size": "1.6"}, fmt(7, warna="#111111", halo=0.75))
 jalan, kelas_jalan = layer_jalan(RBI, cakupan, crs, 0.6, tanpa=("Jalan setapak", "Jalan lain"))
 batas = layer_batas(RBI, cakupan, crs, (2,), halo=True)
 nas, reg, ne = layer_inset("Jawa Timur", ("Pasuruan", "Probolinggo", "Malang", "Lumajang"))

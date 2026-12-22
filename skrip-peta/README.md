@@ -16,6 +16,8 @@ Semua data dasar diakses 22 Desember 2026. Diagram lokasi memakai batas kabupate
 | 7.8 | `peta_pulau_lusi.py` | `Pulau-Lusi-Layout` | 1:100.000 | 32749 | RBI 1:25.000 (toponim); Sentinel-2 L2A 17 September 2020 dan 23 September 2025; pin SISParnas |
 | 8.8 | `peta_bromo.py` | `Bromo-Layout` | 1:150.000 | 32749 | RBI 1:25.000 (jalan, toponim); batas wilayah BIG edisi Juni 2026; Sentinel-2 L2A 14 Juli 2021; ESA WorldCover 2021 |
 | 9.8 | `peta_malioboro.py` | `Layout` | 1:12.500 dan 1:5.000 | 32749 | OpenStreetMap (jalan, rel, sungai); batas wilayah BIG edisi Juni 2026; Microsoft Global ML Building Footprints; UNESCO 1671; Wikidata |
+| 10.8 | `peta_labuan_bajo.py` | `Labuan-Bajo-NDVI, Labuan-Bajo-RGB` | 1:90.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); OpenStreetMap (jalan utama, landasan); Sentinel-2 L2A 27 Agustus 2020 dan 5 September 2025 |
+| 12.8 | `peta_komodo.py` | `Komodo-Layout` | 1:250.000 | 32750 | RBI 1:25.000 (garis pantai, toponim); ESA WorldCover 2021 |
 
 ## Berkas pendukung
 

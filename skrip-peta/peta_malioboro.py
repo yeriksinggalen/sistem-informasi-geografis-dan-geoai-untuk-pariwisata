@@ -30,11 +30,11 @@ titik = geojson("Penanda-Wisata.geojson", "Penanda wisata")
 titik.setRenderer(QgsSingleSymbolRenderer(QgsMarkerSymbol.createSimple({"name": "circle", "color": "#c8102e", "outline_color": "#ffffff", "outline_width": "0.45", "size": "4.4"})))
 labeli(titik, "\"id\"", fmt(8, True, warna="#ffffff"), P.OverPoint, 10, z=9, semua=True, kuadran=Q.Over)
 
-ABU, KELAS_JLN = "#8a8a8a", [("Jalan Arteri", "Jalan arteri", 1.5, 0.16, 3), ("Jalan Kolektor", "Jalan kolektor", 1.0, 0.13, 2), ("Jalan Lokal", "Jalan lokal", 0.55, 0.1, 1)]
+KELAS_JLN = [("Jalan Arteri", "Jalan arteri", "#f6cf65", "#7a5a12", 1.6, 0.16, 3), ("Jalan Kolektor", "Jalan kolektor", "#ffffff", "#6f6f6f", 1.0, 0.14, 2), ("Jalan Lokal", "Jalan lokal", "#ffffff", "#a3a3a3", 0.45, 0.1, 1)]
 jalan = vektor(OSM, "jalan", "Jalan")
 akar = QgsRuleBasedRenderer.Rule(None)
-for remark, n, lebar, t, tk in KELAS_JLN:
-    akar.appendChild(QgsRuleBasedRenderer.Rule(jalan_simbol("#ffffff", lebar, ABU, t, tk), 0, 0, f"\"REMARK\"='{remark}'", n))
+for remark, n, isi, warna, lebar, t, tk in KELAS_JLN:
+    akar.appendChild(QgsRuleBasedRenderer.Rule(jalan_simbol(isi, lebar, warna, t, tk), 0, 0, f"\"REMARK\"='{remark}'", n))
 r = QgsRuleBasedRenderer(akar); r.setUsingSymbolLevels(True); jalan.setRenderer(r)
 def nama_jalan(judul, saring, format_, z, ulang):
     v = vektor(OSM, "jalan", judul, saring); v.setRenderer(QgsNullSymbolRenderer())

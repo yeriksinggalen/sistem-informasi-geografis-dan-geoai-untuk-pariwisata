@@ -251,6 +251,28 @@ def posisi_label(layer, x, y, epsg):
     layer.setLabeling(QgsVectorLayerSimpleLabeling(s))
 
 
+def titik_nama(gpkg, nama, daftar, simbol, format_, layer="toponim", semua=True):
+    """Titik toponim terpilih; daftar: [(NAMOBJ, bujur, lintang perkiraan, sisi label[, teks pengganti])]; simbol None = hanya nama."""
+    v, ids = vektor(gpkg, layer, "cari"), {}
+    for n, x, y, *_ in daftar:
+        g = QgsGeometry.fromPointXY(QgsPointXY(x, y))
+        d, ids[n] = min((f.geometry().distance(g), f.id()) for f in v.getFeatures() if f["NAMOBJ"] == n)
+        assert d < 0.002, n
+    v = vektor(gpkg, layer, nama, f"gid IN ({','.join(map(str, ids.values()))})")
+    assert v.featureCount() == len(daftar)
+    v.setRenderer(QgsSingleSymbolRenderer(QgsMarkerSymbol.createSimple(simbol)) if simbol else QgsNullSymbolRenderer())
+    kasus = lambda nilai: "CASE " + " ".join(f"WHEN \"NAMOBJ\"='{b[0]}' THEN {nilai(b)}" for b in daftar) + " END"
+    labeli(v, kasus(lambda b: f"'{b[4] if len(b) > 4 else b[0]}'"), format_, Qgis.LabelPlacement.OverPoint, 9, z=8, semua=semua)
+    s = v.labeling().settings()
+    s.offsetUnits = MM
+    SISI = {"atas": (1, "'0,-1.4'"), "kiri": (3, "'-1.6,0'"), "tengah": (4, "'0,0'"), "kanan": (5, "'1.6,0'"), "bawah": (7, "'0,1.4'"),
+            "bawah kanan": (8, "'0.6,1'")}
+    for k, i in ((QgsPalLayerSettings.Property.OffsetQuad, 0), (QgsPalLayerSettings.Property.OffsetXY, 1)):
+        s.dataDefinedProperties().setProperty(k, QgsProperty.fromExpression(kasus(lambda b: SISI[b[3]][i])))
+    v.setLabeling(QgsVectorLayerSimpleLabeling(s))
+    return v
+
+
 def nilai_tampil(layer, kolom, cakupan, crs):
     """Nilai atribut yang benar-benar terlihat di muka peta (dasar isi legenda)."""
     g = QgsGeometry.fromRect(cakupan)
@@ -558,10 +580,10 @@ class Lembar:
             self.teks(f"Penyusun: {PENYUSUN} · 2026", x, self.y - 6.5, w, 4, 7, True)
 
     # ---- simpan
-    def simpan(self, qgz, keluaran):
+    def simpan(self, qgz, keluaran, templat=None):
         self.p.layoutManager().addLayout(self.l)
         assert self.p.write(qgz), "proyek gagal disimpan"
-        self.l.saveAsTemplate(os.path.splitext(qgz)[0] + ".qpt", QgsReadWriteContext())
+        self.l.saveAsTemplate(templat or os.path.splitext(qgz)[0] + ".qpt", QgsReadWriteContext())
         e = QgsLayoutExporter(self.l)
         g = QgsLayoutExporter.ImageExportSettings()
         g.dpi = 300
