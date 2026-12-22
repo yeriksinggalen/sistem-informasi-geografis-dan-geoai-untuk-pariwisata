@@ -185,31 +185,41 @@ def isi_penutup(bab, sub):
     )
 
 
-def gambar_kasus(info):
-    hasil = []
-    for g in info["gambar"]:
-        berkas = "case-data/" + quote(g["berkas"])
-        tujuan = "case-data/" + quote(g.get("tautan", g["berkas"]))
-        hasil.append(
-            f'<figure class="result-figure"><a href="{tujuan}"><img src="{berkas}" alt="{e(g["alt"])}"></a>'
-            f'<figcaption>{e(g["keterangan"])}</figcaption></figure>'
-        )
-    return "".join(hasil)
+def figur(g):
+    berkas = "case-data/" + quote(g["berkas"])
+    tujuan = "case-data/" + quote(g.get("tautan", g["berkas"]))
+    return (
+        f'<figure class="result-figure"><a href="{tujuan}"><img src="{berkas}" alt="{e(g["alt"])}"></a>'
+        f'<figcaption>{e(g["keterangan"])}</figcaption></figure>'
+    )
 
 
-def tabel_kasus(info):
-    t = info["tabel"]
+def tabel_html(t):
     kepala = "".join(f'<th scope="col">{e(x)}</th>' for x in t["kolom"])
     baris = "".join(
         f'<tr><th scope="row">{e(b[0])}</th>' + "".join(f"<td>{e(x)}</td>" for x in b[1:]) + "</tr>"
         for b in t["baris"]
     )
     return (
-        '<section class="block"><h2>Hasil utama</h2>'
         f'<div class="table-scroll" tabindex="0" role="region" aria-label="{e(t["judul"])}">'
         f'<table class="result-table"><caption>{e(t["judul"])}</caption>'
         f"<thead><tr>{kepala}</tr></thead><tbody>{baris}</tbody></table></div>"
+    )
+
+
+def bagian_hasil(info):
+    return (
+        f'<section class="block"><h2>Hasil utama</h2>{tabel_html(info["tabel"])}'
         f'<p class="limit"><strong>Batasan.</strong> {e(info["batasan"])}</p></section>'
+    )
+
+
+def bagian_gee(info):
+    if "gee" not in info:
+        return ""
+    return (
+        f'<section class="block"><h2>Pemeriksaan silang di Google Earth Engine</h2><p>{e(info["gee"]["teks"])}</p>'
+        f'{tabel_html(info["gee"]["tabel"])}{figur(info["gee"]["gambar"])}</section>'
     )
 
 
@@ -224,14 +234,9 @@ def isi_kasus(bab, sub, naik):
     aksi = ""
     if "aksi" in info:
         aksi = f'<p><a class="btn solid" href="case-data/{info["aksi"]["url"]}">{e(info["aksi"]["teks"])}</a></p>'
-    tertutup = ""
-    if "tertutup" in info:
-        tertutup = (
-            '<div class="notice"><strong>Mengapa data titik dan peta tidak diterbitkan</strong>'
-            f'<p>{e(info["tertutup"])}</p></div>'
-        )
     return (
-        f'<p class="lead-text">{e(info["intro"])}</p>{aksi}{gambar_kasus(info)}{tabel_kasus(info)}{tertutup}'
+        f'<p class="lead-text">{e(info["intro"])}</p>{aksi}{"".join(map(figur, info["gambar"]))}'
+        f'{bagian_hasil(info)}{bagian_gee(info)}'
         f'<section class="block"><h2>Berkas</h2><div class="resource-grid">{kartu}</div></section>'
         + bagian_referensi(bab, sub)
         + '<div class="notice"><strong>Tentang gambar</strong><p>Gambar di bagian atas halaman adalah ilustrasi '
@@ -274,18 +279,21 @@ def halaman_subbab(bab, sub):
     return kerangka(f'{sub["number"]} {sub["title"]}', naik, utama)
 
 
+def tabel_md(t):
+    baris = ["| " + " | ".join(x) + " |" for x in [t["kolom"], *t["baris"]]]
+    baris.insert(1, "|" + " --- |" * len(t["kolom"]))
+    return [t["judul"] + ":", "", *baris, ""]
+
+
 def readme_subbab(bab, sub):
     macam = jenis(sub)
     b = [f'# {sub["number"]} {sub["title"]}', "", f'Bab {nomor_bab(bab)}: {bab["title"]}', ""]
     if macam == "kasus":
         info, sumber = KASUS[sub["number"]], RESOURCES[f"{bab['slug']}/{sub['slug']}"]
-        t = info["tabel"]
-        b += [info["intro"], "", "## Hasil utama", "", t["judul"] + ":", ""]
-        b += ["| " + " | ".join(t["kolom"]) + " |", "|" + " --- |" * len(t["kolom"])]
-        b += ["| " + " | ".join(x) + " |" for x in t["baris"]]
-        b += ["", "Batasan: " + info["batasan"], ""]
-        if "tertutup" in info:
-            b += [info["tertutup"], ""]
+        b += [info["intro"], "", "## Hasil utama", "", *tabel_md(info["tabel"]), "Batasan: " + info["batasan"], ""]
+        if "gee" in info:
+            b += ["## Pemeriksaan silang di Google Earth Engine", "", info["gee"]["teks"], ""]
+            b += tabel_md(info["gee"]["tabel"])
         for kunci, (judul, _) in KARTU.items():
             if not sumber[kunci]:
                 continue
@@ -380,13 +388,15 @@ def periksa():
                 konsep.add(sub["number"])
             if macam == "kasus":
                 kasus.add(sub["number"])
-                for g in KASUS[sub["number"]]["gambar"]:
+                info = KASUS[sub["number"]]
+                gee = [info["gee"]] if "gee" in info else []
+                for g in info["gambar"] + [x["gambar"] for x in gee]:
                     for nama in (g["berkas"], g.get("tautan", g["berkas"])):
                         if not (AKAR / kunci / "case-data" / nama).is_file():
                             galat.append(f"{kunci}: berkas {nama} tidak ada")
-                lebar = len(KASUS[sub["number"]]["tabel"]["kolom"])
-                if any(len(b) != lebar for b in KASUS[sub["number"]]["tabel"]["baris"]):
-                    galat.append(f"{kunci}: jumlah kolom tabel tidak sama")
+                for t in [info["tabel"]] + [x["tabel"] for x in gee]:
+                    if any(len(b) != len(t["kolom"]) for b in t["baris"]):
+                        galat.append(f"{kunci}: jumlah kolom tabel tidak sama")
             if macam in ("konsep", "kasus") and not referensi(bab, sub):
                 galat.append(f"{kunci}: referensi kosong")
             for grup in RESOURCES.get(kunci, {}).values():

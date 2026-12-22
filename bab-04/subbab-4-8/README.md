@@ -17,12 +17,26 @@ Ringkasan NDVI:
 
 Batasan: Hasil berasal dari satu tanggal pengamatan, sehingga tidak menunjukkan tren dan belum diperiksa di lapangan.
 
+## Pemeriksaan silang di Google Earth Engine
+
+Perhitungan yang sama dijalankan di Google Earth Engine pada produk citra dan grid yang sama. Kedua hasil hampir sama; jumlah piksel valid berbeda 0,14%.
+
+Hasil Python dan Google Earth Engine:
+
+| Ukuran | Python | Earth Engine |
+| --- | --- | --- |
+| Piksel seluruhnya | 1.757.120 | 1.757.120 |
+| Piksel valid | 1.750.962 | 1.753.391 |
+| Median NDVI daratan | 0,7725 | 0,7725 |
+| Median NDVI perairan | −0,0162 | −0,0161 |
+
 ## Hasil dan visualisasi
 
 - [Peta citra dan NDVI (PNG)](case-data/Danau-Toba-Layout.png)
 - [Peta citra dan NDVI (PDF)](case-data/Danau-Toba-Layout.pdf)
 - [Ringkasan NDVI (CSV)](case-data/NDVI-summary.csv)
 - [Ringkasan NDVI (JSON)](case-data/data/NDVI-summary.json)
+- [Hasil di Google Earth Engine (PNG)](case-data/GEE-Hasil.png)
 
 ## Data dan metadata
 
@@ -36,7 +50,7 @@ Batasan: Hasil berasal dari satu tanggal pengamatan, sehingga tidak menunjukkan 
 - [Pemilihan citra (Python)](case-data/kode/select_scene.py)
 - [Pengambilan data (Python)](case-data/kode/acquire.py)
 - [Perhitungan NDVI (Python)](case-data/kode/process.py)
-- [Skrip pembanding Google Earth Engine](case-data/kode/GEE-Danau-Toba.js). Belum dijalankan. Angka studi kasus berasal dari skrip Python.
+- [Pemeriksaan silang (Google Earth Engine)](case-data/kode/GEE-Danau-Toba.js). Dijalankan di Code Editor pada 22 Desember 2026.
 
 ## Referensi ilmiah
 

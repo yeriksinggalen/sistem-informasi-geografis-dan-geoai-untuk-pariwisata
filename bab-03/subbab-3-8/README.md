@@ -17,17 +17,24 @@ Hasil penapisan rekaman:
 
 Batasan: Berada di dalam batas tidak membuktikan bahwa posisi titik akurat.
 
-Hak untuk menyebarkan ulang data titik SISParnas belum dipastikan. Karena itu, halaman ini hanya memuat jumlah hasil olahan. Peta titik, koordinat, dan skrip yang membacanya tidak disertakan. Data asli dapat dilihat langsung di situs penyedianya.
-
 ## Hasil dan visualisasi
 
+- [Peta sebaran titik (PNG)](case-data/Layout.png)
+- [Peta sebaran titik (PDF)](case-data/Layout.pdf)
 - [Jumlah titik per kabupaten (CSV)](case-data/Ringkasan.csv)
 
 ## Data dan metadata
 
-- [Sumber data dan alasan pembatasan](case-data/README.md)
+- [Daftar 92 daya tarik wisata (CSV)](case-data/data/Daftar-Titik-DTW.csv)
+- [Titik daya tarik wisata (GeoJSON)](case-data/data/Titik-DTW.geojson)
+- [Batas kabupaten BIG (GeoJSON)](case-data/data/Batas-Wilayah.geojson)
+- [Metode, sumber, dan lisensi](case-data/README.md)
 - [SISParnas, Kementerian Pariwisata](https://sisparnas.kemenpar.go.id/datapanel?scope=dtw)
 - [Portal Tanah Air Indonesia, BIG](https://tanahair.indonesia.go.id/portal-web/)
+
+## Kode
+
+- [Pemeriksaan batas dan ringkasan (Python)](case-data/kode/ringkasan.py)
 
 ## Referensi ilmiah
 

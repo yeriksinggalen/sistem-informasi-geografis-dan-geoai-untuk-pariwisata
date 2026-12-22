@@ -18,6 +18,7 @@ Valid bersama 266.533/274.500 (97,0976%) pada keseluruhan cakupan; radius 1,5 km
 - `data/Delta-NDVI.tif` dan `data/Delta-MNDWI.tif`: selisih 2025 dikurangi 2020, grid 20 m, EPSG:32749, nilai kosong −9999.
 - `data/selected-2020.json` dan `data/selected-2025.json`: metadata kedua citra, termasuk alamat setiap saluran.
 - `kode/acquire.py`, `kode/process.py`, `kode/verify.py`: pengambilan data, perhitungan, dan pemeriksaan. `verify.py` memerlukan proyek QGIS penulis yang tidak disertakan; skrip itu dilampirkan untuk menunjukkan pemeriksaan yang dilakukan.
-- `kode/GEE-Pulau-Lusi.js`: skrip pembanding untuk Google Earth Engine yang **belum dijalankan**. Semua angka di sini berasal dari skrip Python.
+- `kode/GEE-Pulau-Lusi.js`: pemeriksaan silang di Google Earth Engine, dijalankan 22 Desember 2026. Tempel isinya di Code Editor, lalu klik Run.
+- `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. `acquire.py` tidak mengunduh saluran inframerah dekat; ambil aset `nir` dari metadata citra yang sama dengan cakupan yang sama. Skrip memerlukan GDAL dan NumPy.

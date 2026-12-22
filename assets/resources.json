@@ -838,13 +838,33 @@
     "bab-03/subbab-3-8": {
       "hasil": [
         {
+          "title": "Peta sebaran titik (PNG)",
+          "url": "../bab-03/subbab-3-8/case-data/Layout.png"
+        },
+        {
+          "title": "Peta sebaran titik (PDF)",
+          "url": "../bab-03/subbab-3-8/case-data/Layout.pdf"
+        },
+        {
           "title": "Jumlah titik per kabupaten (CSV)",
           "url": "../bab-03/subbab-3-8/case-data/Ringkasan.csv"
         }
       ],
       "data": [
         {
-          "title": "Sumber data dan alasan pembatasan",
+          "title": "Daftar 92 daya tarik wisata (CSV)",
+          "url": "../bab-03/subbab-3-8/case-data/data/Daftar-Titik-DTW.csv"
+        },
+        {
+          "title": "Titik daya tarik wisata (GeoJSON)",
+          "url": "../bab-03/subbab-3-8/case-data/data/Titik-DTW.geojson"
+        },
+        {
+          "title": "Batas kabupaten BIG (GeoJSON)",
+          "url": "../bab-03/subbab-3-8/case-data/data/Batas-Wilayah.geojson"
+        },
+        {
+          "title": "Metode, sumber, dan lisensi",
           "url": "../bab-03/subbab-3-8/case-data/README.md"
         },
         {
@@ -856,7 +876,12 @@
           "url": "https://tanahair.indonesia.go.id/portal-web/"
         }
       ],
-      "kode": [],
+      "kode": [
+        {
+          "title": "Pemeriksaan batas dan ringkasan (Python)",
+          "url": "../bab-03/subbab-3-8/case-data/kode/ringkasan.py"
+        }
+      ],
       "referensi": [
         {
           "title": "Gungor, S., Sucu, F., Dinc, Y., Cetin, M., & Adiguzel, A. D. (2025). GIS based daily tourism route proposal for surrounding provinces and districts from Ankara’s Çankaya district (Turkey). Environment, Development and Sustainability, 27, 26713–26738.",
@@ -1143,6 +1168,10 @@
         {
           "title": "Ringkasan NDVI (JSON)",
           "url": "../bab-04/subbab-4-8/case-data/data/NDVI-summary.json"
+        },
+        {
+          "title": "Hasil di Google Earth Engine (PNG)",
+          "url": "../bab-04/subbab-4-8/case-data/GEE-Hasil.png"
         }
       ],
       "data": [
@@ -1177,9 +1206,9 @@
           "url": "../bab-04/subbab-4-8/case-data/kode/process.py"
         },
         {
-          "title": "Skrip pembanding Google Earth Engine",
+          "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-04/subbab-4-8/case-data/kode/GEE-Danau-Toba.js",
-          "note": "Belum dijalankan. Angka studi kasus berasal dari skrip Python."
+          "note": "Dijalankan di Code Editor pada 22 Desember 2026."
         }
       ],
       "referensi": [
@@ -2082,11 +2111,11 @@
     "bab-07/subbab-7-8": {
       "hasil": [
         {
-          "title": "Peta perubahan indeks (PNG)",
+          "title": "Peta NDVI dan MNDWI 2020 dan 2025 (PNG)",
           "url": "../bab-07/subbab-7-8/case-data/Pulau-Lusi-Layout.png"
         },
         {
-          "title": "Peta perubahan indeks (PDF)",
+          "title": "Peta NDVI dan MNDWI 2020 dan 2025 (PDF)",
           "url": "../bab-07/subbab-7-8/case-data/Pulau-Lusi-Layout.pdf"
         },
         {
@@ -2096,6 +2125,10 @@
         {
           "title": "Ringkasan statistik dan mutu data (JSON)",
           "url": "../bab-07/subbab-7-8/case-data/data/Ringkasan.json"
+        },
+        {
+          "title": "Hasil di Google Earth Engine (PNG)",
+          "url": "../bab-07/subbab-7-8/case-data/GEE-Hasil.png"
         }
       ],
       "data": [
@@ -2135,9 +2168,9 @@
           "note": "Memerlukan proyek QGIS penulis yang tidak disertakan."
         },
         {
-          "title": "Skrip pembanding Google Earth Engine",
+          "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-07/subbab-7-8/case-data/kode/GEE-Pulau-Lusi.js",
-          "note": "Belum dijalankan. Angka studi kasus berasal dari skrip Python."
+          "note": "Dijalankan di Code Editor pada 22 Desember 2026."
         }
       ],
       "referensi": [
@@ -3087,6 +3120,10 @@
         {
           "title": "Ringkasan statistik (JSON)",
           "url": "../bab-10/subbab-10-8/case-data/data/Ringkasan.json"
+        },
+        {
+          "title": "Hasil di Google Earth Engine (PNG)",
+          "url": "../bab-10/subbab-10-8/case-data/GEE-Hasil.png"
         }
       ],
       "data": [
@@ -3130,9 +3167,9 @@
           "note": "Memerlukan proyek QGIS penulis yang tidak disertakan."
         },
         {
-          "title": "Skrip pembanding Google Earth Engine",
+          "title": "Pemeriksaan silang (Google Earth Engine)",
           "url": "../bab-10/subbab-10-8/case-data/kode/GEE-Labuan-Bajo.js",
-          "note": "Belum dijalankan. Angka studi kasus berasal dari skrip Python."
+          "note": "Dijalankan di Code Editor pada 22 Desember 2026."
         }
       ],
       "referensi": [
@@ -4027,13 +4064,33 @@
     "bab-13/subbab-13-8": {
       "hasil": [
         {
+          "title": "Peta penapisan bahaya banjir (PNG)",
+          "url": "../bab-13/subbab-13-8/case-data/Layout.png"
+        },
+        {
+          "title": "Peta penapisan bahaya banjir (PDF)",
+          "url": "../bab-13/subbab-13-8/case-data/Layout.pdf"
+        },
+        {
           "title": "Jumlah titik per kategori (CSV)",
           "url": "../bab-13/subbab-13-8/case-data/Ringkasan.csv"
         }
       ],
       "data": [
         {
-          "title": "Sumber data dan alasan pembatasan",
+          "title": "Daftar 92 daya tarik wisata (CSV)",
+          "url": "../bab-13/subbab-13-8/case-data/data/Daftar-Titik-DTW.csv"
+        },
+        {
+          "title": "Titik daya tarik wisata (GeoJSON)",
+          "url": "../bab-13/subbab-13-8/case-data/data/Titik-DTW.geojson"
+        },
+        {
+          "title": "Batas kabupaten BIG (GeoJSON)",
+          "url": "../bab-13/subbab-13-8/case-data/data/Batas-Wilayah.geojson"
+        },
+        {
+          "title": "Metode, sumber, dan lisensi",
           "url": "../bab-13/subbab-13-8/case-data/README.md"
         },
         {
@@ -4045,7 +4102,12 @@
           "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/"
         }
       ],
-      "kode": [],
+      "kode": [
+        {
+          "title": "Pemeriksaan batas dan ringkasan (Python)",
+          "url": "../bab-13/subbab-13-8/case-data/kode/ringkasan.py"
+        }
+      ],
       "referensi": [
         {
           "title": "Abe, M., & Adriaens, P. (2025). Assessment of corporate financial flood risks due to property damage and business interruption loss. International Journal of Disaster Risk Science, 16, 464–480.",

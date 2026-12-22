@@ -15,12 +15,31 @@ Nilai pada radius 1,5 km dari titik Pulau Lusi:
 
 Batasan: Selisih dua median tidak sama dengan median selisih per piksel. Dua tanggal pengamatan juga tidak cukup untuk membuktikan perubahan permanen.
 
+## Pemeriksaan silang di Google Earth Engine
+
+Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Pada seluruh cakupan hasilnya hampir sama. Pada radius 1,5 km, median berbeda sampai 0,035, tetapi arah perubahannya tetap sama. Earth Engine memakai piksel valid yang lebih sedikit di radius ini (14.738 berbanding 15.055), dan ini kemungkinan ikut menyebabkan selisihnya.
+
+Hasil Python dan Google Earth Engine:
+
+| Ukuran | Python | Earth Engine |
+| --- | --- | --- |
+| Seluruh cakupan: piksel valid | 266.533 | 265.158 |
+| Seluruh cakupan: median selisih NDVI | +0,015 | +0,015 |
+| Seluruh cakupan: median selisih MNDWI | +0,058 | +0,058 |
+| Radius 1,5 km: median NDVI 2020 | −0,004 | 0,027 |
+| Radius 1,5 km: median NDVI 2025 | 0,318 | 0,353 |
+| Radius 1,5 km: median selisih NDVI | +0,130 | +0,118 |
+| Radius 1,5 km: median MNDWI 2020 | 0,277 | 0,261 |
+| Radius 1,5 km: median MNDWI 2025 | 0,098 | 0,068 |
+| Radius 1,5 km: median selisih MNDWI | +0,008 | +0,007 |
+
 ## Hasil dan visualisasi
 
-- [Peta perubahan indeks (PNG)](case-data/Pulau-Lusi-Layout.png)
-- [Peta perubahan indeks (PDF)](case-data/Pulau-Lusi-Layout.pdf)
+- [Peta NDVI dan MNDWI 2020 dan 2025 (PNG)](case-data/Pulau-Lusi-Layout.png)
+- [Peta NDVI dan MNDWI 2020 dan 2025 (PDF)](case-data/Pulau-Lusi-Layout.pdf)
 - [Ringkasan statistik (CSV)](case-data/hasil/Ringkasan.csv)
 - [Ringkasan statistik dan mutu data (JSON)](case-data/data/Ringkasan.json)
+- [Hasil di Google Earth Engine (PNG)](case-data/GEE-Hasil.png)
 
 ## Data dan metadata
 
@@ -35,7 +54,7 @@ Batasan: Selisih dua median tidak sama dengan median selisih per piksel. Dua tan
 - [Pengambilan data (Python)](case-data/kode/acquire.py)
 - [Perhitungan indeks dan selisih (Python)](case-data/kode/process.py)
 - [Pemeriksaan hasil (Python)](case-data/kode/verify.py). Memerlukan proyek QGIS penulis yang tidak disertakan.
-- [Skrip pembanding Google Earth Engine](case-data/kode/GEE-Pulau-Lusi.js). Belum dijalankan. Angka studi kasus berasal dari skrip Python.
+- [Pemeriksaan silang (Google Earth Engine)](case-data/kode/GEE-Pulau-Lusi.js). Dijalankan di Code Editor pada 22 Desember 2026.
 
 ## Referensi ilmiah
 

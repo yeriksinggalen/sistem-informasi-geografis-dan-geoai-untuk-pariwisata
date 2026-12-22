@@ -19,6 +19,7 @@ Inset: Natural Earth 1:110m Admin 0 Countries, public domain (https://www.natura
 - `data/NDVI-change-class.tif`: kelas 1 menurun, 2 di dalam ambang, 3 meningkat, dan 0 tanpa data.
 - `data/selected-2020.json` dan `data/selected-2025.json`: metadata kedua citra.
 - `kode/`: `stac_search.py`, `acquire.py`, lalu `process.py`, dijalankan menurut urutan ini. `verify.py` memerlukan proyek QGIS penulis yang tidak disertakan; skrip itu dilampirkan untuk menunjukkan pemeriksaan yang dilakukan.
-- `kode/GEE-Labuan-Bajo.js`: skrip pembanding untuk Google Earth Engine yang **belum dijalankan**. Semua angka di sini berasal dari skrip Python.
+- `kode/GEE-Labuan-Bajo.js`: pemeriksaan silang di Google Earth Engine, dijalankan 22 Desember 2026. Tempel isinya di Code Editor, lalu klik Run.
+- `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Tahap pengambilan data memerlukan internet. Skrip memerlukan GDAL dan NumPy.

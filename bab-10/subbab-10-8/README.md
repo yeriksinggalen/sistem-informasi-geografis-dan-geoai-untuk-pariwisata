@@ -16,6 +16,22 @@ Kelas perubahan NDVI dengan ambang ±0,10:
 
 Batasan: Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan perubahan permanen dan tidak menjelaskan penyebabnya.
 
+## Pemeriksaan silang di Google Earth Engine
+
+Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Bagian setiap kelas perubahan berbeda kurang dari 0,1 poin persentase.
+
+Hasil Python dan Google Earth Engine:
+
+| Ukuran | Python | Earth Engine |
+| --- | --- | --- |
+| Piksel daratan bersama | 365.220 | 366.460 |
+| Median NDVI 2020 | 0,434 | 0,435 |
+| Median NDVI 2025 | 0,516 | 0,516 |
+| Median selisih NDVI | +0,0513 | +0,0511 |
+| Menurun | 10,41% | 10,44% |
+| Di dalam ambang | 55,71% | 55,73% |
+| Meningkat | 33,88% | 33,83% |
+
 ## Hasil dan visualisasi
 
 - [Peta perubahan NDVI (PNG)](case-data/Labuan-Bajo-NDVI.png)
@@ -23,6 +39,7 @@ Batasan: Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan p
 - [Peta komposit warna alami (PNG)](case-data/Labuan-Bajo-RGB.png)
 - [Ringkasan statistik (CSV)](case-data/Ringkasan.csv)
 - [Ringkasan statistik (JSON)](case-data/data/Ringkasan.json)
+- [Hasil di Google Earth Engine (PNG)](case-data/GEE-Hasil.png)
 
 ## Data dan metadata
 
@@ -38,7 +55,7 @@ Batasan: Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan p
 - [Pengambilan data (Python)](case-data/kode/acquire.py)
 - [Perhitungan perubahan (Python)](case-data/kode/process.py)
 - [Pemeriksaan hasil (Python)](case-data/kode/verify.py). Memerlukan proyek QGIS penulis yang tidak disertakan.
-- [Skrip pembanding Google Earth Engine](case-data/kode/GEE-Labuan-Bajo.js). Belum dijalankan. Angka studi kasus berasal dari skrip Python.
+- [Pemeriksaan silang (Google Earth Engine)](case-data/kode/GEE-Labuan-Bajo.js). Dijalankan di Code Editor pada 22 Desember 2026.
 
 ## Referensi ilmiah
 

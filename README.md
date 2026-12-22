@@ -6,8 +6,8 @@ Repositori pendamping buku referensi Dr. Yerik Afrianto Singgalen, M.Si., M.Kom.
 Repositori ini memuat hasil, data olahan, metadata, dan kode untuk 15 studi kasus, serta daftar referensi untuk 106 subbab. Setiap studi kasus memiliki README yang mencatat sumber data, lisensi, metode, batasan, dan cara mengulang analisis.
 
 Beberapa hal perlu diperhatikan:
-- Studi kasus 3.8 dan 13.8 hanya memuat jumlah hasil olahan, karena hak penyebaran ulang data titik SISParnas belum dipastikan.
-- Skrip Google Earth Engine pada 4.8, 7.8, dan 10.8 adalah pembanding yang belum dijalankan. Angka studi kasus berasal dari skrip Python.
+- Titik daya tarik wisata pada 3.8 dan 13.8 berasal dari SISParnas, Kementerian Pariwisata, dan batas wilayahnya dari BIG. Cantumkan sumber tersebut jika memakainya.
+- Studi kasus 4.8, 7.8, dan 10.8 dihitung dengan Python, lalu diperiksa silang di Google Earth Engine. Perbandingan hasilnya ada di halaman masing-masing.
 - Semua hasil bersifat eksploratif untuk pembelajaran dan belum divalidasi di lapangan.
 
 ## Struktur buku

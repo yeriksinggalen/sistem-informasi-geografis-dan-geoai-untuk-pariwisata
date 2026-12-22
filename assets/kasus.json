@@ -78,9 +78,15 @@
     "batasan": "Koordinat bersifat indikatif dan berasal dari sumber daring, bukan survei lapangan. Nilai raster menggambarkan permukaan termasuk bangunan dan pohon, bukan tinggi tanah."
   },
   "3.8": {
-    "status": "Ringkasan hasil tersedia",
+    "status": "Hasil, data, dan kode tersedia",
     "intro": "Sebanyak 111 rekaman daya tarik wisata dari SISParnas ditapis dengan batas wilayah resmi Badan Informasi Geospasial. Hasilnya, 92 rekaman jatuh di dalam batas kedua kabupaten dan 19 rekaman di luarnya.",
-    "gambar": [],
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta 92 daya tarik wisata di Kabupaten Pangandaran dan Ciamis",
+        "keterangan": "Sebaran 92 daya tarik wisata yang berada di dalam batas kabupaten. Sumber: SISParnas, Kementerian Pariwisata; batas wilayah BIG."
+      }
+    ],
     "tabel": {
       "judul": "Hasil penapisan rekaman",
       "kolom": [
@@ -106,8 +112,7 @@
         ]
       ]
     },
-    "batasan": "Berada di dalam batas tidak membuktikan bahwa posisi titik akurat.",
-    "tertutup": "Hak untuk menyebarkan ulang data titik SISParnas belum dipastikan. Karena itu, halaman ini hanya memuat jumlah hasil olahan. Peta titik, koordinat, dan skrip yang membacanya tidak disertakan. Data asli dapat dilihat langsung di situs penyedianya."
+    "batasan": "Berada di dalam batas tidak membuktikan bahwa posisi titik akurat."
   },
   "4.8": {
     "status": "Hasil, data, dan kode tersedia",
@@ -144,7 +149,45 @@
         ]
       ]
     },
-    "batasan": "Hasil berasal dari satu tanggal pengamatan, sehingga tidak menunjukkan tren dan belum diperiksa di lapangan."
+    "batasan": "Hasil berasal dari satu tanggal pengamatan, sehingga tidak menunjukkan tren dan belum diperiksa di lapangan.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada produk citra dan grid yang sama. Kedua hasil hampir sama; jumlah piksel valid berbeda 0,14%.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Piksel seluruhnya",
+            "1.757.120",
+            "1.757.120"
+          ],
+          [
+            "Piksel valid",
+            "1.750.962",
+            "1.753.391"
+          ],
+          [
+            "Median NDVI daratan",
+            "0,7725",
+            "0,7725"
+          ],
+          [
+            "Median NDVI perairan",
+            "−0,0162",
+            "−0,0161"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan NDVI Danau Toba dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
   },
   "5.8": {
     "status": "Hasil, data, dan kode tersedia",
@@ -232,8 +275,8 @@
     "gambar": [
       {
         "berkas": "Pulau-Lusi-Layout.png",
-        "alt": "Peta selisih NDVI dan MNDWI di sekitar Pulau Lusi antara 2020 dan 2025",
-        "keterangan": "Selisih NDVI dan MNDWI di sekitar Pulau Lusi, 2025 dikurangi 2020."
+        "alt": "Peta NDVI dan MNDWI di sekitar Pulau Lusi tahun 2020 dan 2025",
+        "keterangan": "NDVI dan MNDWI di sekitar Pulau Lusi, 17 September 2020 dan 23 September 2025."
       }
     ],
     "tabel": {
@@ -259,7 +302,70 @@
         ]
       ]
     },
-    "batasan": "Selisih dua median tidak sama dengan median selisih per piksel. Dua tanggal pengamatan juga tidak cukup untuk membuktikan perubahan permanen."
+    "batasan": "Selisih dua median tidak sama dengan median selisih per piksel. Dua tanggal pengamatan juga tidak cukup untuk membuktikan perubahan permanen.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Pada seluruh cakupan hasilnya hampir sama. Pada radius 1,5 km, median berbeda sampai 0,035, tetapi arah perubahannya tetap sama. Earth Engine memakai piksel valid yang lebih sedikit di radius ini (14.738 berbanding 15.055), dan ini kemungkinan ikut menyebabkan selisihnya.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Seluruh cakupan: piksel valid",
+            "266.533",
+            "265.158"
+          ],
+          [
+            "Seluruh cakupan: median selisih NDVI",
+            "+0,015",
+            "+0,015"
+          ],
+          [
+            "Seluruh cakupan: median selisih MNDWI",
+            "+0,058",
+            "+0,058"
+          ],
+          [
+            "Radius 1,5 km: median NDVI 2020",
+            "−0,004",
+            "0,027"
+          ],
+          [
+            "Radius 1,5 km: median NDVI 2025",
+            "0,318",
+            "0,353"
+          ],
+          [
+            "Radius 1,5 km: median selisih NDVI",
+            "+0,130",
+            "+0,118"
+          ],
+          [
+            "Radius 1,5 km: median MNDWI 2020",
+            "0,277",
+            "0,261"
+          ],
+          [
+            "Radius 1,5 km: median MNDWI 2025",
+            "0,098",
+            "0,068"
+          ],
+          [
+            "Radius 1,5 km: median selisih MNDWI",
+            "+0,008",
+            "+0,007"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan selisih NDVI Pulau Lusi dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
   },
   "8.8": {
     "status": "Hasil, data, dan kode tersedia",
@@ -358,12 +464,12 @@
       {
         "berkas": "Labuan-Bajo-NDVI.png",
         "alt": "Peta perubahan NDVI di Labuan Bajo antara 2020 dan 2025",
-        "keterangan": "Perubahan NDVI di Labuan Bajo, 2025 dikurangi 2020."
+        "keterangan": "NDVI Labuan Bajo pada kedua tanggal pengamatan dan selisihnya, 2025 dikurangi 2020."
       },
       {
         "berkas": "Labuan-Bajo-RGB.png",
         "alt": "Komposit warna alami Labuan Bajo tahun 2020 dan 2025",
-        "keterangan": "Komposit warna alami dari kedua tanggal pengamatan."
+        "keterangan": "Komposit warna alami dari kedua tanggal pengamatan dan kelas selisih NDVI."
       }
     ],
     "tabel": {
@@ -391,7 +497,60 @@
         ]
       ]
     },
-    "batasan": "Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan perubahan permanen dan tidak menjelaskan penyebabnya."
+    "batasan": "Ambang bersifat eksploratif. Dua tanggal pengamatan tidak membuktikan perubahan permanen dan tidak menjelaskan penyebabnya.",
+    "gee": {
+      "teks": "Perhitungan yang sama dijalankan di Google Earth Engine pada kedua produk citra yang sama. Bagian setiap kelas perubahan berbeda kurang dari 0,1 poin persentase.",
+      "tabel": {
+        "judul": "Hasil Python dan Google Earth Engine",
+        "kolom": [
+          "Ukuran",
+          "Python",
+          "Earth Engine"
+        ],
+        "baris": [
+          [
+            "Piksel daratan bersama",
+            "365.220",
+            "366.460"
+          ],
+          [
+            "Median NDVI 2020",
+            "0,434",
+            "0,435"
+          ],
+          [
+            "Median NDVI 2025",
+            "0,516",
+            "0,516"
+          ],
+          [
+            "Median selisih NDVI",
+            "+0,0513",
+            "+0,0511"
+          ],
+          [
+            "Menurun",
+            "10,41%",
+            "10,44%"
+          ],
+          [
+            "Di dalam ambang",
+            "55,71%",
+            "55,73%"
+          ],
+          [
+            "Meningkat",
+            "33,88%",
+            "33,83%"
+          ]
+        ]
+      },
+      "gambar": {
+        "berkas": "GEE-Hasil.png",
+        "alt": "Tangkapan layar Google Earth Engine dengan kelas perubahan NDVI Labuan Bajo dan angka hasil di Console",
+        "keterangan": "Hasil skrip Earth Engine di Code Editor, 22 Desember 2026: skrip, keluaran Console, dan peta."
+      }
+    }
   },
   "11.8": {
     "status": "Hasil, data, dan kode tersedia",
@@ -467,9 +626,15 @@
     "batasan": "Luas dihitung pada jendela kajian, bukan luas resmi taman nasional. Data satu tahun ini tidak menunjukkan tren atau daya dukung wisata."
   },
   "13.8": {
-    "status": "Ringkasan hasil tersedia",
+    "status": "Hasil, data, dan kode tersedia",
     "intro": "Sebanyak 92 daya tarik wisata di Pangandaran dan Ciamis ditapis dengan peta bahaya banjir sungai JRC untuk periode ulang 100 tahun.",
-    "gambar": [],
+    "gambar": [
+      {
+        "berkas": "Layout.png",
+        "alt": "Peta 92 daya tarik wisata di Pangandaran dan Ciamis menurut kategori bahaya banjir sungai",
+        "keterangan": "Penapisan 92 daya tarik wisata dengan peta bahaya banjir sungai periode ulang 100 tahun. Sumber: SISParnas, Kementerian Pariwisata; BIG; JRC/CEMS GloFAS."
+      }
+    ],
     "tabel": {
       "judul": "Hasil penapisan pada 92 titik",
       "kolom": [
@@ -495,8 +660,7 @@
         ]
       ]
     },
-    "batasan": "Tanpa nilai model tidak berarti aman. Peta ini adalah model skala global, bukan catatan kejadian banjir, dan tidak memuat bahaya lain seperti tsunami atau longsor.",
-    "tertutup": "Hak untuk menyebarkan ulang data titik SISParnas belum dipastikan. Karena itu, halaman ini hanya memuat jumlah hasil olahan. Peta titik, koordinat, dan skrip yang membacanya tidak disertakan. Data asli dapat dilihat langsung di situs penyedianya."
+    "batasan": "Tanpa nilai model tidak berarti aman. Peta ini adalah model skala global, bukan catatan kejadian banjir, dan tidak memuat bahaya lain seperti tsunami atau longsor."
   },
   "14.8": {
     "status": "Dashboard tersedia",

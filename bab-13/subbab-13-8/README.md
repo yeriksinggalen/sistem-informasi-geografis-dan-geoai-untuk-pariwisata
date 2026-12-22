@@ -17,17 +17,24 @@ Hasil penapisan pada 92 titik:
 
 Batasan: Tanpa nilai model tidak berarti aman. Peta ini adalah model skala global, bukan catatan kejadian banjir, dan tidak memuat bahaya lain seperti tsunami atau longsor.
 
-Hak untuk menyebarkan ulang data titik SISParnas belum dipastikan. Karena itu, halaman ini hanya memuat jumlah hasil olahan. Peta titik, koordinat, dan skrip yang membacanya tidak disertakan. Data asli dapat dilihat langsung di situs penyedianya.
-
 ## Hasil dan visualisasi
 
+- [Peta penapisan bahaya banjir (PNG)](case-data/Layout.png)
+- [Peta penapisan bahaya banjir (PDF)](case-data/Layout.pdf)
 - [Jumlah titik per kategori (CSV)](case-data/Ringkasan.csv)
 
 ## Data dan metadata
 
-- [Sumber data dan alasan pembatasan](case-data/README.md)
+- [Daftar 92 daya tarik wisata (CSV)](case-data/data/Daftar-Titik-DTW.csv)
+- [Titik daya tarik wisata (GeoJSON)](case-data/data/Titik-DTW.geojson)
+- [Batas kabupaten BIG (GeoJSON)](case-data/data/Batas-Wilayah.geojson)
+- [Metode, sumber, dan lisensi](case-data/README.md)
 - [SISParnas, Kementerian Pariwisata](https://sisparnas.kemenpar.go.id/datapanel?scope=dtw)
 - [Peta bahaya banjir sungai global, JRC](https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/CEMS-GLOFAS/flood_hazard/)
+
+## Kode
+
+- [Pemeriksaan batas dan ringkasan (Python)](case-data/kode/ringkasan.py)
 
 ## Referensi ilmiah
 

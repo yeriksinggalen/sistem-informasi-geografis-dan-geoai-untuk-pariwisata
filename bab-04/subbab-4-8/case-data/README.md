@@ -20,6 +20,7 @@ Dari 1.757.120 piksel ROI, 1.750.962 valid (99,65%). Median NDVI darat (kelas SC
 - `data/NDVI.tif`: NDVI 10 m, EPSG:32647, nilai kosong −9999.
 - `data/selected-scene.json` dan `data/scene-selection.json`: metadata citra dan hasil pemilihannya.
 - `kode/select_scene.py`, `kode/acquire.py`, `kode/process.py`: pemilihan citra, pengambilan saluran, dan perhitungan NDVI.
-- `kode/GEE-Danau-Toba.js`: skrip pembanding untuk Google Earth Engine yang **belum dijalankan**. Semua angka di sini berasal dari skrip Python.
+- `kode/GEE-Danau-Toba.js`: pemeriksaan silang di Google Earth Engine, dijalankan 22 Desember 2026. Tempel isinya di Code Editor, lalu klik Run.
+- `GEE-Hasil.png`: tangkapan layar hasilnya. Angka utama studi kasus tetap berasal dari skrip Python.
 
 Skrip membaca dan menulis berkas di foldernya sendiri. Karena itu, salin isi `kode/` dan `data/` ke satu folder kerja yang baru sebelum menjalankannya. Saluran asli diunduh kembali dari alamat di `selected-scene.json`. Skrip memerlukan GDAL dan NumPy.
