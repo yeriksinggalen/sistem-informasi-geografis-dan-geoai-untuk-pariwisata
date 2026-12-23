@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Daya dukung menghubungkan jumlah kunjungan dengan kemampuan kawasan. Subbab ini membahas daya dukung fisik, ekologis, dan sosial, serta alasan angka tunggal tidak cukup sebagai dasar pembatasan kunjungan.
+Daya dukung menggambarkan batas penggunaan yang masih dapat diterima menurut ruang, lingkungan, masyarakat, dan kemampuan pengelola. Subbab ini membahas faktor koreksi, kesiapan sosial, kondisi bahaya, serta alasan satu angka tahunan belum memadai.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

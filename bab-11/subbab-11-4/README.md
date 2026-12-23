@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-Aksesibilitas menilai kemudahan mencapai tujuan, bukan sekadar jaraknya. Subbab ini membahas ukuran akses pejalan kaki dan angkutan umum, termasuk mutu jalur, waktu tunggu, dan kebutuhan pengguna yang berbeda.
+Jaringan yang terhubung belum tentu mudah digunakan oleh setiap orang. Subbab ini membahas akses menurut moda dan waktu keberangkatan, wilayah layanan angkutan umum, hambatan pada ruas, serta penilaian menurut kelompok pengguna.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 

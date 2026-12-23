@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Deret waktu dapat dipakai untuk menggambarkan perubahan lingkungan dan menyusun perkiraan. Subbab ini membahas pilihan model, titik perubahan, serta peran variabel pendukung seperti iklim dan pemanfaatan lahan.
+Pemantauan lingkungan memadukan pengamatan jangka panjang dan pengetahuan lapangan. Subbab ini membahas perubahan hutan dan pulau wisata, pembacaan arah tren bersama kekuatannya, serta kehati-hatian dalam mengaitkan peristiwa dengan perubahan lahan.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 

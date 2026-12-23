@@ -2,7 +2,7 @@
 
 Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
-Sensor optik bergantung pada cahaya matahari, radar memancarkan gelombangnya sendiri, dan model elevasi menggambarkan ketinggian. Subbab ini membandingkan cara kerja, kelebihan, dan keterbatasan ketiganya di wilayah tropis.
+Setiap sensor merekam bagian yang berbeda dari permukaan bumi dan memiliki bagian yang luput. Subbab ini membandingkan sensor optik, radar yang berguna di kawasan berawan, dan model elevasi digital sebagai dasar menghitung lereng serta arah aliran air.
 
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 

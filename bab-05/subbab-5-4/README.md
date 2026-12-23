@@ -2,7 +2,7 @@
 
 Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
-Overlay menumpangkan beberapa lapisan untuk menemukan lokasi yang memenuhi syarat tertentu. Subbab ini membahas operasi overlay, penyusunan kriteria, dan perbedaan antara kesesuaian hasil analisis dan kelayakan menurut ketentuan tata ruang.
+Overlay menggabungkan beberapa lapisan untuk menilai kesesuaian lokasi. Subbab ini membahas pemisahan syarat mutlak dari pertimbangan yang dapat saling mengimbangi, penyusunan kriteria menurut kegiatan, serta pemeriksaan status lahan.
 
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 

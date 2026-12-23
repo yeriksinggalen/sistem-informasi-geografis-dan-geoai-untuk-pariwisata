@@ -2,7 +2,7 @@
 
 Bab 02: Model Data Geospasial dan Kartografi Digital
 
-Tata letak mengatur hubungan antara muka peta, judul, legenda, skala, dan sumber data. Subbab ini membahas prinsip penyusunan peta agar pesan utama terbaca lebih dahulu dan informasi pendukung mudah ditemukan.
+Tata letak menyatukan simbol, label, legenda, dan orientasi agar peta mudah dibaca. Subbab ini membahas pilihan tersebut pada peta wisata, penggunaan ikon, serta pengujian peta kepada calon pembaca sebelum dicetak.
 
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 

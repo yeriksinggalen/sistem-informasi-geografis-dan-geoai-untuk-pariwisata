@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Kepadatan wisatawan tidak merata menurut tempat dan waktu. Subbab ini membahas sumber data kepadatan, pengenalan titik penumpukan, dan perbedaan antara kepadatan terukur dan overtourism yang dirasakan masyarakat.
+Tekanan terhadap destinasi berasal dari jumlah pengunjung serta cara warga merasakannya. Subbab ini membahas pemantauan kunjungan, pandangan warga, persaingan antara tempat tinggal dan wisata, serta akibat pengalihan pengunjung.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

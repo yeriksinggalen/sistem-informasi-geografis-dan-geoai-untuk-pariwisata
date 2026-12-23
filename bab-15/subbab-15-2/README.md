@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Data lokasi dapat mengungkap kebiasaan seseorang meskipun namanya dihapus. Subbab ini membahas persetujuan, penyamaran, agregasi, dan pembatasan akses dalam penggunaan data pergerakan wisatawan.
+Data lokasi menyangkut manusia dan dapat mengenali seseorang meskipun namanya dihapus. Subbab ini membahas pemilihan data yang diperlukan, persetujuan, penyamaran, kerincian lokasi, serta penghapusan data yang tidak lagi digunakan.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

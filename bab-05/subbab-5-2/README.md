@@ -2,7 +2,7 @@
 
 Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
-Query spasial memilih objek berdasarkan letaknya, sedangkan spatial join menggabungkan atribut berdasarkan hubungan keruangan. Subbab ini membahas keduanya, termasuk akibat pemilihan predikat dan perbedaan sistem koordinat.
+Kueri spasial menemukan objek menurut letaknya, sedangkan spatial join melengkapi keterangan objek berdasarkan hubungan keruangan. Subbab ini membahas keduanya, pengaruh aturan seperti within dan intersects, serta kueri yang menggabungkan ruang dan teks.
 
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 

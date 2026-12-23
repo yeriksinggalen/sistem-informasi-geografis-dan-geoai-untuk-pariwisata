@@ -2,7 +2,7 @@
 
 Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-Evakuasi bergantung pada rute, waktu, dan informasi yang sampai kepada wisatawan. Subbab ini membahas pemodelan jalur evakuasi, kapasitas titik kumpul, ambang peringatan, dan penyampaian peringatan dini.
+Evakuasi yang baik menghubungkan peringatan, waktu, dan rute yang benar-benar dapat digunakan. Subbab ini membahas waktu tempuh melalui jaringan jalan, hambatan saat kejadian, kapasitas tempat aman, serta penetapan ambang peringatan.
 
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 

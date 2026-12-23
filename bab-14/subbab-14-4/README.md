@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-Google Earth Engine mengolah koleksi citra besar di server. Subbab ini membahas penyaringan koleksi, reduksi, ekspor hasil, serta pencatatan versi data agar hasil dapat dibandingkan dengan pengolahan lokal.
+Google Earth Engine membantu ketika citra yang diolah terlalu banyak bagi komputer sendiri. Subbab ini membahas penetapan wilayah, periode, dan sensor, pengamatan jangka panjang, pemeriksaan akurasi per kelas, serta penyimpanan hasil sebagai GeoTIFF atau tabel.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

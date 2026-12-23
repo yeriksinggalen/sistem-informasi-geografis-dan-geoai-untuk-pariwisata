@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Data deret waktu spasial mencatat keadaan di banyak lokasi pada banyak waktu. Subbab ini membahas strukturnya, selang pengamatan, data yang hilang, dan ketergantungan antarwaktu maupun antarlokasi.
+Data multitemporal merekam lokasi yang sama secara berulang. Subbab ini membahas keselarasan pengamatan, penandaan data yang hilang, penyusunan kubus spasial-temporal, serta penggabungan sumber dengan ketelitian ruang dan waktu berbeda.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 

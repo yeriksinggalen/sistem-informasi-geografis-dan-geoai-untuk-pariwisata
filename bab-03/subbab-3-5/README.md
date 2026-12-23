@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-OpenStreetMap dan pemetaan partisipatif membuka akses data yang rinci, tetapi kelengkapannya berbeda antarwilayah. Subbab ini membahas cara memanfaatkan, menilai mutu, dan mencantumkan atribusi data yang dibuat bersama.
+OpenStreetMap tumbuh mengikuti kegiatan penyumbangnya sehingga kelengkapannya tidak merata. Subbab ini membahas pemeriksaan data partisipatif, pencantuman atribusi dan tanggal pengambilan, serta keterlibatan warga dalam melengkapi peta.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

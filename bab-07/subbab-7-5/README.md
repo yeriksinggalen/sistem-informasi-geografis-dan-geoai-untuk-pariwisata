@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-Suhu permukaan lahan diturunkan dari saluran termal dan berbeda dari suhu udara. Subbab ini membahas tahap perhitungan LST, peran emisivitas, serta hubungannya dengan tutupan lahan dan kenyamanan destinasi.
+Kanal termal mengukur suhu permukaan, yang berbeda dari suhu udara. Subbab ini membahas koreksi atmosfer dan emisivitas, pengaruh susunan ruang, perubahan jangka panjang, serta penggunaan peta suhu untuk memilih lokasi pengukuran di destinasi.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

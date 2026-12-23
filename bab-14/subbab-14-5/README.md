@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-Python menyediakan pustaka untuk membaca, mengolah, dan memodelkan data geospasial. Subbab ini membahas pembagian peran pustaka vektor, raster, dan pembelajaran mesin, serta pengelolaan lingkungan kerja.
+Python menyediakan cara yang luwes untuk mengolah berbagai jenis data geospasial. Subbab ini membahas GeoPandas untuk vektor, Rasterio untuk raster, analisis jaringan jalan, serta pencatatan versi pustaka dan pengujian skrip dengan contoh kecil.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

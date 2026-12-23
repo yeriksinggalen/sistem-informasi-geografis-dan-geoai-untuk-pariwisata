@@ -2,7 +2,7 @@
 
 Bab 08: Machine Learning untuk Analisis Geospasial
 
-Data yang berdekatan saling mirip, sehingga pembagian acak dapat membuat akurasi tampak terlalu tinggi. Subbab ini membahas kebocoran spasial, validasi berbasis blok, dan pemilihan ukuran evaluasi yang sesuai.
+Model perlu diuji pada tempat yang tidak ikut memberi petunjuk selama pelatihan. Subbab ini membahas pembagian data per blok atau lokasi, kebocoran informasi sebelum pelatihan, serta pemeriksaan peta sebagai pelengkap metrik.
 
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 

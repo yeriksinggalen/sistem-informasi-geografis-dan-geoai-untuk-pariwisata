@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-Segmentasi memberi label pada setiap piksel. Subbab ini membahas arsitektur U-Net, penyusunan masker latih, dan ukuran tumpang tindih untuk memetakan bangunan, jalan, atau tutupan lahan secara rinci.
+Segmentasi memberi label pada setiap piksel sehingga bentuk objek dapat diukur. Subbab ini membahas jalur penyandian dan pemulihan pada U-Net, versi yang lebih ringan atau pralatih, serta penerapannya untuk jalan, genangan, dan tajuk pohon.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

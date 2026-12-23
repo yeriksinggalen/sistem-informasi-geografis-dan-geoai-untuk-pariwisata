@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-Pengukuran lapangan memberikan posisi dan keterangan yang tidak tersedia pada peta dasar. Subbab ini membahas GPS dan GNSS, prosedur survei, penandaan lokasi pada foto, serta sumber galat posisi yang perlu dicatat.
+Data yang belum tersedia pada lembaga resmi perlu dikumpulkan melalui survei. Subbab ini membahas ketelitian GPS dan GNSS, tahapan survei lapangan, pencatatan luring, serta perbedaan makna antara titik survei dan geotag media sosial.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

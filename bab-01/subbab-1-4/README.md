@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-SIG bekerja melalui data, perangkat lunak, perangkat keras, metode, dan manusia. Subbab ini menjelaskan peran tiap komponen, susunan arsitekturnya, dan fungsi utamanya: memasukkan, mengelola, menganalisis, serta menyajikan data geospasial.
+GIS memerlukan data, basis data spasial, perangkat keras, perangkat lunak, dan pengguna. Subbab ini membahas identitas objek, penyimpanan geometri dan atribut, analisis, serta kemampuan pengguna menafsirkan informasi sebagai satu susunan kerja.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

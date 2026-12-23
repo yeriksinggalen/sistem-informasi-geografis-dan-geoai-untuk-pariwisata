@@ -2,7 +2,7 @@
 
 Bab 08: Machine Learning untuk Analisis Geospasial
 
-Clustering mengelompokkan data tanpa label. Subbab ini membandingkan K-Means yang membagi data ke sejumlah kelompok dengan DBSCAN yang mengenali kepadatan dan pencilan, serta pengaruh parameter terhadap hasilnya.
+Pengelompokan mencari kemiripan data tanpa label awal. Subbab ini membandingkan K-Means dan DBSCAN, penentuan jumlah kelompok, kecocokan algoritma dengan bentuk sebaran, serta penamaan kelompok yang tetap menjadi keputusan peneliti.
 
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 

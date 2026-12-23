@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-Lintasan wisatawan dapat dibaca dari GPS, telepon seluler, atau media sosial. Subbab ini membahas jenis data lintasan, pengolahannya menjadi pola kunjungan, serta bias dan privasi yang menyertainya.
+Data mobilitas dapat berasal dari survei, jejak digital, sinyal telepon, atau sensor. Subbab ini membahas isi dan ketelitian setiap sumber, pengolahan data yang telah dianonimkan, serta pemberitahuan kepada pengunjung tentang sensor.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 

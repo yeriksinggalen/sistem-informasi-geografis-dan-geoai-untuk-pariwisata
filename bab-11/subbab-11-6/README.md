@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-Isochrone menunjukkan daerah yang dapat dicapai dalam waktu tertentu. Subbab ini membahas penyusunannya dari jaringan, pengaruh moda dan waktu perjalanan, serta pemakaiannya untuk menilai jangkauan layanan.
+Isochrone menunjukkan seluruh tempat yang mungkin dicapai dalam waktu tertentu. Subbab ini membahas hubungannya dengan jumlah pengguna dan kapasitas layanan, pengaruh jam pelayanan, serta jadwal setiap orang.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 

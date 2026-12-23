@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-Geografi menyediakan cara pandang keruangan, pariwisata menyediakan persoalan, dan kecerdasan artifisial menyediakan metode pengolahan data. Subbab ini membahas titik temu ketiganya beserta batas penerapannya pada destinasi.
+Geografi membantu menentukan lokasi yang relevan bagi pertanyaan pariwisata, sedangkan model mempelajari pola dari data. Subbab ini membahas pembacaan jejak digital wisatawan, skala perjalanan, dan rekomendasi yang mengikuti tahap perjalanan.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

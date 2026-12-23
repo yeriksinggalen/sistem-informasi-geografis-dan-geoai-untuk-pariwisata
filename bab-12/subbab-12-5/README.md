@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Pertumbuhan wisata dapat mengubah lahan pertanian, pesisir, dan hutan. Subbab ini membahas pengukuran perubahan tutupan lahan, hubungannya dengan tekanan pembangunan, dan kehati-hatian dalam menyimpulkan sebab.
+Perubahan lahan di sekitar destinasi sering berkaitan dengan pembangunan. Subbab ini membahas riwayat lahan, skenario masa depan, pembandingan dengan rencana ruang, serta kehati-hatian dalam menetapkan wisata sebagai penyebab.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

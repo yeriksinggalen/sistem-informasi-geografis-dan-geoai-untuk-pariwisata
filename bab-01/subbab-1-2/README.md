@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-Ruang, lokasi, wilayah, dan destinasi adalah istilah dasar yang menentukan cara data pariwisata dipetakan. Subbab ini membedakan destinasi sebagai wilayah administratif dari destinasi sebagai ruang aktivitas wisatawan, lalu menunjukkan akibat pilihan itu pada satuan analisis.
+Ruang, lokasi, wilayah, dan destinasi menentukan cara suatu tempat direkam dalam GIS. Subbab ini membedakan destinasi menurut batas administratif dari destinasi fungsional yang terbentuk oleh pola perjalanan, lalu membahas akibat pilihan batas bagi kebijakan.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

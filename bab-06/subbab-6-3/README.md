@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Pola titik dibandingkan dengan pola acak untuk mengetahui apakah pengelompokan terjadi secara nyata. Subbab ini membahas analisis tetangga terdekat, fungsi jarak, serta pengaruh batas wilayah terhadap hasil.
+Analisis tetangga terdekat membandingkan jarak rata-rata antartitik dengan jarak yang diharapkan pada sebaran acak. Subbab ini membahas cara membaca rasionya, perlunya ukuran pembanding, pengaruh batas wilayah, serta urutan terbentuknya titik.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

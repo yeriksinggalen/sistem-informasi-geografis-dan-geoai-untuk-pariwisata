@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-NDBI menonjolkan permukaan terbangun melalui saluran inframerah gelombang pendek dan inframerah dekat. Subbab ini membahas perhitungannya, kemiripan respons tanah terbuka, serta perlunya data pendukung.
+NDBI memakai kanal inframerah gelombang pendek dan inframerah dekat untuk menunjukkan kecenderungan permukaan terbangun. Subbab ini membahas kemiripannya dengan tanah terbuka, perlunya data referensi, serta kaitannya dengan suhu dan ruang hijau.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

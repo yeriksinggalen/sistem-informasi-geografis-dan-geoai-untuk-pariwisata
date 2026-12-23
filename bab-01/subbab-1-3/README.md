@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-Subbab ini menelusuri perkembangan sistem informasi geografis dari alat pemetaan menjadi lingkungan analisis yang menggabungkan data, metode, dan pengguna. Perkembangan tersebut menjadi latar pemanfaatan SIG dalam kajian pariwisata.
+Perkembangan GIS bertumpu pada fungsi sebelumnya, dari pemetaan dan analisis hingga layanan peta melalui web. Subbab ini membahas perubahan tersebut, keterlibatan warga sebagai penyumbang data, serta pengolahan berskala besar melalui layanan awan dan sensor.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

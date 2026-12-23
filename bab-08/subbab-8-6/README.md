@@ -2,7 +2,7 @@
 
 Bab 08: Machine Learning untuk Analisis Geospasial
 
-Jumlah fitur yang besar tidak selalu memperbaiki model. Subbab ini membahas seleksi fitur, pembagian data, penyetelan parameter, dan pencegahan overfitting dalam proses pelatihan yang dapat diulang.
+Fitur yang banyak tidak selalu menghasilkan prediksi yang lebih baik. Subbab ini membahas pemilihan fitur, penyetelan hiperparameter di dalam data latih, pemisahan data uji, serta pertimbangan biaya pengolahan dan dokumentasi.
 
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 

@@ -2,7 +2,7 @@
 
 Bab 08: Machine Learning untuk Analisis Geospasial
 
-Model hanya mengenali pola yang terwakili dalam datanya. Subbab ini membahas cara mengubah lokasi, citra, dan hubungan antarobjek menjadi fitur, termasuk penskalaan dan penanganan data kosong.
+Representasi data menentukan informasi yang dapat dipelajari model. Subbab ini membahas cara menyusun citra, data vektor, dan kegiatan suatu kawasan menjadi fitur, standardisasi nilainya, serta pengujian fitur sebelum dipindahkan ke kota lain.
 
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 

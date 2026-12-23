@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-Data primer dikumpulkan langsung untuk suatu tujuan, sedangkan data sekunder berasal dari pihak lain dengan tujuan yang mungkin berbeda. Subbab ini membahas cara menilai kecocokan, kemutakhiran, dan batas penggunaan kedua jenis data.
+Data primer dikumpulkan langsung untuk menjawab pertanyaan tertentu, sedangkan data sekunder dihasilkan pihak lain untuk tujuan yang mungkin berbeda. Subbab ini membahas keterwakilan kedua jenis data dan penyelarasannya sebelum digabungkan.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

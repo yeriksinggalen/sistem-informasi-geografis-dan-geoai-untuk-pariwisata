@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Hasil penelitian perlu dapat diperiksa oleh orang lain. Subbab ini membahas pengarsipan data dan kode, pencatatan versi, pelaporan keterbatasan, serta kejujuran dalam menyatakan penggunaan bantuan AI.
+Data yang hak dan izinnya jelas memungkinkan metode dibagikan dan diperiksa. Subbab ini membahas keterbukaan data, kode, dan perangkat lunak, pengujian tautan, penjelasan tentang kelengkapan data, serta pernyataan penggunaan AI.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

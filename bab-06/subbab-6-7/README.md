@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Hubungan antarvariabel dapat berubah dari satu tempat ke tempat lain. Subbab ini membahas regresi spasial dan geographically weighted regression, kapan masing-masing digunakan, serta cara menafsirkan koefisien lokal secara hati-hati.
+Hubungan antarvariabel dapat berbeda dari satu tempat ke tempat lain. Subbab ini membahas regresi spasial dan geographically weighted regression, penetapan struktur tetangga, pembacaan peta sisa galat, serta penambahan unsur waktu.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

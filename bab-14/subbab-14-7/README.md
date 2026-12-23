@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-Sistem pendukung keputusan membantu membandingkan akibat dari beberapa pilihan. Subbab ini membahas penyusunan skenario, penyajian asumsi, dan peran pengambil keputusan dalam menilai hasil model.
+Pengambilan keputusan memerlukan perbandingan beberapa pilihan. Subbab ini membahas penyusunan tujuan dan kriteria bersama warga, pengaruh bobot, pemodelan keputusan banyak pelaku, serta pencatatan alasan agar pilihan dapat ditinjau kembali.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

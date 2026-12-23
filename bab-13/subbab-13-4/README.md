@@ -2,7 +2,7 @@
 
 Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-Citra radar dan optik membantu mengenali daerah terdampak ketika akses lapangan terbatas. Subbab ini membahas pemilihan citra sebelum dan sesudah kejadian, pemetaan cepat, dan pemeriksaan hasilnya.
+Pemantauan merekam peristiwa yang sedang atau telah terjadi. Subbab ini membahas pemakaian citra untuk genangan, gempa, dan kebakaran, pemilihan metode menurut jenis kejadian, serta keseimbangan antara kecepatan dan kejelasan peta.
 
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 

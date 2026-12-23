@@ -2,7 +2,7 @@
 
 Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
-Medan memengaruhi keselamatan, biaya pembangunan, dan pengalaman wisata. Subbab ini membahas turunan model elevasi seperti lereng, arah lereng, dan bayangan relief, serta pengaruh resolusi terhadap hasilnya.
+Bentuk medan menentukan kenyamanan, biaya, dan keselamatan perjalanan wisata. Subbab ini membahas lereng, elevasi, dan arah hadap dari model elevasi digital, ketahanan jalur, serta pembandingan hasil model dengan pengukuran lapangan.
 
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 

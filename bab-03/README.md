@@ -9,5 +9,5 @@ Menelusuri sumber data dan menyiapkan basis data geospasial.
 - [3.5 OpenStreetMap dan data geospasial partisipatif](subbab-3-5/)
 - [3.6 Basis data spasial dan PostGIS](subbab-3-6/)
 - [3.7 Metadata, interoperabilitas, dan kualitas data](subbab-3-7/)
-- [3.8 Studi kasus - inventarisasi daya tarik wisata Pangandaran-Ciamis](subbab-3-8/)
+- [3.8 Studi kasus - inventarisasi daya tarik wisata Pangandaran–Ciamis](subbab-3-8/)
 - [3.9 Penutup](subbab-3-9/)

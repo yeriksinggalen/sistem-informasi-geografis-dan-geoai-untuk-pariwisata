@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Generative AI, agen geospasial, dan kembaran digital membuka cara baru untuk bertanya dan bersimulasi dengan data. Subbab ini membahas kemungkinan pemakaiannya, risiko keluaran keliru, dan kebutuhan pengawasan.
+Model bahasa, agen geospasial, dan kembaran digital membuka cara baru untuk bertanya dan menguji perubahan. Subbab ini membahas pemeriksaan sumber dan langkah perhitungan, ilustrasi dan data sintetis yang perlu diberi label, serta batas agen AI.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

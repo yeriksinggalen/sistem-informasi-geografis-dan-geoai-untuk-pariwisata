@@ -2,7 +2,7 @@
 
 Bab 02: Model Data Geospasial dan Kartografi Digital
 
-Atribut menjelaskan sifat objek, topologi menjaga hubungan antarbentuk, dan relasi spasial menjawab pertanyaan seperti bersinggungan atau berada di dalam. Subbab ini menjelaskan peran ketiganya dalam menjaga data tetap konsisten dan dapat dianalisis.
+Atribut menjelaskan identitas objek, topologi menjaga hubungan antarbentuk, dan relasi spasial dapat disimpan sebagai pengetahuan yang ditelusuri. Subbab ini membahas ketiganya, termasuk kueri dan penanda bagi hubungan yang baru diduga oleh model.
 
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 

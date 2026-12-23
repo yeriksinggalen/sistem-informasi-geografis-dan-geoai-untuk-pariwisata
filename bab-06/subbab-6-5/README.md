@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Nilai di lokasi yang berdekatan sering kali mirip. Subbab ini membahas Moran's I dan Geary's C untuk mengukur kemiripan tersebut, penyusunan matriks bobot, dan cara membaca hasil pengujiannya.
+Nilai di lokasi yang berdekatan sering kali mirip. Subbab ini membahas Moran’s I dan Geary’s C untuk mengukur kemiripan tersebut, pengaruh definisi tetangga dan jumlah wilayah, serta pemakaiannya untuk memeriksa sisa galat model.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

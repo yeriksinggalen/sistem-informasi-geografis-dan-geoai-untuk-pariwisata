@@ -2,7 +2,7 @@
 
 Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-Pembelajaran mesin mempelajari hubungan antara lokasi kejadian dan kondisi lingkungannya. Subbab ini membahas inventaris kejadian, pemilihan sampel bukan kejadian, dan pembacaan peta kerawanan.
+Catatan kejadian dapat digunakan untuk memperkirakan tempat lain yang rawan. Subbab ini membahas pilihan algoritma, data medan yang rinci, perbedaan kerawanan dari risiko, serta ketidakpastian lokasi yang tidak memiliki catatan.
 
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 

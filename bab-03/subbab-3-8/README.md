@@ -1,4 +1,4 @@
-# 3.8 Studi kasus - inventarisasi daya tarik wisata Pangandaran-Ciamis
+# 3.8 Studi kasus - inventarisasi daya tarik wisata Pangandaran–Ciamis
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 

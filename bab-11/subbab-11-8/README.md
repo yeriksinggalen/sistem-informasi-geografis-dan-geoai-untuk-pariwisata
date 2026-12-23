@@ -1,4 +1,4 @@
-# 11.8 Studi kasus - konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama
+# 11.8 Studi kasus - konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 

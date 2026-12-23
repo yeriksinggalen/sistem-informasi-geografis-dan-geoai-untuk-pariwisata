@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Pendeteksian perubahan memerlukan citra yang sebanding dari beberapa tanggal. Subbab ini membahas penyamaan data, metode selisih dan klasifikasi, serta penetapan ambang untuk membedakan perubahan dari gangguan.
+Deteksi perubahan mencari perbedaan antara dua waktu atau lebih. Subbab ini membahas selisih nilai, perbandingan hasil klasifikasi, dan model pasangan citra, pengaruh unit pengamatan, serta perbedaan antara mendeteksi dan meramalkan perubahan.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 

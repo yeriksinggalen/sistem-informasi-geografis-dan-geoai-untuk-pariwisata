@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-Peta dan model hanya berguna bila membantu pilihan yang nyata. Subbab ini membahas cara keluaran SIG dan GeoAI dipakai dalam penentuan prioritas, perbandingan alternatif, dan pemantauan destinasi, termasuk perlunya penilaian manusia.
+Hasil analisis yang telah diuji dapat membantu pengelola memilih alternatif. Subbab ini membahas syarat dan kriteria, pengaruh bobot terhadap peta prioritas, saran perjalanan, serta pemantauan setelah keputusan dijalankan.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

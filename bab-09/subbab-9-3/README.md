@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-CNN mengenali pola setempat melalui filter yang bergeser di atas citra. Subbab ini membahas konvolusi, pooling, dan transfer learning, serta penerapannya untuk mengenali kondisi destinasi dari citra.
+CNN memindai citra dengan filter kecil untuk mengenali pola setempat. Subbab ini membahas konvolusi, aktivasi, dan pengurangan resolusi, penyesuaian ukuran model dengan perangkat, serta penerapannya dari citra udara hingga foto jalan.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

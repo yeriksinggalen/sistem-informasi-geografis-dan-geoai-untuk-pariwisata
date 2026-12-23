@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Model spasiotemporal mempelajari pola tempat dan waktu secara bersamaan. Subbab ini membahas pendekatan pembelajaran mendalam berbasis urutan dan graf, serta pembandingan dengan model sederhana.
+Prediksi spasial-temporal memakai keadaan sebelumnya dan lokasi sekitar untuk memperkirakan nilai mendatang. Subbab ini membahas penerapannya pada lalu lintas, cuaca, dan peta panas, pengujian dengan data yang lebih baru, serta penjelasan hasil.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
