@@ -4,6 +4,10 @@ Bab 09: Deep Learning dan Computer Vision Geospasial
 
 CNN memindai citra dengan filter kecil untuk mengenali pola setempat. Subbab ini membahas konvolusi, aktivasi, dan pengurangan resolusi, penyesuaian ukuran model dengan perangkat, serta penerapannya dari citra udara hingga foto jalan.
 
+![Potongan citra melewati konvolusi, aktivasi nonlinear, dan pooling atau stride, lalu menjadi peta fitur untuk prediksi. Keterangan samping menyebut tepi, tekstur, dan pola spektral pada konvolusi serta tingkat fitur yang lebih tinggi pada tahap berikutnya.](Gambar-9-3.png)
+
+Gambar 9.3 Alur kerja CNN untuk ekstraksi fitur citra. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Indeks global menyatakan pola secara keseluruhan, tetapi tidak menunjukkan letaknya. Subbab ini membahas LISA dan Getis–Ord Gi*, perbedaan hotspot statistik dari peta panas biasa, serta uji signifikansi dan koreksi pengujian berganda.
 
+![Lima tahap berurutan: nilai atribut spasial, penentuan bobot dan tetangga, penghitungan statistik lokal, uji signifikansi dan koreksi multipel, lalu peta klaster dan pencilan yang terverifikasi.](Gambar-6-6.png)
+
+Gambar 6.6 Tahapan analisis hotspot dan klaster spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

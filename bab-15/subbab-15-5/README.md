@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Data yang dapat diunduh belum tentu bebas digunakan untuk segala tujuan. Subbab ini membahas lisensi, tingkat sensitivitas dan keamanan, hak masyarakat atas data wilayahnya, serta pengembalian hasil penelitian kepada mereka.
 
+![Hak akses dan izin, klasifikasi sensitivitas, serta penyimpanan dan keamanan dicatat dalam dokumentasi lisensi, minimisasi, dan kontrol akses, lalu menghasilkan distribusi yang sah dan dapat diaudit.](Gambar-15-5.png)
+
+Gambar 15.5 Keamanan, lisensi, dan kedaulatan data. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

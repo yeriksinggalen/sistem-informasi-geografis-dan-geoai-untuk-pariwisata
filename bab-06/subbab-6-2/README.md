@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Daya tarik wisata dapat mengelompok, tersebar acak, atau merata. Subbab ini membahas ketiga pola tersebut, pengaruh batas dan skala pengamatan, serta perbedaan antara konsentrasi atraksi, konsentrasi peluang, dan minat pengunjung.
 
+![Tiga kotak berisi titik. Pola mengelompok memiliki jarak antartitik yang dekat, pola acak tidak memperlihatkan susunan teratur, dan pola merata memiliki jarak antartitik yang relatif seragam.](Gambar-6-2.png)
+
+Gambar 6.2 Bentuk umum pola persebaran destinasi wisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Data multitemporal merekam lokasi yang sama secara berulang. Subbab ini membahas keselarasan pengamatan, penandaan data yang hilang, penyusunan kubus spasial-temporal, serta penggabungan sumber dengan ketelitian ruang dan waktu berbeda.
 
+![Citra atau pengamatan dari waktu pertama sampai waktu ke-n melewati harmonisasi koordinat, resolusi, waktu, dan data hilang, lalu membentuk kubus spasial-temporal yang memuat x, y, kanal, dan waktu.](Gambar-10-2.png)
+
+Gambar 10.2 Penyusunan data dan citra multitemporal. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

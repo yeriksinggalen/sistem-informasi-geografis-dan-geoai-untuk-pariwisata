@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Model bahasa, agen geospasial, dan kembaran digital membuka cara baru untuk bertanya dan menguji perubahan. Subbab ini membahas pemeriksaan sumber dan langkah perhitungan, ilustrasi dan data sintetis yang perlu diberi label, serta batas agen AI.
 
+![Pertanyaan pengguna direncanakan oleh agen AI, yang memakai pustaka data dan API serta model spasial atau digital twin. Sumber, validasi, dan izin diperiksa sebelum menjadi jawaban yang ditinjau manusia.](Gambar-15-7.png)
+
+Gambar 15.7 Generative AI, agen geospasial, dan digital twins. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

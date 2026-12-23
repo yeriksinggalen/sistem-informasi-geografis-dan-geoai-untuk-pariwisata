@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Rangkaian waktu dapat diuraikan menjadi tren, pola musiman, dan variasi yang tersisa. Subbab ini membahas penguraian tersebut, panjang pengamatan yang diperlukan, manfaat pola musiman bagi pemetaan, serta pengaruh libur dan cuaca.
 
+![Rangkaian pengamatan berurutan diuraikan menjadi tren jangka panjang, pola musiman yang berulang, dan residual. Ketiganya dibaca bersama untuk menafsirkan pola dan anomali.](Gambar-10-4.png)
+
+Gambar 10.4 Penguraian tren dan pola musiman. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

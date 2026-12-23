@@ -4,6 +4,10 @@ Bab 09: Deep Learning dan Computer Vision Geospasial
 
 Vision transformer mempelajari hubungan antara bagian citra yang berjauhan, sedangkan model fondasi dilatih pada data sangat besar untuk berbagai tugas. Subbab ini membahas keduanya, termasuk SAM, serta penyesuaian dan pengujian dengan data setempat.
 
+![Citra satelit atau udara dibagi menjadi potongan dengan embedding dan posisi, lalu masuk ke transformer encoder bersama bobot pra-latih dari data penginderaan jauh. Model kemudian diadaptasi untuk klasifikasi, segmentasi, atau deteksi.](Gambar-9-6.png)
+
+Gambar 9.6 Transformer dan model fondasi untuk citra spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 
 ## Referensi ilmiah

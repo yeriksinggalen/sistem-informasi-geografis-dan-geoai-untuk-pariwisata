@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Peta model lebih bermakna setelah dibandingkan dengan kejadian nyata. Subbab ini membahas citra bertanggal, survei, dan catatan masyarakat sebagai bukti yang saling melengkapi, serta pengaruh kelengkapan inventaris terhadap prediksi.
 
+![Keluaran model, citra satelit bertanggal, dan catatan kejadian disamakan lokasi, periode, dan satuannya, lalu diperiksa kesesuaiannya. Hasilnya berupa bukti konsisten, berbeda, atau belum tersedia.](Gambar-13-6.png)
+
+Gambar 13.6 Integrasi bukti kejadian dan validasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

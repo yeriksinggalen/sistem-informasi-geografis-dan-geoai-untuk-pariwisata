@@ -4,6 +4,7 @@
 Sumber isi:
   assets/outline.json    judul bab dan subbab, kelompok, dan deskripsi bab
   assets/ringkasan.json  pokok bahasan setiap subbab konsep
+  assets/bagan.json      bagan setiap subbab konsep dan subbab 15.9
   assets/kasus.json      pengantar, gambar, tabel, dan batasan setiap studi kasus
   assets/resources.json  tautan hasil, data, kode, dan referensi setiap subbab
 
@@ -13,6 +14,7 @@ Hanya memakai pustaka bawaan Python 3.9 atau yang lebih baru.
 """
 import json
 import re
+import struct
 import sys
 from html import escape
 from pathlib import Path
@@ -21,6 +23,7 @@ from urllib.parse import quote
 AKAR = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/yeriksinggalen/sistem-informasi-geografis-dan-geoai-untuk-pariwisata"
 SITUS = "GeoAI Pariwisata"
+SUMBER_BAGAN = "Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis."
 DESKRIPSI = "Portal pendamping buku Sistem Informasi Geografis dan GeoAI untuk Pariwisata"
 KARTU = {
     "hasil": ("Hasil dan visualisasi", "Keluaran analisis yang dapat dibuka atau diunduh."),
@@ -35,6 +38,7 @@ def baca(nama):
 
 OUTLINE = baca("outline.json")
 RINGKASAN = baca("ringkasan.json")
+BAGAN = baca("bagan.json")
 KASUS = baca("kasus.json")
 RESOURCES = baca("resources.json")["subchapters"]
 
@@ -153,6 +157,7 @@ def kartu_kasus(bab, teks):
 def isi_konsep(bab, sub):
     return (
         f'<p class="lead-text">{e(RINGKASAN[sub["number"]])}</p>'
+        + figur_bagan(bab, sub)
         + kartu_kasus(
             bab,
             "Subbab ini membahas konsep, sehingga tidak memiliki data atau kode tersendiri. "
@@ -191,6 +196,25 @@ def figur(g):
     return (
         f'<figure class="result-figure"><a href="{tujuan}"><img src="{berkas}" alt="{e(g["alt"])}"></a>'
         f'<figcaption>{e(g["keterangan"])}</figcaption></figure>'
+    )
+
+
+def ukuran_png(berkas):
+    with open(berkas, "rb") as f:
+        return struct.unpack(">II", f.read(24)[16:])
+
+
+def figur_bagan(bab, sub):
+    g = BAGAN.get(sub["number"])
+    if not g:
+        return ""
+    # Bagan ditampilkan dua pertiga ukuran aslinya agar besar teksnya seragam.
+    lebar, tinggi = (round(x * 2 / 3) for x in ukuran_png(AKAR / bab["slug"] / sub["slug"] / g["berkas"]))
+    berkas = quote(g["berkas"])
+    return (
+        f'<figure class="result-figure diagram"><a href="{berkas}"><img src="{berkas}" '
+        f'width="{lebar}" height="{tinggi}" style="width:{lebar}px" alt="{e(g["alt"])}"></a>'
+        f'<figcaption>{e(g["keterangan"])}. {SUMBER_BAGAN}</figcaption></figure>'
     )
 
 
@@ -235,7 +259,7 @@ def isi_kasus(bab, sub, naik):
     if "aksi" in info:
         aksi = f'<p><a class="btn solid" href="case-data/{info["aksi"]["url"]}">{e(info["aksi"]["teks"])}</a></p>'
     return (
-        f'<p class="lead-text">{e(info["intro"])}</p>{aksi}{"".join(map(figur, info["gambar"]))}'
+        f'<p class="lead-text">{e(info["intro"])}</p>{aksi}{figur_bagan(bab, sub)}{"".join(map(figur, info["gambar"]))}'
         f'{bagian_hasil(info)}{bagian_gee(info)}'
         f'<section class="block"><h2>Berkas</h2><div class="resource-grid">{kartu}</div></section>'
         + bagian_referensi(bab, sub)
@@ -288,9 +312,11 @@ def tabel_md(t):
 def readme_subbab(bab, sub):
     macam = jenis(sub)
     b = [f'# {sub["number"]} {sub["title"]}', "", f'Bab {nomor_bab(bab)}: {bab["title"]}', ""]
+    g = BAGAN.get(sub["number"])
+    bagan = [f'![{g["alt"]}]({quote(g["berkas"])})', "", f'{g["keterangan"]}. {SUMBER_BAGAN}', ""] if g else []
     if macam == "kasus":
         info, sumber = KASUS[sub["number"]], RESOURCES[f"{bab['slug']}/{sub['slug']}"]
-        b += [info["intro"], "", "## Hasil utama", "", *tabel_md(info["tabel"]), "Batasan: " + info["batasan"], ""]
+        b += [info["intro"], "", *bagan, "## Hasil utama", "", *tabel_md(info["tabel"]), "Batasan: " + info["batasan"], ""]
         if "gee" in info:
             b += ["## Pemeriksaan silang di Google Earth Engine", "", info["gee"]["teks"], ""]
             b += tabel_md(info["gee"]["tabel"])
@@ -308,7 +334,7 @@ def readme_subbab(bab, sub):
             b.append("")
     else:
         k = kasus_bab(bab)
-        b += [RINGKASAN[sub["number"]] if macam == "konsep" else bab["description"], ""]
+        b += [RINGKASAN[sub["number"]] if macam == "konsep" else bab["description"], "", *bagan]
         b += [f'Studi kasus bab ini: [{k["number"]} {judul_kasus(k)}](../{k["slug"]}/)', ""]
     if referensi(bab, sub):
         b += ["## Referensi ilmiah", ""]
@@ -399,6 +425,9 @@ def periksa():
                 for t in [info["tabel"]] + [x["tabel"] for x in gee]:
                     if any(len(b) != len(t["kolom"]) for b in t["baris"]):
                         galat.append(f"{kunci}: jumlah kolom tabel tidak sama")
+            g = BAGAN.get(sub["number"])
+            if g and not (AKAR / kunci / g["berkas"]).is_file():
+                galat.append(f"{kunci}: berkas {g['berkas']} tidak ada")
             if macam in ("konsep", "kasus") and not referensi(bab, sub):
                 galat.append(f"{kunci}: referensi kosong")
             for grup in RESOURCES.get(kunci, {}).values():
@@ -408,6 +437,8 @@ def periksa():
                         galat.append(f"{kunci}: {x['url']} tidak ada")
     if konsep != set(RINGKASAN):
         galat.append(f"ringkasan.json tidak cocok: {sorted(konsep ^ set(RINGKASAN))}")
+    if not konsep <= set(BAGAN) <= konsep | kasus:
+        galat.append(f"bagan.json tidak cocok: {sorted((konsep - set(BAGAN)) | (set(BAGAN) - konsep - kasus))}")
     if kasus != set(KASUS):
         galat.append(f"kasus.json tidak cocok: {sorted(kasus ^ set(KASUS))}")
     return galat

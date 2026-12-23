@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Prediksi spasial-temporal memakai keadaan sebelumnya dan lokasi sekitar untuk memperkirakan nilai mendatang. Subbab ini membahas penerapannya pada lalu lintas, cuaca, dan peta panas, pengujian dengan data yang lebih baru, serta penjelasan hasil.
 
+![Fitur spasial dan fitur temporal masuk ke ekstraksi fitur, lalu model menghasilkan prediksi pada waktu t+h. Set uji masa depan berada di luar pelatihan dan hanya dipakai untuk evaluasi.](Gambar-10-6.png)
+
+Gambar 10.6 Tahapan prediksi spasial-temporal. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

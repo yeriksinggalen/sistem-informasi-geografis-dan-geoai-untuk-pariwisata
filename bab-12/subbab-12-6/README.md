@@ -4,6 +4,10 @@ Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
 Tekanan terhadap destinasi berasal dari jumlah pengunjung serta cara warga merasakannya. Subbab ini membahas pemantauan kunjungan, pandangan warga, persaingan antara tempat tinggal dan wisata, serta akibat pengalihan pengunjung.
 
+![Pengamatan arus dan okupansi, batas ruang dan kapasitas, serta persepsi warga digabungkan menurut ruang dan waktu. Hotspot kepadatan dan tekanan diuji terhadap ambang lokal, lalu menghasilkan tindakan terarah seperti pembatasan, pengalihan, dan pemantauan ulang.](Gambar-12-6.png)
+
+Gambar 12.6 Pemantauan kepadatan wisatawan dan overtourism. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 
 ## Referensi ilmiah

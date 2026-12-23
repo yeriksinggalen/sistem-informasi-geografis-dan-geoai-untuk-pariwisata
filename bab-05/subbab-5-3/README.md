@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Penyangga menggambarkan wilayah di sekitar suatu objek. Subbab ini membahas pemilihan dan pengujian radius, perbedaan jarak lurus dan jarak tempuh, serta alasan penyangga disebut ukuran kedekatan, bukan jangkauan layanan.
 
+![Lima tahap berurutan: lokasi objek wisata, penetapan sistem koordinat dan satuan jarak, pembuatan penyangga menurut radius, overlay fasilitas dan batas, lalu ringkasan kedekatan yang bukan waktu tempuh.](Gambar-5-3.png)
+
+Gambar 5.3 Tahapan analisis penyangga di sekitar objek wisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

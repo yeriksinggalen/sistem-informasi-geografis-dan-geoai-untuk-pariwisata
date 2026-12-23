@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Data yang hak dan izinnya jelas memungkinkan metode dibagikan dan diperiksa. Subbab ini membahas keterbukaan data, kode, dan perangkat lunak, pengujian tautan, penjelasan tentang kelengkapan data, serta pernyataan penggunaan AI.
 
+![Data dan metadata bersama skrip dan parameter dijalankan dalam lingkungan eksekusi yang versinya tercatat, direplikasi dan dibandingkan hasilnya, lalu disimpan sebagai arsip dengan batas lisensi dan deklarasi.](Gambar-15-6.png)
+
+Gambar 15.6 Reproduksibilitas penelitian GeoAI. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

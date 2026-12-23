@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Model perlu diuji pada tempat yang tidak ikut memberi petunjuk selama pelatihan. Subbab ini membahas pembagian data per blok atau lokasi, kebocoran informasi sebelum pelatihan, serta pemeriksaan peta sebagai pelengkap metrik.
 
+![Lima tahap berurutan: data berautokorelasi, pembagian data per blok atau lokasi, pelatihan tanpa informasi dari blok uji, pengujian pada lokasi independen, lalu laporan metrik dan keterbatasan transfer.](Gambar-8-7.png)
+
+Gambar 8.7 Pembagian data untuk validasi model spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

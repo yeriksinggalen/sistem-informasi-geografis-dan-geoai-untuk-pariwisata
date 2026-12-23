@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Setiap sensor merekam bagian yang berbeda dari permukaan bumi dan memiliki bagian yang luput. Subbab ini membandingkan sensor optik, radar yang berguna di kawasan berawan, dan model elevasi digital sebagai dasar menghitung lereng serta arah aliran air.
 
+![Sensor optik, radar SAR, dan DEM diolah menurut jenis sensornya, dianalisis dan divalidasi sesuai kebutuhan, lalu menghasilkan informasi vegetasi, air, medan, dan keterpaparan.](Gambar-4-3.png)
+
+Gambar 4.3 Peran sensor optik, radar, dan model elevasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

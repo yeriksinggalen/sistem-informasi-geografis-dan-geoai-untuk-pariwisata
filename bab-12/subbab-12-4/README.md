@@ -4,6 +4,10 @@ Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
 Pemantauan ekosistem memadukan citra dengan pengamatan lapangan. Subbab ini membahas pemetaan mangrove, pengukuran struktur dan habitat, kehidupan laut yang luput dari citra, serta pembacaan catatan kosong dan data air tanah.
 
+![Lima tahap berurutan: citra dan catatan biodiversitas, masking dan indikator habitat, analisis tren vegetasi atau fragmentasi, validasi observasi lapangan, lalu peta indikator kondisi ekosistem.](Gambar-12-4.png)
+
+Gambar 12.4 Pemantauan vegetasi dan biodiversitas. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 
 ## Referensi ilmiah

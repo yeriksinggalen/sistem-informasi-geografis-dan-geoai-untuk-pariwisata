@@ -40,6 +40,7 @@ Halaman bab, halaman subbab, dan README-nya disusun oleh skrip. Jangan menyuntin
 | --- | --- |
 | `assets/outline.json` | Judul bab dan subbab, kelompok, deskripsi bab |
 | `assets/ringkasan.json` | Pokok bahasan 91 subbab konsep |
+| `assets/bagan.json` | Bagan subbab konsep dan subbab 15.9: berkas, judul, teks alternatif |
 | `assets/kasus.json` | Pengantar, gambar, tabel, dan batasan studi kasus |
 | `assets/resources.json` | Tautan hasil, data, kode, dan referensi |
 

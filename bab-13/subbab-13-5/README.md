@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Catatan kejadian dapat digunakan untuk memperkirakan tempat lain yang rawan. Subbab ini membahas pilihan algoritma, data medan yang rinci, perbedaan kerawanan dari risiko, serta ketidakpastian lokasi yang tidak memiliki catatan.
 
+![Inventaris kejadian dan variabel lingkungan diharmonisasi menjadi fitur, dipakai untuk pelatihan dan penyetelan model, divalidasi secara spasial dengan recall, AUC, dan F1, lalu menghasilkan peta kerawanan dan ketidakpastian.](Gambar-13-5.png)
+
+Gambar 13.5 Pemodelan kerawanan dengan machine learning. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

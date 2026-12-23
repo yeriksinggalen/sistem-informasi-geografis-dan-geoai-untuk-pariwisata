@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Regresi memperkirakan nilai berupa angka, seperti jumlah pengunjung, suhu, atau kandungan karbon. Subbab ini membahas ukuran kesalahan, hubungan yang berbeda menurut lokasi dan waktu, pemeriksaan sisa kesalahan, serta batas pemakaian peta prediksi.
 
+![Lima tahap berurutan: prediktor dan target, pemisahan data latih dan validasi spasial, pelatihan model regresi, evaluasi MAE atau RMSE dan residual, lalu peta prediksi dengan batas generalisasi.](Gambar-8-4.png)
+
+Gambar 8.4 Tahapan regresi dan prediksi spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

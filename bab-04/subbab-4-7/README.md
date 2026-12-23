@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Penafsiran citra memanfaatkan warna, bentuk, ukuran, tekstur, bayangan, dan hubungan antarobjek. Subbab ini membahas penafsiran visual dan otomatis, pemeriksaan akurasi per kelas, perancangan validasi lapangan, serta peran pengetahuan warga.
 
+![Lima tahap berurutan: citra terkoreksi; interpretasi warna, bentuk, dan tekstur; klasifikasi atau identifikasi; pembandingan dengan sampel lapangan independen; matriks akurasi dan batasan.](Gambar-4-7.png)
+
+Gambar 4.7 Interpretasi citra dan validasi dengan sampel lapangan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

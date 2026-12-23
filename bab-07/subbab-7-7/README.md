@@ -4,6 +4,10 @@ Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
 Perubahan tutupan lahan dibaca dengan membandingkan peta yang setara dari waktu berbeda. Subbab ini membahas matriks perubahan, penyelarasan data, pemeriksaan perubahan yang tipis, serta kaitannya dengan rencana dan pengelolaan kawasan.
 
+![Lima tahap berurutan: citra waktu awal dan akhir; penyamaan sistem koordinat, resolusi, dan masking; klasifikasi atau pembandingan indeks; matriks perubahan dan luas; validasi perubahan dan batasannya.](Gambar-7-7.png)
+
+Gambar 7.7 Tahapan deteksi perubahan tutupan lahan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 
 ## Referensi ilmiah

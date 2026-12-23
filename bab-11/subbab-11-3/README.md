@@ -4,6 +4,10 @@ Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
 Jaringan jalan tersusun atas ruas dan simpul. Subbab ini membahas ukuran keterhubungan, pertemuan dengan jaringan angkutan, laporan kondisi ruas, pemeriksaan topologi, serta posisi ruas sebagai dasar menentukan prioritas.
 
+![Segmen jalan, simpang dan konektivitas, serta biaya waktu atau jarak dan arah perjalanan dibangun menjadi graf yang diperiksa topologinya, lalu menjadi jaringan siap analisis aksesibilitas.](Gambar-11-3.png)
+
+Gambar 11.3 Tahapan penyusunan jaringan dan topologi jalan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah

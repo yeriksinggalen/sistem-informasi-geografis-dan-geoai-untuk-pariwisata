@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Hubungan antarvariabel dapat berbeda dari satu tempat ke tempat lain. Subbab ini membahas regresi spasial dan geographically weighted regression, penetapan struktur tetangga, pembacaan peta sisa galat, serta penambahan unsur waktu.
 
+![Variabel dependen, prediktor spasial, serta koordinat dan struktur tetangga dipakai untuk membandingkan model global dan lokal dengan validasi spasial, lalu menghasilkan koefisien, residual, dan ketidakpastian.](Gambar-6-7.png)
+
+Gambar 6.7 Pemodelan regresi spasial dalam kajian pariwisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

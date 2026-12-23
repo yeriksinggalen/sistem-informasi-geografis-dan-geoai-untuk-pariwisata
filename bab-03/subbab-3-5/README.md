@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 OpenStreetMap tumbuh mengikuti kegiatan penyumbangnya sehingga kelengkapannya tidak merata. Subbab ini membahas pemeriksaan data partisipatif, pencantuman atribusi dan tanggal pengambilan, serta keterlibatan warga dalam melengkapi peta.
 
+![Lima langkah berurutan: kontributor dan komunitas; perekaman geometri, atribut, dan waktu; peninjauan riwayat dan konsistensi; pembandingan dengan data lapangan atau resmi; penggunaan dengan dokumentasi lisensi.](Gambar-3-5.png)
+
+Gambar 3.5 Alur pemeriksaan dan pemakaian data OpenStreetMap. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

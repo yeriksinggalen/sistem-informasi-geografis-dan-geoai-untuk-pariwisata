@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Atribut menjelaskan identitas objek, topologi menjaga hubungan antarbentuk, dan relasi spasial dapat disimpan sebagai pengetahuan yang ditelusuri. Subbab ini membahas ketiganya, termasuk kueri dan penanda bagi hubungan yang baru diduga oleh model.
 
+![Geometri dan atribut membentuk fitur spasial. Fitur itu memiliki topologi dan relasi spasial, yang keduanya digunakan dalam kueri spasial untuk menggabungkan, memilih, dan menghitung.](Gambar-2-3.png)
+
+Gambar 2.3 Hubungan geometri, atribut, topologi, dan kueri spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

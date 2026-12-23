@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Banjir, longsor, dan bahaya pesisir memiliki proses yang berbeda sehingga masing-masing memerlukan peta sendiri. Subbab ini membahas data untuk ketiganya, perbedaan peta skenario dari rekaman kejadian, serta paparan yang berubah.
 
+![Tiga jalur terpisah: data hujan, debit, dan DEM untuk model banjir; DEM, geologi, hujan, dan inventaris untuk model longsor; pasang, gelombang, elevasi, dan garis pantai untuk model pesisir. Ketiganya divalidasi, lalu menjadi peta bahaya terpisah untuk analisis paparan.](Gambar-13-3.png)
+
+Gambar 13.3 Pemetaan bahaya banjir, longsor, dan pesisir. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

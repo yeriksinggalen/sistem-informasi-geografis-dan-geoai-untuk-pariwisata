@@ -4,6 +4,10 @@ Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
 Keuntungan dan tekanan pariwisata perlu dinyatakan dalam ukuran yang jelas. Subbab ini membahas indikator lingkungan, ekonomi lokal, sosial, dan akses, pengaruh cara penggabungannya, serta penelusuran sumber setiap nilai.
 
+![Dimensi lingkungan, ekonomi lokal, serta sosial dan akses diterjemahkan ke definisi indikator, satuan, waktu, dan bobot, lalu menjadi matriks indikator yang dapat diaudit.](Gambar-12-2.png)
+
+Gambar 12.2 Indikator spasial keberlanjutan destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 
 ## Referensi ilmiah

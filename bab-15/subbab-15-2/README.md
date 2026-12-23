@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Data lokasi menyangkut manusia dan dapat mengenali seseorang meskipun namanya dihapus. Subbab ini membahas pemilihan data yang diperlukan, persetujuan, penyamaran, kerincian lokasi, serta penghapusan data yang tidak lagi digunakan.
 
+![Lima tahap berurutan: data lokasi yang diperlukan, minimisasi data dan tujuan sah, agregasi atau anonimisasi sesuai risiko, pemeriksaan risiko reidentifikasi, lalu publikasi terbatas sesuai izin.](Gambar-15-2.png)
+
+Gambar 15.2 Etika data geospasial dan privasi lokasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

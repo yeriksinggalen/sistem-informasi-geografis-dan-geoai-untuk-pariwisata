@@ -4,6 +4,10 @@ Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
 Jaringan yang terhubung belum tentu mudah digunakan oleh setiap orang. Subbab ini membahas akses menurut moda dan waktu keberangkatan, wilayah layanan angkutan umum, hambatan pada ruas, serta penilaian menurut kelompok pengguna.
 
+![Jaringan pejalan kaki, halte dan jadwal angkutan, serta kebutuhan aksesibilitas pengguna digabungkan dalam jaringan antarmoda. Penghitungan rute dan evaluasi hambatan kemudian menentukan prioritas perbaikan akses.](Gambar-11-4.png)
+
+Gambar 11.4 Integrasi akses pejalan kaki dan transportasi publik. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah

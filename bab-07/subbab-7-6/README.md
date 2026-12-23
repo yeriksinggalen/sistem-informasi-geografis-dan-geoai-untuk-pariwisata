@@ -4,6 +4,10 @@ Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
 Sebagian informasi citra terdapat pada susunan antarpiksel dan bentuk medan. Subbab ini membahas tekstur, pengaruh ukuran jendela penghitungan, fitur topografi seperti lereng dan kekasaran, serta penyelarasannya menjadi satu kumpulan fitur.
 
+![Citra reflektansi, DSM atau DEM, serta ukuran jendela dan resolusi dipakai untuk menurunkan tekstur, bentuk, elevasi, dan lereng, lalu menjadi kumpulan fitur yang konsisten.](Gambar-7-6.png)
+
+Gambar 7.6 Ekstraksi fitur tekstur dan topografi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 
 ## Referensi ilmiah

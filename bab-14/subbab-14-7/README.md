@@ -4,6 +4,10 @@ Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
 Pengambilan keputusan memerlukan perbandingan beberapa pilihan. Subbab ini membahas penyusunan tujuan dan kriteria bersama warga, pengaruh bobot, pemodelan keputusan banyak pelaku, serta pencatatan alasan agar pilihan dapat ditinjau kembali.
 
+![Tujuan dan kriteria keputusan serta data spasial masuk ke model skenario, pilihan dan sensitivitas dibandingkan, ditinjau pemangku kepentingan, lalu menjadi rekomendasi dan dokumentasi keputusan.](Gambar-14-7.png)
+
+Gambar 14.7 Sistem pendukung keputusan dan analisis skenario. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 
 ## Referensi ilmiah

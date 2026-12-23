@@ -4,6 +4,10 @@ Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
 Algoritma rute mencari jalur dengan biaya terendah pada jaringan. Subbab ini membahas Dijkstra dan A*, biaya yang berubah menurut waktu dan preferensi, serta penyusunan urutan kunjungan ketika tujuannya lebih dari satu.
 
+![Lima tahap berurutan: graf berbiaya nonnegatif, titik asal dan tujuan, Dijkstra atau A* sesuai biaya dan heuristik, validasi rute serta pembatas, lalu rute minimum pada jaringan yang dimodelkan.](Gambar-11-5.png)
+
+Gambar 11.5 Tahapan pencarian rute dengan Dijkstra dan A*. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah

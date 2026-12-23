@@ -4,6 +4,10 @@ Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
 Python menyediakan cara yang luwes untuk mengolah berbagai jenis data geospasial. Subbab ini membahas GeoPandas untuk vektor, Rasterio untuk raster, analisis jaringan jalan, serta pencatatan versi pustaka dan pengujian skrip dengan contoh kecil.
 
+![Lima tahap berurutan: dataset dan metadata; pembacaan, validasi sistem koordinat, dan pembersihan; GeoPandas, Rasterio, dan pustaka terkait; analisis dan evaluasi hasil; ekspor, log versi, dan reproduksi.](Gambar-14-5.png)
+
+Gambar 14.5 Pemodelan dengan Python dan pustaka geospasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 
 ## Referensi ilmiah

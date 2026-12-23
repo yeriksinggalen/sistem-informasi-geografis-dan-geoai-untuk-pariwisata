@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Overlay menggabungkan beberapa lapisan untuk menilai kesesuaian lokasi. Subbab ini membahas pemisahan syarat mutlak dari pertimbangan yang dapat saling mengimbangi, penyusunan kriteria menurut kegiatan, serta pemeriksaan status lahan.
 
+![Layer topografi, penggunaan lahan, serta akses dan kendala disamakan sistem koordinat, cakupan, resolusi, dan definisi kelasnya, digabungkan melalui overlay, lalu menjadi peta kesesuaian indikatif beserta batasan data.](Gambar-5-4.png)
+
+Gambar 5.4 Penggabungan lapisan dalam analisis kesesuaian wilayah. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

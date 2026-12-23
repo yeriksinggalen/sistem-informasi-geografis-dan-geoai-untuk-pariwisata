@@ -4,6 +4,10 @@ Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
 NDBI memakai kanal inframerah gelombang pendek dan inframerah dekat untuk menunjukkan kecenderungan permukaan terbangun. Subbab ini membahas kemiripannya dengan tanah terbuka, perlunya data referensi, serta kaitannya dengan suhu dan ruang hijau.
 
+![Kanal SWIR, kanal NIR, serta masking dan data referensi dipakai untuk menghitung NDBI dan menguji kelas. Hasilnya berupa pola indeks kawasan terbangun, bukan kelas final.](Gambar-7-4.png)
+
+Gambar 7.4 Tahapan penyusunan indeks lahan terbangun. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 
 ## Referensi ilmiah

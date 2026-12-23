@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Rata-rata suatu model dapat menutupi wilayah dan kelompok yang kurang tercatat. Subbab ini membahas cakupan data, rekomendasi yang menguntungkan tempat populer, uji antarwilayah, serta penyampaian ketidakpastian kepada pengguna.
 
+![Cakupan data, representasi kelompok dan wilayah, serta prediksi model diuji performanya antarwilayah. Kesenjangan dan penyebabnya dikenali, lalu ditindaklanjuti dengan perbaikan data atau model dan pelaporan.](Gambar-15-3.png)
+
+Gambar 15.3 Bias spasial, ketidakpastian, dan keadilan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
 Perubahan lahan di sekitar destinasi sering berkaitan dengan pembangunan. Subbab ini membahas riwayat lahan, skenario masa depan, pembandingan dengan rencana ruang, serta kehati-hatian dalam menetapkan wisata sebagai penyebab.
 
+![Lima tahap berurutan: citra dan kelas tutupan lahan, penyamaan cakupan dan periode, deteksi transisi kelas, pembandingan dengan rencana ruang atau sumber lain, lalu indikator tekanan pembangunan.](Gambar-12-5.png)
+
+Gambar 12.5 Perubahan lahan dan tekanan pembangunan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 
 ## Referensi ilmiah

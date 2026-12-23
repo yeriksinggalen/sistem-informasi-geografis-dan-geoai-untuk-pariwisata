@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Koordinat hanya dapat digabungkan apabila acuannya sama. Subbab ini membahas datum, perubahan kerangka acuan menurut waktu, proyeksi untuk menghitung jarak dan luas, serta pemilihan zona UTM bagi destinasi di Indonesia.
 
+![Urutan dari bumi, datum, koordinat geografis, proyeksi, sampai koordinat terproyeksi. Kotak samping mengingatkan pemilihan sesuai wilayah dan analisis serta transformasi datum bila diperlukan.](Gambar-2-4.png)
+
+Gambar 2.4 Hubungan datum, sistem koordinat, dan proyeksi peta. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

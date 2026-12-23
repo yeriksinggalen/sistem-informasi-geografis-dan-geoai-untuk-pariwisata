@@ -4,6 +4,10 @@ Bab 09: Deep Learning dan Computer Vision Geospasial
 
 Jaringan saraf mengubah citra menjadi rangkaian fitur yang makin ringkas. Subbab ini membahas pembelajaran dengan label terbatas, konteks di sekitar piksel, penyimpanan referensi spasial agar hasil dapat dipetakan, serta batas citra buatan.
 
+![Citra multispektral dipotong dan dinormalisasi, lalu diolah jaringan saraf menjadi representasi fitur. Referensi spasial disimpan pada jalur terpisah dan bertemu kembali dengan representasi itu pada tahap lokalisasi dan interpretasi.](Gambar-9-2.png)
+
+Gambar 9.2 Jaringan saraf dan representasi citra. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 
 ## Referensi ilmiah

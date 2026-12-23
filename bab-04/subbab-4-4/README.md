@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Sentinel-2 dan Landsat tersedia secara terbuka, sedangkan model elevasi global berasal dari beberapa misi dengan sifat berlainan. Subbab ini membahas pemilihannya menurut ukuran objek, periode, dan fenomena, serta pengujian terhadap rujukan.
 
+![Sentinel, Landsat, dan DEM dipertimbangkan menurut ukuran objek, periode, dan fenomena, diuji pada referensi independen, lalu dipilih sesuai kebutuhan, bukan hanya resolusi tertinggi.](Gambar-4-4.png)
+
+Gambar 4.4 Pertimbangan pemilihan data Sentinel, Landsat, dan DEM. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 Basis data spasial menjaga hubungan antara geometri dan atribut dari berbagai sumber. Subbab ini membahas pemilihan teknologi menurut pertanyaan dan beban pemakaian, indeks spasial, pemeriksaan data masuk ke PostGIS, serta riwayat perubahan.
 
+![Data vektor, data atribut, dan referensi spasial diimpor dan divalidasi di PostGIS, dilanjutkan kueri spasial dengan indeks dan relasi, lalu menjadi layanan dan analisis data terstruktur.](Gambar-3-6.png)
+
+Gambar 3.6 Alur data vektor dan atribut ke basis data PostGIS. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Representasi data menentukan informasi yang dapat dipelajari model. Subbab ini membahas cara menyusun citra, data vektor, dan kegiatan suatu kawasan menjadi fitur, standardisasi nilainya, serta pengujian fitur sebelum dipindahkan ke kota lain.
 
+![Raster dan fitur spektral, data vektor dan atribut, serta konteks tetangga melewati ekstraksi dan standardisasi fitur, lalu menjadi tabel fitur atau tensor untuk model.](Gambar-8-2.png)
+
+Gambar 8.2 Penyusunan fitur dan representasi data geospasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

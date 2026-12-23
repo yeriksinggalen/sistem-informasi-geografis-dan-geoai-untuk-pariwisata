@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Citra perlu diolah sebelum layak dianalisis. Subbab ini membahas koreksi atmosfer, penyingkiran awan dan bayangan, penyusunan mosaik dan komposit, serta pencatatan data kosong dan nilai yang diperkirakan.
 
+![Enam tahap berurutan: koleksi citra; koreksi radiometrik, atmosfer, atau geometrik; masking awan dan piksel tidak valid; mosaik atau komposit; validasi dan pencatatan piksel kosong; citra siap analisis beserta metadata.](Gambar-4-5.png)
+
+Gambar 4.5 Tahapan koreksi, masking, dan penyusunan komposit citra. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

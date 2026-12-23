@@ -4,6 +4,10 @@ Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
 PyQGIS memungkinkan pekerjaan berulang di QGIS dijalankan melalui Python. Subbab ini membahas otomatisasi pemilihan titik dan operasi spasial, pertukaran data dengan Python, serta pencatatan parameter dan jumlah data yang tersisa setelah disaring.
 
+![Lima tahap berurutan: proyek QGIS dengan layer dan sistem koordinat, parameter analisis terdokumentasi, skrip PyQGIS, layer hasil dan log proses, lalu layout QGIS dan ekspor.](Gambar-14-3.png)
+
+Gambar 14.3 Integrasi QGIS dan PyQGIS. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 
 ## Referensi ilmiah
