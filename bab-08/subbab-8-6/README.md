@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Fitur yang banyak tidak selalu menghasilkan prediksi yang lebih baik. Subbab ini membahas pemilihan fitur, penyetelan hiperparameter di dalam data latih, pemisahan data uji, serta pertimbangan biaya pengolahan dan dokumentasi.
 
+![Lima tahap berurutan: definisi target dan fitur, pemisahan data latih dan validasi spasial, pemilihan fitur dan penyetelan dalam data latih, evaluasi pada data terpisah, lalu model dan parameter yang terdokumentasi.](Gambar-8-6.png)
+
+Gambar 8.6 Pemilihan fitur dan penyetelan hiperparameter. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

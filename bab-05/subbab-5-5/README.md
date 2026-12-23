@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Bentuk medan menentukan kenyamanan, biaya, dan keselamatan perjalanan wisata. Subbab ini membahas lereng, elevasi, dan arah hadap dari model elevasi digital, ketahanan jalur, serta pembandingan hasil model dengan pengukuran lapangan.
 
+![DEM atau DTM diturunkan menjadi lereng, elevasi, aspek, dan profil medan. Hasilnya, bersama jaringan jalur, tutupan lahan, dan pengukuran lapangan, dipakai untuk membandingkan gradien jalur dengan medan nyata, lalu mengevaluasi akses dan keterbatasan medan.](Gambar-5-5.png)
+
+Gambar 5.5 Analisis lereng, elevasi, dan medan pada jalur wisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

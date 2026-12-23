@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Keputusan lokasi biasanya melibatkan banyak pertimbangan yang tidak sama penting. Subbab ini membahas pembobotan, standardisasi, penggabungan kriteria, dan uji kepekaan agar hasil analisis multikriteria dapat dipertanggungjawabkan.
 
+![Kriteria lingkungan, sosial, serta akses dan ekonomi distandardisasi dan diberi bobot transparan, digabungkan dengan analisis sensitivitas, lalu menghasilkan peta prioritas untuk penilaian lanjutan.](Gambar-5-7.png)
+
+Gambar 5.7 Tahapan analisis multikriteria spasial dan uji sensitivitas. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

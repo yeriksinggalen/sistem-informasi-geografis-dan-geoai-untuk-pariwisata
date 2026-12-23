@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Evakuasi yang baik menghubungkan peringatan, waktu, dan rute yang benar-benar dapat digunakan. Subbab ini membahas waktu tempuh melalui jaringan jalan, hambatan saat kejadian, kapasitas tempat aman, serta penetapan ambang peringatan.
 
+![Data ancaman, jaringan jalan dan titik aman, serta kapasitas dan hambatan dipakai untuk mengevaluasi jalur evakuasi. Hasilnya terbagi menjadi pemicu peringatan dan rute evakuasi, lalu disampaikan kepada pengelola dan wisatawan.](Gambar-13-7.png)
+
+Gambar 13.7 Analisis jalur evakuasi dan sistem peringatan dini. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

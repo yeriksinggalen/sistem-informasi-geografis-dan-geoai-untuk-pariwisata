@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Nilai di lokasi yang berdekatan sering kali mirip. Subbab ini membahas Moran’s I dan Geary’s C untuk mengukur kemiripan tersebut, pengaruh definisi tetangga dan jumlah wilayah, serta pemakaiannya untuk memeriksa sisa galat model.
 
+![Nilai atribut per lokasi, matriks bobot spasial, serta unit dan skala analisis dipakai untuk menghitung Moran's I dan Geary's C dengan uji permutasi, lalu menafsirkan autokorelasi dan sensitivitas bobot.](Gambar-6-5.png)
+
+Gambar 6.5 Tahapan pengujian autokorelasi spasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Deteksi perubahan mencari perbedaan antara dua waktu atau lebih. Subbab ini membahas selisih nilai, perbandingan hasil klasifikasi, dan model pasangan citra, pengaruh unit pengamatan, serta perbedaan antara mendeteksi dan meramalkan perubahan.
 
+![Citra dari dua waktu dikoregistrasi dan diharmonisasi, lalu dibandingkan melalui selisih citra, klasifikasi masing-masing waktu, atau model pasangan citra. Ketiganya divalidasi dengan referensi, lalu menghasilkan peta luas dan arah perubahan.](Gambar-10-3.png)
+
+Gambar 10.3 Pendekatan deteksi perubahan multitemporal. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Risiko bencana terbentuk dari bahaya, paparan, dan kerentanan. Subbab ini membedakan ketiganya, menjelaskan tindakan yang dapat menurunkan masing-masing, serta membahas kehati-hatian dalam membaca jumlah laporan bencana.
 
+![Bahaya, paparan, kerentanan, dan ketidakpastian data masuk ke penilaian risiko, yang kemudian menghasilkan prioritas mitigasi berbasis bukti.](Gambar-13-2.png)
+
+Gambar 13.2 Bahaya, paparan, kerentanan, dan risiko bencana. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

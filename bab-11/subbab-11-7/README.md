@@ -4,6 +4,10 @@ Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
 Itinerari menghubungkan minat, waktu, dan keadaan destinasi. Subbab ini membahas mutu data rekomendasi, pengurangan antrean dan emisi, pemerataan kunjungan, serta pemeriksaan kelayakan bagi wisatawan dengan kebutuhan berbeda.
 
+![Jejak digital, jaringan dan kepadatan, serta preferensi dan kebutuhan akses dibersihkan menjadi fitur. Pemodelan arus dan optimasi urutan tempat kemudian menghasilkan itinerari yang diuji kelayakan dan kepadatannya.](Gambar-11-7.png)
+
+Gambar 11.7 Pemodelan perjalanan dan itinerari berbasis GeoAI. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah

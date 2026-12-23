@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 Hasil analisis yang telah diuji dapat membantu pengelola memilih alternatif. Subbab ini membahas syarat dan kriteria, pengaruh bobot terhadap peta prioritas, saran perjalanan, serta pemantauan setelah keputusan dijalankan.
 
+![Masalah keputusan menentukan data relevan, lalu analisis GIS atau GeoAI, uji alternatif, keputusan, dan pemantauan hasil. Umpan balik dari pemantauan kembali ke data relevan.](Gambar-1-7.png)
+
+Gambar 1.7 Pemilihan alternatif dan pemantauan keputusan destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Pengelompokan mencari kemiripan data tanpa label awal. Subbab ini membandingkan K-Means dan DBSCAN, penentuan jumlah kelompok, kecocokan algoritma dengan bentuk sebaran, serta penamaan kelompok yang tetap menjadi keputusan peneliti.
 
+![Vektor fitur, standardisasi dan jarak, serta parameter K atau eps dan min_samples masuk ke K-Means atau DBSCAN dengan uji sensitivitas, lalu menghasilkan pola klaster dan interpretasi spasial.](Gambar-8-5.png)
+
+Gambar 8.5 Pengelompokan destinasi dengan K-Means dan DBSCAN. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

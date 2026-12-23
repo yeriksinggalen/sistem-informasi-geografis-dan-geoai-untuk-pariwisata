@@ -4,6 +4,10 @@ Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
 Kanal termal mengukur suhu permukaan, yang berbeda dari suhu udara. Subbab ini membahas koreksi atmosfer dan emisivitas, pengaruh susunan ruang, perubahan jangka panjang, serta penggunaan peta suhu untuk memilih lokasi pengukuran di destinasi.
 
+![Lima tahap berurutan: data termal dan metadata sensor, koreksi atmosfer bila diperlukan, estimasi emisivitas, konversi atau pengambilan produk suhu permukaan, lalu peta LST dengan tanggal dan ketidakpastian.](Gambar-7-5.png)
+
+Gambar 7.5 Tahapan penyusunan peta suhu permukaan. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 
 ## Referensi ilmiah

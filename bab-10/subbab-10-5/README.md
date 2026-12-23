@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Pemantauan lingkungan memadukan pengamatan jangka panjang dan pengetahuan lapangan. Subbab ini membahas perubahan hutan dan pulau wisata, pembacaan arah tren bersama kekuatannya, serta kehati-hatian dalam mengaitkan peristiwa dengan perubahan lahan.
 
+![Lima tahap berurutan: citra rangkaian waktu dan data lingkungan, kendali mutu awan dan data kosong, indikator lingkungan seperti NDVI, air, dan suhu, model tren dan perubahan, lalu peta indikator dan ketidakpastian.](Gambar-10-5.png)
+
+Gambar 10.5 Pemantauan perubahan lingkungan dari waktu ke waktu. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

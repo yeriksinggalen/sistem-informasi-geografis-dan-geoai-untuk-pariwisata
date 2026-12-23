@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Kueri spasial menemukan objek menurut letaknya, sedangkan spatial join melengkapi keterangan objek berdasarkan hubungan keruangan. Subbab ini membahas keduanya, pengaruh aturan seperti within dan intersects, serta kueri yang menggabungkan ruang dan teks.
 
+![Layer lokasi destinasi dan layer wilayah atau fasilitas diperiksa sistem koordinat dan geometrinya. Bersama kriteria relasi spasial seperti intersects, within, dan nearest, keduanya masuk ke spatial join atau kueri, lalu menghasilkan atribut terhubung.](Gambar-5-2.png)
+
+Gambar 5.2 Tahapan kueri dan penggabungan spasial destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

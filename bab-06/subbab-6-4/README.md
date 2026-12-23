@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Kernel density estimation mengubah titik menjadi permukaan yang menunjukkan bagian padat dan jarang. Subbab ini membahas pengaruh bandwidth dan ukuran sel, perbandingan antarwaktu, pemisahan menurut jenis kegiatan, serta uji kestabilan pusat kepadatan.
 
+![Titik berkoordinat dan batas wilayah, sistem koordinat proyeksi dan resolusi raster, penentuan bandwidth, penghitungan kernel pada setiap sel, lalu permukaan densitas. Permukaan itu dibaca langsung dan juga melalui uji sensitivitas sebelum ditafsirkan.](Gambar-6-4.png)
+
+Gambar 6.4 Tahapan estimasi densitas kernel destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

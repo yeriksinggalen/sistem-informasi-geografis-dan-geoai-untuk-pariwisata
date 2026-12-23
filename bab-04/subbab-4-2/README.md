@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Penginderaan jauh merekam energi yang dipantulkan atau dipancarkan permukaan bumi. Subbab ini menjelaskan spektrum elektromagnetik, pantulan khas vegetasi, air, dan tanah, serta pengaruh atmosfer terhadap rekaman citra.
 
+![Lima tahap berurutan: sumber radiasi, interaksi atmosfer dan objek, sensor merekam pantulan atau pancaran, citra dan nilai piksel, lalu interpretasi objek sesuai spektrum.](Gambar-4-2.png)
+
+Gambar 4.2 Alur energi dari sumber radiasi sampai penafsiran citra. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

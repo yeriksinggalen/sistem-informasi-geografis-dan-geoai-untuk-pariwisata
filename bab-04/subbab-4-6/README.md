@@ -4,6 +4,10 @@ Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
 Kemampuan citra mengenali objek ditentukan oleh resolusi spasial, spektral, temporal, dan radiometrik. Subbab ini menjelaskan keempatnya dan cara mempertimbangkannya bersama ketika memilih sensor untuk pemantauan destinasi.
 
+![Resolusi spasial, spektral, serta temporal dan radiometrik menjadi dasar memilih sensor sesuai objek dan periode, sehingga diperoleh resolusi yang cukup untuk tujuan analisis.](Gambar-4-6.png)
+
+Gambar 4.6 Resolusi spasial, spektral, temporal, dan radiometrik dalam pemilihan sensor. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 
 ## Referensi ilmiah

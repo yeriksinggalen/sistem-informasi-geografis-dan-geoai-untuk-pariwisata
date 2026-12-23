@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 Metadata menjelaskan siapa yang membuat data, kapan, dengan cara apa, dan untuk keperluan apa. Subbab ini membahas interoperabilitas yang menuntut kesamaan makna, pengujian mutu posisi, serta pembedaan data kosong dari nilai nol.
 
+![Asal dan tanggal data, sistem koordinat, skala, dan resolusi, serta lisensi dan metode produksi diperiksa melalui uji topologi dan atribut, lalu evaluasi kelengkapan dan akurasi, sampai data siap digunakan dengan batasannya.](Gambar-3-7.png)
+
+Gambar 3.7 Pemeriksaan metadata, interoperabilitas, dan mutu data. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
 Alur kerja yang dapat diulang bermula dari rancangan yang jelas. Subbab ini membahas penyelarasan istilah, koordinat, dan skala, pembacaan data besar secara hemat, pembagian kerja QGIS dan Earth Engine, serta penyimpanan yang tertata.
 
+![Data sumber dan metadata diolah di QGIS dan Google Earth Engine, dianalisis dengan Python, divalidasi dan didokumentasikan, lalu disajikan sebagai peta dan WebGIS untuk keputusan.](Gambar-14-2.png)
+
+Gambar 14.2 Arsitektur alur analisis geospasial. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 
 ## Referensi ilmiah

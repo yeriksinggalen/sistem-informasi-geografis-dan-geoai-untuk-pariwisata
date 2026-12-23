@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Tata letak menyatukan simbol, label, legenda, dan orientasi agar peta mudah dibaca. Subbab ini membahas pilihan tersebut pada peta wisata, penggunaan ikon, serta pengujian peta kepada calon pembaca sebelum dicetak.
 
+![Pembaca dan tujuan menentukan isi utama, unsur penjelas, dan konteks peta. Ketiganya disusun dalam komposisi, lalu diuji keterbacaan dan maknanya kepada pembaca.](Gambar-2-7.png)
+
+Gambar 2.7 Komposisi tata letak dan pengujian peta kepada pembaca. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

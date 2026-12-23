@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 Data primer dikumpulkan langsung untuk menjawab pertanyaan tertentu, sedangkan data sekunder dihasilkan pihak lain untuk tujuan yang mungkin berbeda. Subbab ini membahas keterwakilan kedua jenis data dan penyelarasannya sebelum digabungkan.
 
+![Survei lapangan, data pemerintah, dan data partisipatif distandardisasi format dan sistem koordinatnya, diverifikasi posisi, waktu, kelengkapan, dan lisensinya, lalu menjadi dataset destinasi terintegrasi.](Gambar-3-2.png)
+
+Gambar 3.2 Integrasi data survei, pemerintah, dan partisipatif. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

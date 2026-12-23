@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 Perkembangan GIS bertumpu pada fungsi sebelumnya, dari pemetaan dan analisis hingga layanan peta melalui web. Subbab ini membahas perubahan tersebut, keterlibatan warga sebagai penyumbang data, serta pengolahan berskala besar melalui layanan awan dan sensor.
 
+![Pemetaan digital berkembang menjadi analisis spasial, GIS terhubung, lalu GeoAI. Garis putus-putus dari analisis spasial dan GIS terhubung menunjukkan bahwa georeferensi, metadata, dan validasi data tetap berlaku.](Gambar-1-3.png)
+
+Gambar 1.3 Perkembangan fungsi pemetaan, analisis, dan layanan GIS. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah

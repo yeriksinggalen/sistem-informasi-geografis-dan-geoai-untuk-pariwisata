@@ -4,6 +4,10 @@ Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
 Validasi prediksi harus meniru keadaan ketika keputusan dibuat. Subbab ini membahas pembagian data menurut urutan waktu, pengujian di lokasi baru, kinerja yang berbeda antarperiode, serta akibat peringatan yang keliru.
 
+![Data dibagi berurutan menjadi masa pelatihan, validasi, dan pengujian akhir. Pelatihan dipakai untuk estimasi parameter, validasi untuk pemilihan model dan kalibrasi, lalu hasil akhir dinilai dengan MAE atau RMSE dan cakupan interval prediksi.](Gambar-10-7.png)
+
+Gambar 10.7 Validasi prediksi dan pengelolaan ketidakpastian. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 
 ## Referensi ilmiah

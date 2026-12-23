@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Model vektor menyimpan objek sebagai titik, garis, dan poligon, sedangkan model raster menyimpan nilai pada sel berukuran tetap. Subbab ini membandingkan kekuatan keduanya dan cara memilih model yang sesuai dengan objek wisata yang dipetakan.
 
+![Fenomena geospasial dapat disimpan sebagai vektor untuk objek diskret seperti atraksi, jalan, dan batas, atau sebagai raster untuk variasi kontinu seperti elevasi, suhu, dan citra. Keduanya disatukan dengan menyelaraskan sistem koordinat, resolusi, dan kebutuhan analisis.](Gambar-2-2.png)
+
+Gambar 2.2 Pemilihan model vektor dan raster menurut sifat fenomena. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

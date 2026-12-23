@@ -4,6 +4,10 @@ Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
 Hasil pemantauan perlu diterjemahkan ke dalam pengaturan ruang. Subbab ini membahas zona hukum, data ekologi, penilaian ahli, pengetahuan lokal, dan lanskap budaya, serta pembagian manfaat dan tugas pengawasan dalam zonasi.
 
+![Data ekologi, zona hukum, serta akses dan pengetahuan lokal ditapis dan digabungkan, dievaluasi kesesuaiannya, diverifikasi di lapangan bersama pemangku kepentingan, lalu menjadi rekomendasi zonasi.](Gambar-12-7.png)
+
+Gambar 12.7 Integrasi konservasi dan zonasi destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 Ruang, lokasi, wilayah, dan destinasi menentukan cara suatu tempat direkam dalam GIS. Subbab ini membedakan destinasi menurut batas administratif dari destinasi fungsional yang terbentuk oleh pola perjalanan, lalu membahas akibat pilihan batas bagi kebijakan.
 
+![Ruang (posisi, jarak, keterkaitan) terbagi menjadi lokasi, wilayah, dan tempat. Ketiganya membentuk destinasi fungsional yang terdiri atas atraksi, layanan, mobilitas, dan komunitas, lalu diterjemahkan ke data GIS berupa titik, area, dan jaringan.](Gambar-1-2.png)
+
+Gambar 1.2 Ruang aktivitas dan pembentukan destinasi fungsional. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah

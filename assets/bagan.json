@@ -1,0 +1,462 @@
+{
+  "1.2": {
+    "berkas": "Gambar-1-2.png",
+    "alt": "Ruang (posisi, jarak, keterkaitan) terbagi menjadi lokasi, wilayah, dan tempat. Ketiganya membentuk destinasi fungsional yang terdiri atas atraksi, layanan, mobilitas, dan komunitas, lalu diterjemahkan ke data GIS berupa titik, area, dan jaringan.",
+    "keterangan": "Gambar 1.2 Ruang aktivitas dan pembentukan destinasi fungsional"
+  },
+  "1.3": {
+    "berkas": "Gambar-1-3.png",
+    "alt": "Pemetaan digital berkembang menjadi analisis spasial, GIS terhubung, lalu GeoAI. Garis putus-putus dari analisis spasial dan GIS terhubung menunjukkan bahwa georeferensi, metadata, dan validasi data tetap berlaku.",
+    "keterangan": "Gambar 1.3 Perkembangan fungsi pemetaan, analisis, dan layanan GIS"
+  },
+  "1.4": {
+    "berkas": "Gambar-1-4.png",
+    "alt": "Data masuk ke akuisisi dan integrasi, penyimpanan dalam basis data spasial, pengolahan, lalu keluaran berupa peta, dasbor, dan laporan. Pengguna, perangkat lunak, perangkat keras, dan prosedur mendukung akuisisi, penyimpanan, dan keluaran.",
+    "keterangan": "Gambar 1.4 Komponen GIS dan alur pengolahan data destinasi"
+  },
+  "1.5": {
+    "berkas": "Gambar-1-5.png",
+    "alt": "Geografi dan pariwisata bertemu dalam GIS. Dari GIS, data dipelajari dengan kecerdasan artifisial, lalu menghasilkan GeoAI pariwisata berupa pola spasial dan rekomendasi. GIS juga terhubung langsung ke GeoAI pariwisata.",
+    "keterangan": "Gambar 1.5 Hubungan geografi, pariwisata, dan pembelajaran dari data"
+  },
+  "1.6": {
+    "berkas": "Gambar-1-6.png",
+    "alt": "Masukan geospasial diolah melalui visi komputer, pembelajaran mesin, atau model graf. Ketiganya menghasilkan keluaran GeoAI berupa objek, prediksi, dan pola ruang, yang kemudian diperiksa melalui validasi spasial.",
+    "keterangan": "Gambar 1.6 Masukan, metode, dan pengujian hasil GeoAI"
+  },
+  "1.7": {
+    "berkas": "Gambar-1-7.png",
+    "alt": "Masalah keputusan menentukan data relevan, lalu analisis GIS atau GeoAI, uji alternatif, keputusan, dan pemantauan hasil. Umpan balik dari pemantauan kembali ke data relevan.",
+    "keterangan": "Gambar 1.7 Pemilihan alternatif dan pemantauan keputusan destinasi"
+  },
+  "2.2": {
+    "berkas": "Gambar-2-2.png",
+    "alt": "Fenomena geospasial dapat disimpan sebagai vektor untuk objek diskret seperti atraksi, jalan, dan batas, atau sebagai raster untuk variasi kontinu seperti elevasi, suhu, dan citra. Keduanya disatukan dengan menyelaraskan sistem koordinat, resolusi, dan kebutuhan analisis.",
+    "keterangan": "Gambar 2.2 Pemilihan model vektor dan raster menurut sifat fenomena"
+  },
+  "2.3": {
+    "berkas": "Gambar-2-3.png",
+    "alt": "Geometri dan atribut membentuk fitur spasial. Fitur itu memiliki topologi dan relasi spasial, yang keduanya digunakan dalam kueri spasial untuk menggabungkan, memilih, dan menghitung.",
+    "keterangan": "Gambar 2.3 Hubungan geometri, atribut, topologi, dan kueri spasial"
+  },
+  "2.4": {
+    "berkas": "Gambar-2-4.png",
+    "alt": "Urutan dari bumi, datum, koordinat geografis, proyeksi, sampai koordinat terproyeksi. Kotak samping mengingatkan pemilihan sesuai wilayah dan analisis serta transformasi datum bila diperlukan.",
+    "keterangan": "Gambar 2.4 Hubungan datum, sistem koordinat, dan proyeksi peta"
+  },
+  "2.5": {
+    "berkas": "Gambar-2-5.png",
+    "alt": "Skala, resolusi, dan akurasi bersama-sama menentukan kesesuaian data menurut tujuan, cakupan, dan kualitas, lalu menjadi dasar keputusan pemetaan.",
+    "keterangan": "Gambar 2.5 Skala, resolusi, dan akurasi sebagai dasar kesesuaian data"
+  },
+  "2.6": {
+    "berkas": "Gambar-2-6.png",
+    "alt": "Atribut yang dipetakan dibedakan menjadi kategori nominal, urutan ordinal, dan nilai numerik, masing-masing dengan simbol yang berbeda. Ketiganya masuk ke klasifikasi, lalu validasi visual kontras dan legenda.",
+    "keterangan": "Gambar 2.6 Pemilihan simbol dan klasifikasi menurut jenis atribut"
+  },
+  "2.7": {
+    "berkas": "Gambar-2-7.png",
+    "alt": "Pembaca dan tujuan menentukan isi utama, unsur penjelas, dan konteks peta. Ketiganya disusun dalam komposisi, lalu diuji keterbacaan dan maknanya kepada pembaca.",
+    "keterangan": "Gambar 2.7 Komposisi tata letak dan pengujian peta kepada pembaca"
+  },
+  "3.2": {
+    "berkas": "Gambar-3-2.png",
+    "alt": "Survei lapangan, data pemerintah, dan data partisipatif distandardisasi format dan sistem koordinatnya, diverifikasi posisi, waktu, kelengkapan, dan lisensinya, lalu menjadi dataset destinasi terintegrasi.",
+    "keterangan": "Gambar 3.2 Integrasi data survei, pemerintah, dan partisipatif"
+  },
+  "3.3": {
+    "berkas": "Gambar-3-3.png",
+    "alt": "Data BIG (geometri dan elevasi), BPS (statistik wilayah), dan SISParnas (inventaris wisata) dipadankan menurut unit wilayah, waktu, dan identitas, lalu menjadi dataset terintegrasi beserta catatan sumber dan batasan.",
+    "keterangan": "Gambar 3.3 Pemadanan data BIG, BPS, dan SISParnas"
+  },
+  "3.4": {
+    "berkas": "Gambar-3-4.png",
+    "alt": "Rencana survei, akuisisi GNSS, dan dokumentasi foto bertemu pada pemeriksaan akurasi posisi dan pengenal objek, dilanjutkan integrasi dengan basis data spasial sampai menjadi titik destinasi tervalidasi.",
+    "keterangan": "Gambar 3.4 Tahapan survei GNSS dan validasi titik destinasi"
+  },
+  "3.5": {
+    "berkas": "Gambar-3-5.png",
+    "alt": "Lima langkah berurutan: kontributor dan komunitas; perekaman geometri, atribut, dan waktu; peninjauan riwayat dan konsistensi; pembandingan dengan data lapangan atau resmi; penggunaan dengan dokumentasi lisensi.",
+    "keterangan": "Gambar 3.5 Alur pemeriksaan dan pemakaian data OpenStreetMap"
+  },
+  "3.6": {
+    "berkas": "Gambar-3-6.png",
+    "alt": "Data vektor, data atribut, dan referensi spasial diimpor dan divalidasi di PostGIS, dilanjutkan kueri spasial dengan indeks dan relasi, lalu menjadi layanan dan analisis data terstruktur.",
+    "keterangan": "Gambar 3.6 Alur data vektor dan atribut ke basis data PostGIS"
+  },
+  "3.7": {
+    "berkas": "Gambar-3-7.png",
+    "alt": "Asal dan tanggal data, sistem koordinat, skala, dan resolusi, serta lisensi dan metode produksi diperiksa melalui uji topologi dan atribut, lalu evaluasi kelengkapan dan akurasi, sampai data siap digunakan dengan batasannya.",
+    "keterangan": "Gambar 3.7 Pemeriksaan metadata, interoperabilitas, dan mutu data"
+  },
+  "4.2": {
+    "berkas": "Gambar-4-2.png",
+    "alt": "Lima tahap berurutan: sumber radiasi, interaksi atmosfer dan objek, sensor merekam pantulan atau pancaran, citra dan nilai piksel, lalu interpretasi objek sesuai spektrum.",
+    "keterangan": "Gambar 4.2 Alur energi dari sumber radiasi sampai penafsiran citra"
+  },
+  "4.3": {
+    "berkas": "Gambar-4-3.png",
+    "alt": "Sensor optik, radar SAR, dan DEM diolah menurut jenis sensornya, dianalisis dan divalidasi sesuai kebutuhan, lalu menghasilkan informasi vegetasi, air, medan, dan keterpaparan.",
+    "keterangan": "Gambar 4.3 Peran sensor optik, radar, dan model elevasi"
+  },
+  "4.4": {
+    "berkas": "Gambar-4-4.png",
+    "alt": "Sentinel, Landsat, dan DEM dipertimbangkan menurut ukuran objek, periode, dan fenomena, diuji pada referensi independen, lalu dipilih sesuai kebutuhan, bukan hanya resolusi tertinggi.",
+    "keterangan": "Gambar 4.4 Pertimbangan pemilihan data Sentinel, Landsat, dan DEM"
+  },
+  "4.5": {
+    "berkas": "Gambar-4-5.png",
+    "alt": "Enam tahap berurutan: koleksi citra; koreksi radiometrik, atmosfer, atau geometrik; masking awan dan piksel tidak valid; mosaik atau komposit; validasi dan pencatatan piksel kosong; citra siap analisis beserta metadata.",
+    "keterangan": "Gambar 4.5 Tahapan koreksi, masking, dan penyusunan komposit citra"
+  },
+  "4.6": {
+    "berkas": "Gambar-4-6.png",
+    "alt": "Resolusi spasial, spektral, serta temporal dan radiometrik menjadi dasar memilih sensor sesuai objek dan periode, sehingga diperoleh resolusi yang cukup untuk tujuan analisis.",
+    "keterangan": "Gambar 4.6 Resolusi spasial, spektral, temporal, dan radiometrik dalam pemilihan sensor"
+  },
+  "4.7": {
+    "berkas": "Gambar-4-7.png",
+    "alt": "Lima tahap berurutan: citra terkoreksi; interpretasi warna, bentuk, dan tekstur; klasifikasi atau identifikasi; pembandingan dengan sampel lapangan independen; matriks akurasi dan batasan.",
+    "keterangan": "Gambar 4.7 Interpretasi citra dan validasi dengan sampel lapangan"
+  },
+  "5.2": {
+    "berkas": "Gambar-5-2.png",
+    "alt": "Layer lokasi destinasi dan layer wilayah atau fasilitas diperiksa sistem koordinat dan geometrinya. Bersama kriteria relasi spasial seperti intersects, within, dan nearest, keduanya masuk ke spatial join atau kueri, lalu menghasilkan atribut terhubung.",
+    "keterangan": "Gambar 5.2 Tahapan kueri dan penggabungan spasial destinasi"
+  },
+  "5.3": {
+    "berkas": "Gambar-5-3.png",
+    "alt": "Lima tahap berurutan: lokasi objek wisata, penetapan sistem koordinat dan satuan jarak, pembuatan penyangga menurut radius, overlay fasilitas dan batas, lalu ringkasan kedekatan yang bukan waktu tempuh.",
+    "keterangan": "Gambar 5.3 Tahapan analisis penyangga di sekitar objek wisata"
+  },
+  "5.4": {
+    "berkas": "Gambar-5-4.png",
+    "alt": "Layer topografi, penggunaan lahan, serta akses dan kendala disamakan sistem koordinat, cakupan, resolusi, dan definisi kelasnya, digabungkan melalui overlay, lalu menjadi peta kesesuaian indikatif beserta batasan data.",
+    "keterangan": "Gambar 5.4 Penggabungan lapisan dalam analisis kesesuaian wilayah"
+  },
+  "5.5": {
+    "berkas": "Gambar-5-5.png",
+    "alt": "DEM atau DTM diturunkan menjadi lereng, elevasi, aspek, dan profil medan. Hasilnya, bersama jaringan jalur, tutupan lahan, dan pengukuran lapangan, dipakai untuk membandingkan gradien jalur dengan medan nyata, lalu mengevaluasi akses dan keterbatasan medan.",
+    "keterangan": "Gambar 5.5 Analisis lereng, elevasi, dan medan pada jalur wisata"
+  },
+  "5.6": {
+    "berkas": "Gambar-5-6.png",
+    "alt": "Jaringan jalan dan hambatan perjalanan membentuk topologi dan impedansi jaringan. Bersama titik asal dan tujuan, jaringan itu dipakai untuk analisis rute dan wilayah pelayanan, lalu menghasilkan aksesibilitas dengan skenario teruji.",
+    "keterangan": "Gambar 5.6 Analisis jaringan dan wilayah pelayanan destinasi"
+  },
+  "5.7": {
+    "berkas": "Gambar-5-7.png",
+    "alt": "Kriteria lingkungan, sosial, serta akses dan ekonomi distandardisasi dan diberi bobot transparan, digabungkan dengan analisis sensitivitas, lalu menghasilkan peta prioritas untuk penilaian lanjutan.",
+    "keterangan": "Gambar 5.7 Tahapan analisis multikriteria spasial dan uji sensitivitas"
+  },
+  "6.2": {
+    "berkas": "Gambar-6-2.png",
+    "alt": "Tiga kotak berisi titik. Pola mengelompok memiliki jarak antartitik yang dekat, pola acak tidak memperlihatkan susunan teratur, dan pola merata memiliki jarak antartitik yang relatif seragam.",
+    "keterangan": "Gambar 6.2 Bentuk umum pola persebaran destinasi wisata"
+  },
+  "6.3": {
+    "berkas": "Gambar-6-3.png",
+    "alt": "Lima tahap berurutan: titik dan batas wilayah studi, penghitungan jarak tetangga terdekat, pembandingan jarak observasi dan ekspektasi acak, nilai rasio dan uji signifikansi, lalu interpretasi pola dengan batasan luas wilayah.",
+    "keterangan": "Gambar 6.3 Tahapan analisis tetangga terdekat pada titik wisata"
+  },
+  "6.4": {
+    "berkas": "Gambar-6-4.png",
+    "alt": "Titik berkoordinat dan batas wilayah, sistem koordinat proyeksi dan resolusi raster, penentuan bandwidth, penghitungan kernel pada setiap sel, lalu permukaan densitas. Permukaan itu dibaca langsung dan juga melalui uji sensitivitas sebelum ditafsirkan.",
+    "keterangan": "Gambar 6.4 Tahapan estimasi densitas kernel destinasi"
+  },
+  "6.5": {
+    "berkas": "Gambar-6-5.png",
+    "alt": "Nilai atribut per lokasi, matriks bobot spasial, serta unit dan skala analisis dipakai untuk menghitung Moran's I dan Geary's C dengan uji permutasi, lalu menafsirkan autokorelasi dan sensitivitas bobot.",
+    "keterangan": "Gambar 6.5 Tahapan pengujian autokorelasi spasial"
+  },
+  "6.6": {
+    "berkas": "Gambar-6-6.png",
+    "alt": "Lima tahap berurutan: nilai atribut spasial, penentuan bobot dan tetangga, penghitungan statistik lokal, uji signifikansi dan koreksi multipel, lalu peta klaster dan pencilan yang terverifikasi.",
+    "keterangan": "Gambar 6.6 Tahapan analisis hotspot dan klaster spasial"
+  },
+  "6.7": {
+    "berkas": "Gambar-6-7.png",
+    "alt": "Variabel dependen, prediktor spasial, serta koordinat dan struktur tetangga dipakai untuk membandingkan model global dan lokal dengan validasi spasial, lalu menghasilkan koefisien, residual, dan ketidakpastian.",
+    "keterangan": "Gambar 6.7 Pemodelan regresi spasial dalam kajian pariwisata"
+  },
+  "7.2": {
+    "berkas": "Gambar-7-2.png",
+    "alt": "Kanal merah, inframerah dekat, dan biru (untuk EVI) melewati masking awan dan kalkulasi rasio indeks, lalu menjadi peta indeks dan distribusi vegetasi.",
+    "keterangan": "Gambar 7.2 Tahapan penghitungan indeks vegetasi"
+  },
+  "7.3": {
+    "berkas": "Gambar-7-3.png",
+    "alt": "Kanal hijau, inframerah dekat atau gelombang pendek, serta masking awan dan bayangan dipakai untuk menghitung NDWI atau MNDWI, lalu menentukan ambang air dan memvalidasi lokasi.",
+    "keterangan": "Gambar 7.3 Tahapan pemetaan indeks air dan validasinya"
+  },
+  "7.4": {
+    "berkas": "Gambar-7-4.png",
+    "alt": "Kanal SWIR, kanal NIR, serta masking dan data referensi dipakai untuk menghitung NDBI dan menguji kelas. Hasilnya berupa pola indeks kawasan terbangun, bukan kelas final.",
+    "keterangan": "Gambar 7.4 Tahapan penyusunan indeks lahan terbangun"
+  },
+  "7.5": {
+    "berkas": "Gambar-7-5.png",
+    "alt": "Lima tahap berurutan: data termal dan metadata sensor, koreksi atmosfer bila diperlukan, estimasi emisivitas, konversi atau pengambilan produk suhu permukaan, lalu peta LST dengan tanggal dan ketidakpastian.",
+    "keterangan": "Gambar 7.5 Tahapan penyusunan peta suhu permukaan"
+  },
+  "7.6": {
+    "berkas": "Gambar-7-6.png",
+    "alt": "Citra reflektansi, DSM atau DEM, serta ukuran jendela dan resolusi dipakai untuk menurunkan tekstur, bentuk, elevasi, dan lereng, lalu menjadi kumpulan fitur yang konsisten.",
+    "keterangan": "Gambar 7.6 Ekstraksi fitur tekstur dan topografi"
+  },
+  "7.7": {
+    "berkas": "Gambar-7-7.png",
+    "alt": "Lima tahap berurutan: citra waktu awal dan akhir; penyamaan sistem koordinat, resolusi, dan masking; klasifikasi atau pembandingan indeks; matriks perubahan dan luas; validasi perubahan dan batasannya.",
+    "keterangan": "Gambar 7.7 Tahapan deteksi perubahan tutupan lahan"
+  },
+  "8.2": {
+    "berkas": "Gambar-8-2.png",
+    "alt": "Raster dan fitur spektral, data vektor dan atribut, serta konteks tetangga melewati ekstraksi dan standardisasi fitur, lalu menjadi tabel fitur atau tensor untuk model.",
+    "keterangan": "Gambar 8.2 Penyusunan fitur dan representasi data geospasial"
+  },
+  "8.3": {
+    "berkas": "Gambar-8-3.png",
+    "alt": "Data citra, fitur spektral, dan label kelas dipisahkan menjadi data latih dan validasi. Random Forest memilih kelas melalui voting pohon keputusan, sedangkan Support Vector Machine menentukan batas keputusan. Keduanya dievaluasi pada data terpisah, lalu model dipilih sesuai tujuan.",
+    "keterangan": "Gambar 8.3 Klasifikasi geospasial dengan Random Forest dan SVM"
+  },
+  "8.4": {
+    "berkas": "Gambar-8-4.png",
+    "alt": "Lima tahap berurutan: prediktor dan target, pemisahan data latih dan validasi spasial, pelatihan model regresi, evaluasi MAE atau RMSE dan residual, lalu peta prediksi dengan batas generalisasi.",
+    "keterangan": "Gambar 8.4 Tahapan regresi dan prediksi spasial"
+  },
+  "8.5": {
+    "berkas": "Gambar-8-5.png",
+    "alt": "Vektor fitur, standardisasi dan jarak, serta parameter K atau eps dan min_samples masuk ke K-Means atau DBSCAN dengan uji sensitivitas, lalu menghasilkan pola klaster dan interpretasi spasial.",
+    "keterangan": "Gambar 8.5 Pengelompokan destinasi dengan K-Means dan DBSCAN"
+  },
+  "8.6": {
+    "berkas": "Gambar-8-6.png",
+    "alt": "Lima tahap berurutan: definisi target dan fitur, pemisahan data latih dan validasi spasial, pemilihan fitur dan penyetelan dalam data latih, evaluasi pada data terpisah, lalu model dan parameter yang terdokumentasi.",
+    "keterangan": "Gambar 8.6 Pemilihan fitur dan penyetelan hiperparameter"
+  },
+  "8.7": {
+    "berkas": "Gambar-8-7.png",
+    "alt": "Lima tahap berurutan: data berautokorelasi, pembagian data per blok atau lokasi, pelatihan tanpa informasi dari blok uji, pengujian pada lokasi independen, lalu laporan metrik dan keterbatasan transfer.",
+    "keterangan": "Gambar 8.7 Pembagian data untuk validasi model spasial"
+  },
+  "9.2": {
+    "berkas": "Gambar-9-2.png",
+    "alt": "Citra multispektral dipotong dan dinormalisasi, lalu diolah jaringan saraf menjadi representasi fitur. Referensi spasial disimpan pada jalur terpisah dan bertemu kembali dengan representasi itu pada tahap lokalisasi dan interpretasi.",
+    "keterangan": "Gambar 9.2 Jaringan saraf dan representasi citra"
+  },
+  "9.3": {
+    "berkas": "Gambar-9-3.png",
+    "alt": "Potongan citra melewati konvolusi, aktivasi nonlinear, dan pooling atau stride, lalu menjadi peta fitur untuk prediksi. Keterangan samping menyebut tepi, tekstur, dan pola spektral pada konvolusi serta tingkat fitur yang lebih tinggi pada tahap berikutnya.",
+    "keterangan": "Gambar 9.3 Alur kerja CNN untuk ekstraksi fitur citra"
+  },
+  "9.4": {
+    "berkas": "Gambar-9-4.png",
+    "alt": "Citra udara tergeoreferensi dipotong dan diskalakan, lalu masuk ke detektor objek. Prediksi kelas dan prediksi kotak pembatas digabungkan dan disaring duplikasinya, lalu menjadi objek terlokalisasi untuk layer GIS.",
+    "keterangan": "Gambar 9.4 Tahapan deteksi objek pada citra geospasial"
+  },
+  "9.5": {
+    "berkas": "Gambar-9-5.png",
+    "alt": "Bentuk U dengan tiga penyandi di sisi kiri yang menurunkan resolusi, bottleneck di dasar, dan tiga pemulih di sisi kanan sampai masker kelas per piksel. Skip connection menghubungkan setiap penyandi dengan pasangannya.",
+    "keterangan": "Gambar 9.5 Arsitektur U-Net untuk segmentasi citra"
+  },
+  "9.6": {
+    "berkas": "Gambar-9-6.png",
+    "alt": "Citra satelit atau udara dibagi menjadi potongan dengan embedding dan posisi, lalu masuk ke transformer encoder bersama bobot pra-latih dari data penginderaan jauh. Model kemudian diadaptasi untuk klasifikasi, segmentasi, atau deteksi.",
+    "keterangan": "Gambar 9.6 Transformer dan model fondasi untuk citra spasial"
+  },
+  "9.7": {
+    "berkas": "Gambar-9-7.png",
+    "alt": "Model terlatih diperiksa melalui evaluasi kinerja, interpretabilitas, dan generalisasi. Kesalahan diperiksa menurut kelas dan wilayah, lalu diputuskan apakah model layak digunakan atau perlu revisi.",
+    "keterangan": "Gambar 9.7 Evaluasi dan generalisasi model deep learning"
+  },
+  "10.2": {
+    "berkas": "Gambar-10-2.png",
+    "alt": "Citra atau pengamatan dari waktu pertama sampai waktu ke-n melewati harmonisasi koordinat, resolusi, waktu, dan data hilang, lalu membentuk kubus spasial-temporal yang memuat x, y, kanal, dan waktu.",
+    "keterangan": "Gambar 10.2 Penyusunan data dan citra multitemporal"
+  },
+  "10.3": {
+    "berkas": "Gambar-10-3.png",
+    "alt": "Citra dari dua waktu dikoregistrasi dan diharmonisasi, lalu dibandingkan melalui selisih citra, klasifikasi masing-masing waktu, atau model pasangan citra. Ketiganya divalidasi dengan referensi, lalu menghasilkan peta luas dan arah perubahan.",
+    "keterangan": "Gambar 10.3 Pendekatan deteksi perubahan multitemporal"
+  },
+  "10.4": {
+    "berkas": "Gambar-10-4.png",
+    "alt": "Rangkaian pengamatan berurutan diuraikan menjadi tren jangka panjang, pola musiman yang berulang, dan residual. Ketiganya dibaca bersama untuk menafsirkan pola dan anomali.",
+    "keterangan": "Gambar 10.4 Penguraian tren dan pola musiman"
+  },
+  "10.5": {
+    "berkas": "Gambar-10-5.png",
+    "alt": "Lima tahap berurutan: citra rangkaian waktu dan data lingkungan, kendali mutu awan dan data kosong, indikator lingkungan seperti NDVI, air, dan suhu, model tren dan perubahan, lalu peta indikator dan ketidakpastian.",
+    "keterangan": "Gambar 10.5 Pemantauan perubahan lingkungan dari waktu ke waktu"
+  },
+  "10.6": {
+    "berkas": "Gambar-10-6.png",
+    "alt": "Fitur spasial dan fitur temporal masuk ke ekstraksi fitur, lalu model menghasilkan prediksi pada waktu t+h. Set uji masa depan berada di luar pelatihan dan hanya dipakai untuk evaluasi.",
+    "keterangan": "Gambar 10.6 Tahapan prediksi spasial-temporal"
+  },
+  "10.7": {
+    "berkas": "Gambar-10-7.png",
+    "alt": "Data dibagi berurutan menjadi masa pelatihan, validasi, dan pengujian akhir. Pelatihan dipakai untuk estimasi parameter, validasi untuk pemilihan model dan kalibrasi, lalu hasil akhir dinilai dengan MAE atau RMSE dan cakupan interval prediksi.",
+    "keterangan": "Gambar 10.7 Validasi prediksi dan pengelolaan ketidakpastian"
+  },
+  "11.2": {
+    "berkas": "Gambar-11-2.png",
+    "alt": "Lima tahap berurutan: data perjalanan anonim atau agregat; validasi waktu, lokasi, dan persetujuan; rekonstruksi lintasan atau aliran; analisis rute, kunjungan, dan durasi; ringkasan mobilitas tanpa identitas individu.",
+    "keterangan": "Gambar 11.2 Tahapan analisis data GPS dan mobilitas wisatawan"
+  },
+  "11.3": {
+    "berkas": "Gambar-11-3.png",
+    "alt": "Segmen jalan, simpang dan konektivitas, serta biaya waktu atau jarak dan arah perjalanan dibangun menjadi graf yang diperiksa topologinya, lalu menjadi jaringan siap analisis aksesibilitas.",
+    "keterangan": "Gambar 11.3 Tahapan penyusunan jaringan dan topologi jalan"
+  },
+  "11.4": {
+    "berkas": "Gambar-11-4.png",
+    "alt": "Jaringan pejalan kaki, halte dan jadwal angkutan, serta kebutuhan aksesibilitas pengguna digabungkan dalam jaringan antarmoda. Penghitungan rute dan evaluasi hambatan kemudian menentukan prioritas perbaikan akses.",
+    "keterangan": "Gambar 11.4 Integrasi akses pejalan kaki dan transportasi publik"
+  },
+  "11.5": {
+    "berkas": "Gambar-11-5.png",
+    "alt": "Lima tahap berurutan: graf berbiaya nonnegatif, titik asal dan tujuan, Dijkstra atau A* sesuai biaya dan heuristik, validasi rute serta pembatas, lalu rute minimum pada jaringan yang dimodelkan.",
+    "keterangan": "Gambar 11.5 Tahapan pencarian rute dengan Dijkstra dan A*"
+  },
+  "11.6": {
+    "berkas": "Gambar-11-6.png",
+    "alt": "Titik asal dan fasilitas, jaringan dan hambatan, serta ambang waktu dan moda dipakai untuk menghitung biaya perjalanan minimum, membentuk area isochrone, menumpangkan fasilitas dan permintaan, lalu mengenali kesenjangan layanan.",
+    "keterangan": "Gambar 11.6 Analisis isochrone dan jangkauan layanan wisata"
+  },
+  "11.7": {
+    "berkas": "Gambar-11-7.png",
+    "alt": "Jejak digital, jaringan dan kepadatan, serta preferensi dan kebutuhan akses dibersihkan menjadi fitur. Pemodelan arus dan optimasi urutan tempat kemudian menghasilkan itinerari yang diuji kelayakan dan kepadatannya.",
+    "keterangan": "Gambar 11.7 Pemodelan perjalanan dan itinerari berbasis GeoAI"
+  },
+  "12.2": {
+    "berkas": "Gambar-12-2.png",
+    "alt": "Dimensi lingkungan, ekonomi lokal, serta sosial dan akses diterjemahkan ke definisi indikator, satuan, waktu, dan bobot, lalu menjadi matriks indikator yang dapat diaudit.",
+    "keterangan": "Gambar 12.2 Indikator spasial keberlanjutan destinasi"
+  },
+  "12.3": {
+    "berkas": "Gambar-12-3.png",
+    "alt": "Kapasitas ruang dan layanan, pola pengunjung, serta batas ekologis dan sosial dipakai untuk membandingkan permintaan dengan kapasitas, lalu menghasilkan skenario pengelolaan dan ketidakpastian.",
+    "keterangan": "Gambar 12.3 Analisis daya dukung kawasan wisata"
+  },
+  "12.4": {
+    "berkas": "Gambar-12-4.png",
+    "alt": "Lima tahap berurutan: citra dan catatan biodiversitas, masking dan indikator habitat, analisis tren vegetasi atau fragmentasi, validasi observasi lapangan, lalu peta indikator kondisi ekosistem.",
+    "keterangan": "Gambar 12.4 Pemantauan vegetasi dan biodiversitas"
+  },
+  "12.5": {
+    "berkas": "Gambar-12-5.png",
+    "alt": "Lima tahap berurutan: citra dan kelas tutupan lahan, penyamaan cakupan dan periode, deteksi transisi kelas, pembandingan dengan rencana ruang atau sumber lain, lalu indikator tekanan pembangunan.",
+    "keterangan": "Gambar 12.5 Perubahan lahan dan tekanan pembangunan"
+  },
+  "12.6": {
+    "berkas": "Gambar-12-6.png",
+    "alt": "Pengamatan arus dan okupansi, batas ruang dan kapasitas, serta persepsi warga digabungkan menurut ruang dan waktu. Hotspot kepadatan dan tekanan diuji terhadap ambang lokal, lalu menghasilkan tindakan terarah seperti pembatasan, pengalihan, dan pemantauan ulang.",
+    "keterangan": "Gambar 12.6 Pemantauan kepadatan wisatawan dan overtourism"
+  },
+  "12.7": {
+    "berkas": "Gambar-12-7.png",
+    "alt": "Data ekologi, zona hukum, serta akses dan pengetahuan lokal ditapis dan digabungkan, dievaluasi kesesuaiannya, diverifikasi di lapangan bersama pemangku kepentingan, lalu menjadi rekomendasi zonasi.",
+    "keterangan": "Gambar 12.7 Integrasi konservasi dan zonasi destinasi"
+  },
+  "13.2": {
+    "berkas": "Gambar-13-2.png",
+    "alt": "Bahaya, paparan, kerentanan, dan ketidakpastian data masuk ke penilaian risiko, yang kemudian menghasilkan prioritas mitigasi berbasis bukti.",
+    "keterangan": "Gambar 13.2 Bahaya, paparan, kerentanan, dan risiko bencana"
+  },
+  "13.3": {
+    "berkas": "Gambar-13-3.png",
+    "alt": "Tiga jalur terpisah: data hujan, debit, dan DEM untuk model banjir; DEM, geologi, hujan, dan inventaris untuk model longsor; pasang, gelombang, elevasi, dan garis pantai untuk model pesisir. Ketiganya divalidasi, lalu menjadi peta bahaya terpisah untuk analisis paparan.",
+    "keterangan": "Gambar 13.3 Pemetaan bahaya banjir, longsor, dan pesisir"
+  },
+  "13.4": {
+    "berkas": "Gambar-13-4.png",
+    "alt": "Citra sebelum dan setelah kejadian diprapengolahan, lalu dianalisis menurut kejadian: klasifikasi air SAR untuk banjir, deformasi InSAR untuk gempa, dan area terbakar untuk kebakaran. Hasilnya dibandingkan dengan bukti lapangan sampai menjadi peta kejadian.",
+    "keterangan": "Gambar 13.4 Penginderaan jauh untuk pemantauan kejadian bencana"
+  },
+  "13.5": {
+    "berkas": "Gambar-13-5.png",
+    "alt": "Inventaris kejadian dan variabel lingkungan diharmonisasi menjadi fitur, dipakai untuk pelatihan dan penyetelan model, divalidasi secara spasial dengan recall, AUC, dan F1, lalu menghasilkan peta kerawanan dan ketidakpastian.",
+    "keterangan": "Gambar 13.5 Pemodelan kerawanan dengan machine learning"
+  },
+  "13.6": {
+    "berkas": "Gambar-13-6.png",
+    "alt": "Keluaran model, citra satelit bertanggal, dan catatan kejadian disamakan lokasi, periode, dan satuannya, lalu diperiksa kesesuaiannya. Hasilnya berupa bukti konsisten, berbeda, atau belum tersedia.",
+    "keterangan": "Gambar 13.6 Integrasi bukti kejadian dan validasi"
+  },
+  "13.7": {
+    "berkas": "Gambar-13-7.png",
+    "alt": "Data ancaman, jaringan jalan dan titik aman, serta kapasitas dan hambatan dipakai untuk mengevaluasi jalur evakuasi. Hasilnya terbagi menjadi pemicu peringatan dan rute evakuasi, lalu disampaikan kepada pengelola dan wisatawan.",
+    "keterangan": "Gambar 13.7 Analisis jalur evakuasi dan sistem peringatan dini"
+  },
+  "14.2": {
+    "berkas": "Gambar-14-2.png",
+    "alt": "Data sumber dan metadata diolah di QGIS dan Google Earth Engine, dianalisis dengan Python, divalidasi dan didokumentasikan, lalu disajikan sebagai peta dan WebGIS untuk keputusan.",
+    "keterangan": "Gambar 14.2 Arsitektur alur analisis geospasial"
+  },
+  "14.3": {
+    "berkas": "Gambar-14-3.png",
+    "alt": "Lima tahap berurutan: proyek QGIS dengan layer dan sistem koordinat, parameter analisis terdokumentasi, skrip PyQGIS, layer hasil dan log proses, lalu layout QGIS dan ekspor.",
+    "keterangan": "Gambar 14.3 Integrasi QGIS dan PyQGIS"
+  },
+  "14.4": {
+    "berkas": "Gambar-14-4.png",
+    "alt": "Wilayah kajian dan periode serta koleksi citra disaring, dimasking, dan dikomposit, dilanjutkan ekstraksi fitur dan reduksi spasial, validasi dan penyimpanan, lalu keluaran GeoTIFF atau tabel untuk QGIS dan Python.",
+    "keterangan": "Gambar 14.4 Pengolahan data berskala besar dengan Google Earth Engine"
+  },
+  "14.5": {
+    "berkas": "Gambar-14-5.png",
+    "alt": "Lima tahap berurutan: dataset dan metadata; pembacaan, validasi sistem koordinat, dan pembersihan; GeoPandas, Rasterio, dan pustaka terkait; analisis dan evaluasi hasil; ekspor, log versi, dan reproduksi.",
+    "keterangan": "Gambar 14.5 Pemodelan dengan Python dan pustaka geospasial"
+  },
+  "14.6": {
+    "berkas": "Gambar-14-6.png",
+    "alt": "Layer geospasial dan hasil analisis masuk ke basis data atau layanan spasial, lalu API dan pengaturan hak akses, yang melayani WebGIS berisi peta dan filter serta dashboard berisi grafik dan ringkasan.",
+    "keterangan": "Gambar 14.6 WebGIS, API, dan dashboard spasial interaktif"
+  },
+  "14.7": {
+    "berkas": "Gambar-14-7.png",
+    "alt": "Tujuan dan kriteria keputusan serta data spasial masuk ke model skenario, pilihan dan sensitivitas dibandingkan, ditinjau pemangku kepentingan, lalu menjadi rekomendasi dan dokumentasi keputusan.",
+    "keterangan": "Gambar 14.7 Sistem pendukung keputusan dan analisis skenario"
+  },
+  "15.2": {
+    "berkas": "Gambar-15-2.png",
+    "alt": "Lima tahap berurutan: data lokasi yang diperlukan, minimisasi data dan tujuan sah, agregasi atau anonimisasi sesuai risiko, pemeriksaan risiko reidentifikasi, lalu publikasi terbatas sesuai izin.",
+    "keterangan": "Gambar 15.2 Etika data geospasial dan privasi lokasi"
+  },
+  "15.3": {
+    "berkas": "Gambar-15-3.png",
+    "alt": "Cakupan data, representasi kelompok dan wilayah, serta prediksi model diuji performanya antarwilayah. Kesenjangan dan penyebabnya dikenali, lalu ditindaklanjuti dengan perbaikan data atau model dan pelaporan.",
+    "keterangan": "Gambar 15.3 Bias spasial, ketidakpastian, dan keadilan"
+  },
+  "15.4": {
+    "berkas": "Gambar-15-4.png",
+    "alt": "Model GeoAI dan keluarannya dijelaskan melalui analisis fitur global dan penjelasan lokal. Keduanya divalidasi kestabilannya, lalu ditafsirkan manusia beserta batas penggunaannya.",
+    "keterangan": "Gambar 15.4 Explainable GeoAI dan transparansi model"
+  },
+  "15.5": {
+    "berkas": "Gambar-15-5.png",
+    "alt": "Hak akses dan izin, klasifikasi sensitivitas, serta penyimpanan dan keamanan dicatat dalam dokumentasi lisensi, minimisasi, dan kontrol akses, lalu menghasilkan distribusi yang sah dan dapat diaudit.",
+    "keterangan": "Gambar 15.5 Keamanan, lisensi, dan kedaulatan data"
+  },
+  "15.6": {
+    "berkas": "Gambar-15-6.png",
+    "alt": "Data dan metadata bersama skrip dan parameter dijalankan dalam lingkungan eksekusi yang versinya tercatat, direplikasi dan dibandingkan hasilnya, lalu disimpan sebagai arsip dengan batas lisensi dan deklarasi.",
+    "keterangan": "Gambar 15.6 Reproduksibilitas penelitian GeoAI"
+  },
+  "15.7": {
+    "berkas": "Gambar-15-7.png",
+    "alt": "Pertanyaan pengguna direncanakan oleh agen AI, yang memakai pustaka data dan API serta model spasial atau digital twin. Sumber, validasi, dan izin diperiksa sebelum menjadi jawaban yang ditinjau manusia.",
+    "keterangan": "Gambar 15.7 Generative AI, agen geospasial, dan digital twins"
+  },
+  "15.8": {
+    "berkas": "Gambar-15-8.png",
+    "alt": "Lima tahap berurutan: masalah nyata destinasi; kompetensi GIS dan GeoAI; riset, eksperimen, dan evaluasi; komunikasi dan etika profesional; agenda pengembangan berkelanjutan.",
+    "keterangan": "Gambar 15.8 Agenda riset dan kompetensi masa depan GeoAI"
+  },
+  "15.9": {
+    "berkas": "Gambar-15-9.png",
+    "alt": "Lima tahap berurutan: sistem GeoAI destinasi; audit data dan lisensi; audit model, bias, dan keamanan; uji keterulangan dan dampak keputusan; temuan, perbaikan, dan dokumentasi.",
+    "keterangan": "Gambar 15.9 Audit sistem GeoAI untuk pengelolaan destinasi"
+  }
+}

@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 GIS memerlukan data, basis data spasial, perangkat keras, perangkat lunak, dan pengguna. Subbab ini membahas identitas objek, penyimpanan geometri dan atribut, analisis, serta kemampuan pengguna menafsirkan informasi sebagai satu susunan kerja.
 
+![Data masuk ke akuisisi dan integrasi, penyimpanan dalam basis data spasial, pengolahan, lalu keluaran berupa peta, dasbor, dan laporan. Pengguna, perangkat lunak, perangkat keras, dan prosedur mendukung akuisisi, penyimpanan, dan keluaran.](Gambar-1-4.png)
+
+Gambar 1.4 Komponen GIS dan alur pengolahan data destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
 Analisis tetangga terdekat membandingkan jarak rata-rata antartitik dengan jarak yang diharapkan pada sebaran acak. Subbab ini membahas cara membaca rasionya, perlunya ukuran pembanding, pengaruh batas wilayah, serta urutan terbentuknya titik.
 
+![Lima tahap berurutan: titik dan batas wilayah studi, penghitungan jarak tetangga terdekat, pembandingan jarak observasi dan ekspektasi acak, nilai rasio dan uji signifikansi, lalu interpretasi pola dengan batasan luas wilayah.](Gambar-6-3.png)
+
+Gambar 6.3 Tahapan analisis tetangga terdekat pada titik wisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Penjelasan model membantu pengguna menilai alasan di balik hasil. Subbab ini membahas penjelasan global dan lokal, uji kestabilannya, bentuk yang mudah dipahami, serta batasnya sebagai bukti hubungan sebab-akibat.
 
+![Model GeoAI dan keluarannya dijelaskan melalui analisis fitur global dan penjelasan lokal. Keduanya divalidasi kestabilannya, lalu ditafsirkan manusia beserta batas penggunaannya.](Gambar-15-4.png)
+
+Gambar 15.4 Explainable GeoAI dan transparansi model. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

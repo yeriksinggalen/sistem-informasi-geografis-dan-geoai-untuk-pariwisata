@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 Data yang belum tersedia pada lembaga resmi perlu dikumpulkan melalui survei. Subbab ini membahas ketelitian GPS dan GNSS, tahapan survei lapangan, pencatatan luring, serta perbedaan makna antara titik survei dan geotag media sosial.
 
+![Rencana survei, akuisisi GNSS, dan dokumentasi foto bertemu pada pemeriksaan akurasi posisi dan pengenal objek, dilanjutkan integrasi dengan basis data spasial sampai menjadi titik destinasi tervalidasi.](Gambar-3-4.png)
+
+Gambar 3.4 Tahapan survei GNSS dan validasi titik destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

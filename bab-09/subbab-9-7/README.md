@@ -4,6 +4,10 @@ Bab 09: Deep Learning dan Computer Vision Geospasial
 
 Beragamnya arsitektur menuntut cara penilaian yang setara. Subbab ini membahas pembandingan dengan model sederhana, pembagian data, interpretabilitas, dan generalisasi, serta pemeriksaan di lapangan sebelum model dipakai.
 
+![Model terlatih diperiksa melalui evaluasi kinerja, interpretabilitas, dan generalisasi. Kesalahan diperiksa menurut kelas dan wilayah, lalu diputuskan apakah model layak digunakan atau perlu revisi.](Gambar-9-7.png)
+
+Gambar 9.7 Evaluasi dan generalisasi model deep learning. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 
 ## Referensi ilmiah

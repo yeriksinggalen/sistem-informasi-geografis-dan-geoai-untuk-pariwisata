@@ -4,6 +4,10 @@ Bab 08: Machine Learning untuk Analisis Geospasial
 
 Random Forest menggabungkan keputusan banyak pohon, sedangkan support vector machine mencari batas terbaik antarkelas. Subbab ini membahas keduanya, pentingnya perbandingan pada data setempat, mutu masukan, pembagian kelas, dan fitur tambahan.
 
+![Data citra, fitur spektral, dan label kelas dipisahkan menjadi data latih dan validasi. Random Forest memilih kelas melalui voting pohon keputusan, sedangkan Support Vector Machine menentukan batas keputusan. Keduanya dievaluasi pada data terpisah, lalu model dipilih sesuai tujuan.](Gambar-8-3.png)
+
+Gambar 8.3 Klasifikasi geospasial dengan Random Forest dan SVM. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 
 ## Referensi ilmiah

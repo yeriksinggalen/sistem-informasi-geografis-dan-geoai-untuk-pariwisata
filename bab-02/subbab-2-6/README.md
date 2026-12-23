@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Simbol dan kelas menerjemahkan data menjadi tanda yang dapat dibaca. Subbab ini membahas pilihan simbol untuk atribut nominal, ordinal, dan numerik, pembagian kelas, kesesuaian dengan tugas pembaca, serta cara menampilkan ketidakpastian.
 
+![Atribut yang dipetakan dibedakan menjadi kategori nominal, urutan ordinal, dan nilai numerik, masing-masing dengan simbol yang berbeda. Ketiganya masuk ke klasifikasi, lalu validasi visual kontras dan legenda.](Gambar-2-6.png)
+
+Gambar 2.6 Pemilihan simbol dan klasifikasi menurut jenis atribut. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

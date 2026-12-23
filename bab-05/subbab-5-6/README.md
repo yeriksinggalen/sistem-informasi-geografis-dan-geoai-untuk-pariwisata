@@ -4,6 +4,10 @@ Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
 Perjalanan berlangsung pada jaringan jalan, bukan pada garis lurus. Subbab ini membahas fasilitas terdekat, wilayah pelayanan, pengaruh moda dan waktu keberangkatan, serta kelengkapan data jaringan yang menentukan ketepatan hasil.
 
+![Jaringan jalan dan hambatan perjalanan membentuk topologi dan impedansi jaringan. Bersama titik asal dan tujuan, jaringan itu dipakai untuk analisis rute dan wilayah pelayanan, lalu menghasilkan aksesibilitas dengan skenario teruji.](Gambar-5-6.png)
+
+Gambar 5.6 Analisis jaringan dan wilayah pelayanan destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 
 ## Referensi ilmiah

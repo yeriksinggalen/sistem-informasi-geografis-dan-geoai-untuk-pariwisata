@@ -4,6 +4,10 @@ Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
 Isochrone menunjukkan seluruh tempat yang mungkin dicapai dalam waktu tertentu. Subbab ini membahas hubungannya dengan jumlah pengguna dan kapasitas layanan, pengaruh jam pelayanan, serta jadwal setiap orang.
 
+![Titik asal dan fasilitas, jaringan dan hambatan, serta ambang waktu dan moda dipakai untuk menghitung biaya perjalanan minimum, membentuk area isochrone, menumpangkan fasilitas dan permintaan, lalu mengenali kesenjangan layanan.](Gambar-11-6.png)
+
+Gambar 11.6 Analisis isochrone dan jangkauan layanan wisata. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah

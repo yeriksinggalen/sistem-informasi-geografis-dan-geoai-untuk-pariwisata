@@ -4,6 +4,10 @@ Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
 Data pemerintah menjadi rujukan utama perencanaan destinasi di Indonesia. Subbab ini membahas data dari BIG, BPS, dan SISParnas, pemadanannya menurut wilayah, waktu, dan identitas, serta pencatatan keputusan ketika data digabungkan.
 
+![Data BIG (geometri dan elevasi), BPS (statistik wilayah), dan SISParnas (inventaris wisata) dipadankan menurut unit wilayah, waktu, dan identitas, lalu menjadi dataset terintegrasi beserta catatan sumber dan batasan.](Gambar-3-3.png)
+
+Gambar 3.3 Pemadanan data BIG, BPS, dan SISParnas. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah

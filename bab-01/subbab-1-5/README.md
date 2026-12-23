@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 Geografi membantu menentukan lokasi yang relevan bagi pertanyaan pariwisata, sedangkan model mempelajari pola dari data. Subbab ini membahas pembacaan jejak digital wisatawan, skala perjalanan, dan rekomendasi yang mengikuti tahap perjalanan.
 
+![Geografi dan pariwisata bertemu dalam GIS. Dari GIS, data dipelajari dengan kecerdasan artifisial, lalu menghasilkan GeoAI pariwisata berupa pola spasial dan rekomendasi. GIS juga terhubung langsung ke GeoAI pariwisata.](Gambar-1-5.png)
+
+Gambar 1.5 Hubungan geografi, pariwisata, dan pembelajaran dari data. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah

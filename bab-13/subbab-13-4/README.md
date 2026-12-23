@@ -4,6 +4,10 @@ Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
 Pemantauan merekam peristiwa yang sedang atau telah terjadi. Subbab ini membahas pemakaian citra untuk genangan, gempa, dan kebakaran, pemilihan metode menurut jenis kejadian, serta keseimbangan antara kecepatan dan kejelasan peta.
 
+![Citra sebelum dan setelah kejadian diprapengolahan, lalu dianalisis menurut kejadian: klasifikasi air SAR untuk banjir, deformasi InSAR untuk gempa, dan area terbakar untuk kebakaran. Hasilnya dibandingkan dengan bukti lapangan sampai menjadi peta kejadian.](Gambar-13-4.png)
+
+Gambar 13.4 Penginderaan jauh untuk pemantauan kejadian bencana. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 
 ## Referensi ilmiah

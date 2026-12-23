@@ -4,6 +4,10 @@ Bab 02: Model Data Geospasial dan Kartografi Digital
 
 Skala, resolusi, dan akurasi sering dianggap sama, padahal masing-masing menjelaskan hal yang berbeda. Subbab ini menguraikan perbedaannya dan pengaruhnya terhadap kesimpulan yang boleh ditarik dari sebuah peta destinasi.
 
+![Skala, resolusi, dan akurasi bersama-sama menentukan kesesuaian data menurut tujuan, cakupan, dan kualitas, lalu menjadi dasar keputusan pemetaan.](Gambar-2-5.png)
+
+Gambar 2.5 Skala, resolusi, dan akurasi sebagai dasar kesesuaian data. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 
 ## Referensi ilmiah

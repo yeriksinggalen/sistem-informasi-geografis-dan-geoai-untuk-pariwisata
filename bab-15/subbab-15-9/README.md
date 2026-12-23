@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Dashboard Denpasar pada subbab 14.8 diaudit dengan 14 kriteria, lalu dinilai ulang setelah perbaikan dokumentasi dan penambahan dukungan aksesibilitas.
 
+![Lima tahap berurutan: sistem GeoAI destinasi; audit data dan lisensi; audit model, bias, dan keamanan; uji keterulangan dan dampak keputusan; temuan, perbaikan, dan dokumentasi.](Gambar-15-9.png)
+
+Gambar 15.9 Audit sistem GeoAI untuk pengelolaan destinasi. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 ## Hasil utama
 
 Status 14 kriteria:

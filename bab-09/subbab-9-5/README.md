@@ -4,6 +4,10 @@ Bab 09: Deep Learning dan Computer Vision Geospasial
 
 Segmentasi memberi label pada setiap piksel sehingga bentuk objek dapat diukur. Subbab ini membahas jalur penyandian dan pemulihan pada U-Net, versi yang lebih ringan atau pralatih, serta penerapannya untuk jalan, genangan, dan tajuk pohon.
 
+![Bentuk U dengan tiga penyandi di sisi kiri yang menurunkan resolusi, bottleneck di dasar, dan tiga pemulih di sisi kanan sampai masker kelas per piksel. Skip connection menghubungkan setiap penyandi dengan pasangannya.](Gambar-9-5.png)
+
+Gambar 9.5 Arsitektur U-Net untuk segmentasi citra. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 
 ## Referensi ilmiah

@@ -4,6 +4,10 @@ Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
 Pemanfaatan GeoAI memerlukan orang yang memahami penggunaannya. Subbab ini membahas pelatihan dari pekerjaan nyata, kemampuan berpikir spasial, proyek dan portofolio, etika, serta kemampuan menerangkan hasil kepada pengelola.
 
+![Lima tahap berurutan: masalah nyata destinasi; kompetensi GIS dan GeoAI; riset, eksperimen, dan evaluasi; komunikasi dan etika profesional; agenda pengembangan berkelanjutan.](Gambar-15-8.png)
+
+Gambar 15.8 Agenda riset dan kompetensi masa depan GeoAI. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 
 ## Referensi ilmiah

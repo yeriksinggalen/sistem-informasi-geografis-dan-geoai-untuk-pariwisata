@@ -4,6 +4,10 @@ Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
 Google Earth Engine membantu ketika citra yang diolah terlalu banyak bagi komputer sendiri. Subbab ini membahas penetapan wilayah, periode, dan sensor, pengamatan jangka panjang, pemeriksaan akurasi per kelas, serta penyimpanan hasil sebagai GeoTIFF atau tabel.
 
+![Wilayah kajian dan periode serta koleksi citra disaring, dimasking, dan dikomposit, dilanjutkan ekstraksi fitur dan reduksi spasial, validasi dan penyimpanan, lalu keluaran GeoTIFF atau tabel untuk QGIS dan Python.](Gambar-14-4.png)
+
+Gambar 14.4 Pengolahan data berskala besar dengan Google Earth Engine. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 
 ## Referensi ilmiah

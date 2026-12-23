@@ -4,6 +4,10 @@ Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
 GeoAI memakai kecerdasan artifisial untuk mengenali objek, memperkirakan nilai, dan menjelaskan pola dengan mempertimbangkan konteks geografis. Subbab ini membahas ragam tugasnya, pengelompokan tanpa label, interpolasi, serta validasi hasil menurut lokasi.
 
+![Masukan geospasial diolah melalui visi komputer, pembelajaran mesin, atau model graf. Ketiganya menghasilkan keluaran GeoAI berupa objek, prediksi, dan pola ruang, yang kemudian diperiksa melalui validasi spasial.](Gambar-1-6.png)
+
+Gambar 1.6 Masukan, metode, dan pengujian hasil GeoAI. Sumber: Sintesis hasil telaah literatur, dielaborasi oleh penulis.
+
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 
 ## Referensi ilmiah
