@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-Basis data spasial menyimpan geometri bersama atributnya sehingga dapat ditanyakan secara terstruktur. Subbab ini membahas rancangan tabel, indeks spasial, dan pemakaian PostGIS untuk mengelola data destinasi.
+Basis data spasial menjaga hubungan antara geometri dan atribut dari berbagai sumber. Subbab ini membahas pemilihan teknologi menurut pertanyaan dan beban pemakaian, indeks spasial, pemeriksaan data masuk ke PostGIS, serta riwayat perubahan.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

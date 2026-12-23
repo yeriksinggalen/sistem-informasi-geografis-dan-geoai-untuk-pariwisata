@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-Alur analisis yang baik memisahkan data mentah, proses, dan keluaran. Subbab ini membahas rancangan alur dari pengambilan data sampai penyajian agar setiap tahap dapat diperiksa dan dijalankan ulang.
+Alur kerja yang dapat diulang bermula dari rancangan yang jelas. Subbab ini membahas penyelarasan istilah, koordinat, dan skala, pembacaan data besar secara hemat, pembagian kerja QGIS dan Earth Engine, serta penyimpanan yang tertata.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

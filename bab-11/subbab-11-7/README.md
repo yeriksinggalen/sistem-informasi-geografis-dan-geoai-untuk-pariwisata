@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-GeoAI dapat memperkirakan arus perjalanan dan menyarankan itinerari. Subbab ini membahas data asal dan tujuan, model rekomendasi, serta perlunya mempertimbangkan keberagaman pilihan dan kepadatan destinasi.
+Itinerari menghubungkan minat, waktu, dan keadaan destinasi. Subbab ini membahas mutu data rekomendasi, pengurangan antrean dan emisi, pemerataan kunjungan, serta pemeriksaan kelayakan bagi wisatawan dengan kebutuhan berbeda.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 

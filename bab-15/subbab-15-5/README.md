@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Setiap data memiliki ketentuan penggunaan dan pihak yang berkepentingan. Subbab ini membahas pengamanan data, jenis lisensi, hak masyarakat atas data tentang wilayahnya, dan syarat berbagi ulang.
+Data yang dapat diunduh belum tentu bebas digunakan untuk segala tujuan. Subbab ini membahas lisensi, tingkat sensitivitas dan keamanan, hak masyarakat atas data wilayahnya, serta pengembalian hasil penelitian kepada mereka.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

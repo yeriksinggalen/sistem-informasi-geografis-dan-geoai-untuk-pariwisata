@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Data yang tidak merata menghasilkan model yang tidak merata pula manfaatnya. Subbab ini membahas bias cakupan, ketidakpastian, dan pemeriksaan perbedaan kinerja model antarwilayah serta kelompok.
+Rata-rata suatu model dapat menutupi wilayah dan kelompok yang kurang tercatat. Subbab ini membahas cakupan data, rekomendasi yang menguntungkan tempat populer, uji antarwilayah, serta penyampaian ketidakpastian kepada pengguna.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

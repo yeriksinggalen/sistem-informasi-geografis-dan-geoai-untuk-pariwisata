@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-Bentuk dan susunan piksel membawa informasi yang tidak tampak pada nilai spektral. Subbab ini membahas ukuran tekstur, operasi morfologi, dan fitur topografi sebagai masukan tambahan bagi klasifikasi.
+Sebagian informasi citra terdapat pada susunan antarpiksel dan bentuk medan. Subbab ini membahas tekstur, pengaruh ukuran jendela penghitungan, fitur topografi seperti lereng dan kekasaran, serta penyelarasannya menjadi satu kumpulan fitur.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

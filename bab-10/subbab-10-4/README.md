@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Kunjungan wisata dan kondisi lingkungan mengikuti pola tahunan sekaligus arah jangka panjang. Subbab ini membahas pemisahan tren, musim, dan sisa, serta jumlah pengamatan yang diperlukan sebelum tren disimpulkan.
+Rangkaian waktu dapat diuraikan menjadi tren, pola musiman, dan variasi yang tersisa. Subbab ini membahas penguraian tersebut, panjang pengamatan yang diperlukan, manfaat pola musiman bagi pemetaan, serta pengaruh libur dan cuaca.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 

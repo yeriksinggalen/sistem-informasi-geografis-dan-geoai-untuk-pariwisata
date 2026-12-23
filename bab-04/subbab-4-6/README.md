@@ -2,7 +2,7 @@
 
 Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
-Setiap citra memiliki empat jenis resolusi: spasial, spektral, temporal, dan radiometrik. Subbab ini menjelaskan pertukaran di antara keempatnya dan kaitannya dengan ukuran objek serta laju perubahan yang ingin diamati.
+Kemampuan citra mengenali objek ditentukan oleh resolusi spasial, spektral, temporal, dan radiometrik. Subbab ini menjelaskan keempatnya dan cara mempertimbangkannya bersama ketika memilih sensor untuk pemantauan destinasi.
 
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 

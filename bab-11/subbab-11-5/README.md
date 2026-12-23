@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-Rute terbaik bergantung pada hal yang ingin diminimalkan. Subbab ini membahas algoritma lintasan terpendek seperti Dijkstra dan A*, serta penyusunan rute kunjungan dengan batas waktu dan urutan tujuan.
+Algoritma rute mencari jalur dengan biaya terendah pada jaringan. Subbab ini membahas Dijkstra dan A*, biaya yang berubah menurut waktu dan preferensi, serta penyusunan urutan kunjungan ketika tujuannya lebih dari satu.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 

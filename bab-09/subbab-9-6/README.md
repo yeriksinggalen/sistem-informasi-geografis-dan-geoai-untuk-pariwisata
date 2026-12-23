@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-Vision Transformer membaca hubungan antarbagian citra yang berjauhan, dan foundation model dilatih pada data berskala besar. Subbab ini membahas manfaatnya ketika label terbatas serta kebutuhan komputasi dan penyesuaiannya.
+Vision transformer mempelajari hubungan antara bagian citra yang berjauhan, sedangkan model fondasi dilatih pada data sangat besar untuk berbagai tugas. Subbab ini membahas keduanya, termasuk SAM, serta penyesuaian dan pengujian dengan data setempat.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

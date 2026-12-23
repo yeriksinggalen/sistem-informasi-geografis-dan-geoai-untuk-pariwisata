@@ -2,7 +2,7 @@
 
 Bab 02: Model Data Geospasial dan Kartografi Digital
 
-Koordinat hanya bermakna bila datum dan proyeksinya diketahui. Subbab ini membahas sistem koordinat geografis dan terproyeksi, zona UTM di Indonesia, serta kesalahan jarak dan luas yang timbul akibat pemilihan proyeksi yang keliru.
+Koordinat hanya dapat digabungkan apabila acuannya sama. Subbab ini membahas datum, perubahan kerangka acuan menurut waktu, proyeksi untuk menghitung jarak dan luas, serta pemilihan zona UTM bagi destinasi di Indonesia.
 
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 

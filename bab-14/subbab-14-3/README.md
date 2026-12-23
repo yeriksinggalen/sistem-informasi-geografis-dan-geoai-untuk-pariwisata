@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-PyQGIS memungkinkan langkah QGIS dijalankan melalui kode. Subbab ini membahas otomasi pengolahan lapisan, pembuatan layout, dan pemakaian model pemrosesan untuk pekerjaan yang berulang.
+PyQGIS memungkinkan pekerjaan berulang di QGIS dijalankan melalui Python. Subbab ini membahas otomatisasi pemilihan titik dan operasi spasial, pertukaran data dengan Python, serta pencatatan parameter dan jumlah data yang tersisa setelah disaring.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Pemantauan ekosistem memadukan citra satelit dengan pengamatan lapangan. Subbab ini membahas penggunaan indeks vegetasi, data keanekaragaman hayati, dan tanda perubahan habitat di sekitar kawasan wisata.
+Pemantauan ekosistem memadukan citra dengan pengamatan lapangan. Subbab ini membahas pemetaan mangrove, pengukuran struktur dan habitat, kehidupan laut yang luput dari citra, serta pembacaan catatan kosong dan data air tanah.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

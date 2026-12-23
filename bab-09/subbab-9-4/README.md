@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-Deteksi objek menentukan jenis sekaligus letak objek pada citra. Subbab ini membahas kotak pembatas, ukuran ketepatan, dan tantangan khas citra udara seperti objek kecil, rapat, dan berorientasi beragam.
+Deteksi objek menentukan jenis objek sekaligus letaknya. Subbab ini membahas keluaran berupa kotak dan nilai keyakinan, pemotongan citra besar dan penghapusan duplikasi, kecepatan kerja, serta kesesuaian model dengan data latihnya.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

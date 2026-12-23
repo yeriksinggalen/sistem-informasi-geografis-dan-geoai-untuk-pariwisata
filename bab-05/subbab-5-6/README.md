@@ -2,7 +2,7 @@
 
 Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
-Perjalanan berlangsung pada jaringan, bukan pada garis lurus. Subbab ini membahas model jaringan, hambatan perjalanan, dan penentuan wilayah pelayanan untuk menilai jangkauan fasilitas serta daya tarik wisata.
+Perjalanan berlangsung pada jaringan jalan, bukan pada garis lurus. Subbab ini membahas fasilitas terdekat, wilayah pelayanan, pengaruh moda dan waktu keberangkatan, serta kelengkapan data jaringan yang menentukan ketepatan hasil.
 
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 

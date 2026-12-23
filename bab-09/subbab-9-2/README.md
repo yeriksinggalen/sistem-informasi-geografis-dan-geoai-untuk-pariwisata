@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-Jaringan saraf mempelajari representasi langsung dari data. Subbab ini membahas lapisan, fungsi aktivasi, dan proses pelatihan, serta perbedaan citra geospasial dari foto biasa dalam hal saluran, ukuran, dan rujukan lokasi.
+Jaringan saraf mengubah citra menjadi rangkaian fitur yang makin ringkas. Subbab ini membahas pembelajaran dengan label terbatas, konteks di sekitar piksel, penyimpanan referensi spasial agar hasil dapat dipetakan, serta batas citra buatan.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

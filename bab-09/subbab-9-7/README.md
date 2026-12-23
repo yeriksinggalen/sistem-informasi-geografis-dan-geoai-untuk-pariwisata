@@ -2,7 +2,7 @@
 
 Bab 09: Deep Learning dan Computer Vision Geospasial
 
-Akurasi di satu wilayah tidak menjamin hasil yang sama di wilayah lain. Subbab ini membahas evaluasi model, teknik penjelasan keputusan, dan pengujian lintas wilayah serta waktu sebelum model digunakan.
+Beragamnya arsitektur menuntut cara penilaian yang setara. Subbab ini membahas pembandingan dengan model sederhana, pembagian data, interpretabilitas, dan generalisasi, serta pemeriksaan di lapangan sebelum model dipakai.
 
 Studi kasus bab ini: [9.8 Deteksi bangunan di sekitar kawasan Malioboro](../subbab-9-8/)
 

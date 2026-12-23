@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Keberlanjutan perlu diterjemahkan ke dalam indikator yang dapat dipetakan. Subbab ini membahas pemilihan indikator lingkungan, sosial, dan ekonomi, satuan analisisnya, serta risiko penggabungan menjadi satu skor.
+Keuntungan dan tekanan pariwisata perlu dinyatakan dalam ukuran yang jelas. Subbab ini membahas indikator lingkungan, ekonomi lokal, sosial, dan akses, pengaruh cara penggabungannya, serta penelusuran sumber setiap nilai.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

@@ -2,7 +2,7 @@
 
 Bab 15: Tata Kelola, Etika, dan Masa Depan GeoAI dalam Pariwisata
 
-Penjelasan model membantu pengguna menilai alasan di balik hasil. Subbab ini membahas teknik penjelasan global dan lokal, dokumentasi model, serta perbedaan antara penjelasan statistik dan hubungan sebab-akibat.
+Penjelasan model membantu pengguna menilai alasan di balik hasil. Subbab ini membahas penjelasan global dan lokal, uji kestabilannya, bentuk yang mudah dipahami, serta batasnya sebagai bukti hubungan sebab-akibat.
 
 Studi kasus bab ini: [15.9 Audit sistem GeoAI untuk pengelolaan destinasi](../subbab-15-9/)
 

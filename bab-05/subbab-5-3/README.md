@@ -2,7 +2,7 @@
 
 Bab 05: Analisis Spasial dalam Perencanaan Pariwisata
 
-Kedekatan dapat diukur sebagai jarak lurus maupun jarak tempuh. Subbab ini membahas penyusunan buffer, pemilihan jarak yang beralasan, dan batas penafsirannya ketika dipakai untuk menilai akses ke daya tarik wisata.
+Penyangga menggambarkan wilayah di sekitar suatu objek. Subbab ini membahas pemilihan dan pengujian radius, perbedaan jarak lurus dan jarak tempuh, serta alasan penyangga disebut ukuran kedekatan, bukan jangkauan layanan.
 
 Studi kasus bab ini: [5.8 Kesesuaian pengembangan kawasan wisata](../subbab-5-8/)
 

@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-Lembaga pemerintah menyediakan peta dasar, statistik, dan inventaris daya tarik wisata. Subbab ini memperkenalkan data dari BIG, BPS, SISParnas, dan portal pemerintah, serta hal yang perlu diperiksa sebelum datanya digabungkan.
+Data pemerintah menjadi rujukan utama perencanaan destinasi di Indonesia. Subbab ini membahas data dari BIG, BPS, dan SISParnas, pemadanannya menurut wilayah, waktu, dan identitas, serta pencatatan keputusan ketika data digabungkan.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

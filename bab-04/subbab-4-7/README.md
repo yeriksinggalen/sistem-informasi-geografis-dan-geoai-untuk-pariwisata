@@ -2,7 +2,7 @@
 
 Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
-Interpretasi citra menghasilkan dugaan yang perlu diuji. Subbab ini membahas unsur interpretasi, penyusunan sampel, pemeriksaan lapangan, dan ukuran ketelitian untuk menilai sejauh mana hasil dapat dipercaya.
+Penafsiran citra memanfaatkan warna, bentuk, ukuran, tekstur, bayangan, dan hubungan antarobjek. Subbab ini membahas penafsiran visual dan otomatis, pemeriksaan akurasi per kelas, perancangan validasi lapangan, serta peran pengetahuan warga.
 
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 

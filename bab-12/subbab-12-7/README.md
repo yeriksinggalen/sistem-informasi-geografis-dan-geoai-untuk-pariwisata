@@ -2,7 +2,7 @@
 
 Bab 12: GeoAI untuk Pariwisata Berkelanjutan
 
-Hasil analisis perlu diterjemahkan ke dalam tindakan pengelolaan. Subbab ini membahas penyusunan zonasi, prioritas konservasi, dan rekomendasi yang mempertimbangkan ketentuan hukum serta kepentingan masyarakat.
+Hasil pemantauan perlu diterjemahkan ke dalam pengaturan ruang. Subbab ini membahas zona hukum, data ekologi, penilaian ahli, pengetahuan lokal, dan lanskap budaya, serta pembagian manfaat dan tugas pengawasan dalam zonasi.
 
 Studi kasus bab ini: [12.8 Keberlanjutan kawasan wisata Komodo](../subbab-12-8/)
 

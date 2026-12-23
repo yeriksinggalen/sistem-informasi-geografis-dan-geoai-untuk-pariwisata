@@ -2,9 +2,9 @@
 
 Bab 03: Akuisisi, Integrasi, dan Manajemen Data Pariwisata
 
-Metadata menjelaskan asal, waktu, dan batas penggunaan data. Subbab ini membahas unsur metadata, standar pertukaran data, dan ukuran mutu data agar kumpulan data dari berbagai lembaga dapat dipakai bersama.
+Metadata menjelaskan siapa yang membuat data, kapan, dengan cara apa, dan untuk keperluan apa. Subbab ini membahas interoperabilitas yang menuntut kesamaan makna, pengujian mutu posisi, serta pembedaan data kosong dari nilai nol.
 
-Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran-Ciamis](../subbab-3-8/)
+Studi kasus bab ini: [3.8 Inventarisasi daya tarik wisata Pangandaran–Ciamis](../subbab-3-8/)
 
 ## Referensi ilmiah
 

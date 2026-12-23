@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Kernel density estimation mengubah kumpulan titik menjadi permukaan kepadatan. Subbab ini membahas pemilihan bandwidth dan ukuran sel, efek tepi, serta kekeliruan umum ketika kepadatan titik dibaca sebagai jumlah kunjungan.
+Kernel density estimation mengubah titik menjadi permukaan yang menunjukkan bagian padat dan jarang. Subbab ini membahas pengaruh bandwidth dan ukuran sel, perbandingan antarwaktu, pemisahan menurut jenis kegiatan, serta uji kestabilan pusat kepadatan.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

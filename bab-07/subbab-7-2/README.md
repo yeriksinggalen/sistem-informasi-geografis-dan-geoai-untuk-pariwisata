@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-Indeks vegetasi memanfaatkan perbedaan pantulan cahaya merah dan inframerah dekat. Subbab ini membahas perhitungan NDVI dan EVI, perbedaan kepekaannya, serta batas pemakaiannya untuk menilai kondisi vegetasi destinasi.
+Vegetasi merupakan unsur destinasi alam yang paling sering dipantau melalui citra. Subbab ini membahas penghitungan NDVI dan EVI, kalibrasi lapangan, pengaruh musim, serta pemilihan indeks menurut tujuan pengamatan.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

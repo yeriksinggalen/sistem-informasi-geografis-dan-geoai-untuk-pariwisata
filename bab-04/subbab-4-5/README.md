@@ -2,7 +2,7 @@
 
 Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
-Citra mentah perlu disiapkan sebelum dibandingkan. Subbab ini membahas koreksi radiometrik dan geometrik, penghapusan awan dan bayangan, penyusunan mosaik, serta pembuatan komposit untuk menampilkan informasi tertentu.
+Citra perlu diolah sebelum layak dianalisis. Subbab ini membahas koreksi atmosfer, penyingkiran awan dan bayangan, penyusunan mosaik dan komposit, serta pencatatan data kosong dan nilai yang diperkirakan.
 
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 

@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-Perubahan tutupan lahan dibaca dengan membandingkan data yang setara dari waktu berbeda. Subbab ini membahas metode perbandingan, matriks perubahan, dan cara memisahkan perubahan nyata dari galat klasifikasi.
+Perubahan tutupan lahan dibaca dengan membandingkan peta yang setara dari waktu berbeda. Subbab ini membahas matriks perubahan, penyelarasan data, pemeriksaan perubahan yang tipis, serta kaitannya dengan rencana dan pengelolaan kawasan.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

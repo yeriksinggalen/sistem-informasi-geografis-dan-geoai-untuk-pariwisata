@@ -2,7 +2,7 @@
 
 Bab 13: GeoAI, Risiko Bencana, dan Ketahanan Destinasi
 
-Banjir, longsor, dan bahaya pesisir memiliki faktor pembentuk yang berbeda. Subbab ini membahas data dan metode pemetaannya, periode ulang, serta keterbatasan peta bahaya global pada skala destinasi.
+Banjir, longsor, dan bahaya pesisir memiliki proses yang berbeda sehingga masing-masing memerlukan peta sendiri. Subbab ini membahas data untuk ketiganya, perbedaan peta skenario dari rekaman kejadian, serta paparan yang berubah.
 
 Studi kasus bab ini: [13.8 Paparan daya tarik wisata di Pangandaran dan Ciamis](../subbab-13-8/)
 

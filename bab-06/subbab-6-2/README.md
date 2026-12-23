@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Daya tarik wisata dapat memusat, menyebar, atau tersusun teratur. Subbab ini membahas ukuran pemusatan dan persebaran, termasuk pusat rata-rata dan jarak baku, sebagai langkah awal membaca pola keruangan.
+Daya tarik wisata dapat mengelompok, tersebar acak, atau merata. Subbab ini membahas ketiga pola tersebut, pengaruh batas dan skala pengamatan, serta perbedaan antara konsentrasi atraksi, konsentrasi peluang, dan minat pengunjung.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

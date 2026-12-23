@@ -2,7 +2,7 @@
 
 Bab 08: Machine Learning untuk Analisis Geospasial
 
-Regresi spasial berbasis pembelajaran mesin memperkirakan nilai di lokasi yang belum diamati. Subbab ini membahas pilihan model, peran variabel penjelas, dan bahaya menerapkan model di luar kisaran data latihnya.
+Regresi memperkirakan nilai berupa angka, seperti jumlah pengunjung, suhu, atau kandungan karbon. Subbab ini membahas ukuran kesalahan, hubungan yang berbeda menurut lokasi dan waktu, pemeriksaan sisa kesalahan, serta batas pemakaian peta prediksi.
 
 Studi kasus bab ini: [8.8 Klasifikasi tutupan lahan destinasi](../subbab-8-8/)
 

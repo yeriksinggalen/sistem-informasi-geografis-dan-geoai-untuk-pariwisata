@@ -2,7 +2,7 @@
 
 Bab 07: Analisis Lingkungan dan Ekstraksi Fitur Spasial
 
-Air dan permukaan basah dapat dikenali melalui kombinasi saluran hijau, inframerah dekat, dan inframerah gelombang pendek. Subbab ini membahas NDWI dan MNDWI, pemilihan ambang, serta pengaruh pasang surut dan kekeruhan.
+Badan air dikenali melalui kanal yang menanggapi air secara berbeda. Subbab ini membahas NDWI dan MNDWI, penetapan ambang yang perlu diperiksa di tempat, pengaruh pasang dan kekeruhan, serta pembacaan genangan pada lahan basah.
 
 Studi kasus bab ini: [7.8 Perubahan lingkungan kawasan wisata pesisir](../subbab-7-8/)
 

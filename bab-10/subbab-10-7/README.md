@@ -2,7 +2,7 @@
 
 Bab 10: Analisis Spasiotemporal dan Pemodelan Prediktif
 
-Prediksi perlu disertai keterangan tentang seberapa besar kemungkinan salahnya. Subbab ini membahas sumber ketidakpastian, pembagian data menurut urutan waktu, dan cara melaporkan rentang hasil.
+Validasi prediksi harus meniru keadaan ketika keputusan dibuat. Subbab ini membahas pembagian data menurut urutan waktu, pengujian di lokasi baru, kinerja yang berbeda antarperiode, serta akibat peringatan yang keliru.
 
 Studi kasus bab ini: [10.8 Dinamika kawasan pariwisata Labuan Bajo](../subbab-10-8/)
 

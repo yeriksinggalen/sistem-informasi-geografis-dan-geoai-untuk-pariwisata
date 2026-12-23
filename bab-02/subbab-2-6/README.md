@@ -2,7 +2,7 @@
 
 Bab 02: Model Data Geospasial dan Kartografi Digital
 
-Pilihan simbol, kelas, dan warna menentukan pola yang ditangkap pembaca. Subbab ini membahas simbologi untuk data kualitatif dan kuantitatif, metode klasifikasi, serta cara menghindari visualisasi yang menyesatkan.
+Simbol dan kelas menerjemahkan data menjadi tanda yang dapat dibaca. Subbab ini membahas pilihan simbol untuk atribut nominal, ordinal, dan numerik, pembagian kelas, kesesuaian dengan tugas pembaca, serta cara menampilkan ketidakpastian.
 
 Studi kasus bab ini: [2.8 Pemetaan destinasi Kota Lama Semarang](../subbab-2-8/)
 

@@ -2,7 +2,7 @@
 
 Bab 01: Sistem Informasi Geografis dan GeoAI dalam Pariwisata
 
-GeoAI menggabungkan kecerdasan artifisial dengan data dan penalaran geospasial. Subbab ini menguraikan pengertian, ruang lingkup, jenis tugas yang dapat ditangani, serta perbedaannya dari pembelajaran mesin yang mengabaikan lokasi.
+GeoAI memakai kecerdasan artifisial untuk mengenali objek, memperkirakan nilai, dan menjelaskan pola dengan mempertimbangkan konteks geografis. Subbab ini membahas ragam tugasnya, pengelompokan tanpa label, interpolasi, serta validasi hasil menurut lokasi.
 
 Studi kasus bab ini: [1.8 Pemetaan sistem destinasi Borobudur](../subbab-1-8/)
 

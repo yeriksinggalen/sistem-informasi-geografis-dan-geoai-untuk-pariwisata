@@ -2,7 +2,7 @@
 
 Bab 14: Integrasi QGIS, Google Earth Engine, Python, dan WebGIS
 
-WebGIS membuat hasil analisis dapat dijelajahi tanpa perangkat lunak khusus. Subbab ini membahas layanan peta, API, rancangan dashboard, dan kemudahan akses bagi pengguna yang beragam.
+WebGIS membuat hasil analisis dapat dijangkau oleh orang yang membutuhkannya. Subbab ini membahas basis data, API, dan pengaturan akses, peta untuk menguji skenario, perlindungan data yang peka, serta pengujian dashboard bersama pengguna.
 
 Studi kasus bab ini: [14.8 Pengembangan dashboard GeoAI destinasi](../subbab-14-8/)
 

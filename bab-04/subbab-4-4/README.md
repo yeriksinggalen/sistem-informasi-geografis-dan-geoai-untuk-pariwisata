@@ -2,7 +2,7 @@
 
 Bab 04: Penginderaan Jauh dan Pengolahan Citra Satelit
 
-Sentinel, Landsat, dan DEM global tersedia secara terbuka, tetapi berbeda dalam saluran, ukuran piksel, dan waktu perekaman. Subbab ini membahas karakteristik setiap produk sebagai dasar pemilihan data untuk pengamatan destinasi.
+Sentinel-2 dan Landsat tersedia secara terbuka, sedangkan model elevasi global berasal dari beberapa misi dengan sifat berlainan. Subbab ini membahas pemilihannya menurut ukuran objek, periode, dan fenomena, serta pengujian terhadap rujukan.
 
 Studi kasus bab ini: [4.8 Pengamatan lingkungan destinasi Danau Toba](../subbab-4-8/)
 

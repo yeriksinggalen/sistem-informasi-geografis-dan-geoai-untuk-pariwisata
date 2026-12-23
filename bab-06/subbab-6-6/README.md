@@ -2,7 +2,7 @@
 
 Bab 06: Statistika Spasial dan Pola Distribusi Pariwisata
 
-Ukuran global tidak menunjukkan letak pengelompokan. Subbab ini membahas analisis hot spot dan LISA untuk menemukan kelompok lokal, sekaligus masalah pengujian berganda yang perlu dipertimbangkan.
+Indeks global menyatakan pola secara keseluruhan, tetapi tidak menunjukkan letaknya. Subbab ini membahas LISA dan Getis–Ord Gi*, perbedaan hotspot statistik dari peta panas biasa, serta uji signifikansi dan koreksi pengujian berganda.
 
 Studi kasus bab ini: [6.8 Konsentrasi daya tarik wisata di Kota Denpasar, Bali](../subbab-6-8/)
 

@@ -2,9 +2,9 @@
 
 Bab 11: Mobilitas Wisatawan, Aksesibilitas, dan Optimasi Rute
 
-Jaringan jalan dapat dimodelkan sebagai simpul dan ruas. Subbab ini membahas penyiapan data jaringan, ukuran keterhubungan, dan penggunaannya untuk menilai peran suatu ruas dalam perjalanan wisata.
+Jaringan jalan tersusun atas ruas dan simpul. Subbab ini membahas ukuran keterhubungan, pertemuan dengan jaringan angkutan, laporan kondisi ruas, pemeriksaan topologi, serta posisi ruas sebagai dasar menentukan prioritas.
 
-Studi kasus bab ini: [11.8 Konektivitas Jakarta Kota-Kota Tua dan Semarang Tawang-Kota Lama](../subbab-11-8/)
+Studi kasus bab ini: [11.8 Konektivitas Stasiun Jakarta Kota–Kota Tua dan Semarang Tawang–Kota Lama](../subbab-11-8/)
 
 ## Referensi ilmiah
 
